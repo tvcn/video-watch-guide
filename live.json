@@ -1,19 +1,55 @@
 {
   "meta": {
     "title": "全球直播导航",
-    "updatedAt": "2026-12-17",
-    "note": "本站不托管、不转播任何直播流，只提供官方公开直播入口的导航。所有频道均跳转至官方页面观看；部分频道可能受地区版权、网络环境或官方页面调整影响，如无法播放请以官方页面提示为准。",
+    "updatedAt": "2026-12-18",
+    "note": "本站只导航各机构官方公开直播页，不托管、不盗链直播流；入口可能因机构排期或地区限制变化，失效时请以官方页面为准。",
     "verifiedAt": "2026-12-17",
     "verificationMethod": "对官方入口做 HTTP HEAD/GET 可达性核验（200 视为可达），并人工核对频道名称与官方域名。",
-    "total": 27
+    "total": 45
   },
   "categories": [
-    { "id": "news", "name": "新闻综合", "symbol": "📰", "color": "#FF6B4A", "desc": "中文与国际新闻频道的官方直播入口，适合跟踪全球热点。" },
-    { "id": "sports", "name": "体育", "symbol": "🏅", "color": "#FFC94D", "desc": "央视体育频道的官方直播入口，赛事直播以官方节目单为准。" },
-    { "id": "finance", "name": "财经", "symbol": "📈", "color": "#36C98E", "desc": "财经资讯与市场直播，关注宏观经济与全球市场。" },
-    { "id": "tech", "name": "科技太空", "symbol": "🚀", "color": "#8B6CFF", "desc": "航天机构官方直播与发布会入口，适合看发射与太空行走。" },
-    { "id": "nature", "name": "自然探索", "symbol": "🌿", "color": "#258B82", "desc": "动物与自然慢直播，官方摄像头页面，适合当作桌面氛围。" },
-    { "id": "culture", "name": "文化演出", "symbol": "🎭", "color": "#FF8FB8", "desc": "戏曲与音乐频道的官方直播入口，日常也能随时打开看看。" }
+    {
+      "id": "news",
+      "name": "新闻综合",
+      "symbol": "📰",
+      "color": "#FF6B4A",
+      "desc": "中文与国际新闻频道的官方直播入口，适合跟踪全球热点。"
+    },
+    {
+      "id": "sports",
+      "name": "体育",
+      "symbol": "🏅",
+      "color": "#FFC94D",
+      "desc": "央视体育频道的官方直播入口，赛事直播以官方节目单为准。"
+    },
+    {
+      "id": "finance",
+      "name": "财经",
+      "symbol": "📈",
+      "color": "#36C98E",
+      "desc": "财经资讯与市场直播，关注宏观经济与全球市场。"
+    },
+    {
+      "id": "tech",
+      "name": "科技太空",
+      "symbol": "🚀",
+      "color": "#8B6CFF",
+      "desc": "航天机构官方直播与发布会入口，适合看发射与太空行走。"
+    },
+    {
+      "id": "nature",
+      "name": "自然探索",
+      "symbol": "🌿",
+      "color": "#258B82",
+      "desc": "动物与自然慢直播，官方摄像头页面，适合当作桌面氛围。"
+    },
+    {
+      "id": "culture",
+      "name": "文化演出",
+      "symbol": "🎭",
+      "color": "#FF8FB8",
+      "desc": "戏曲与音乐频道的官方直播入口，日常也能随时打开看看。"
+    }
   ],
   "items": [
     {
@@ -25,7 +61,11 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv13/",
       "desc": "央视新闻频道官方直播页，24 小时新闻与突发事件直播。",
-      "tags": ["央视", "新闻", "24小时"],
+      "tags": [
+        "央视",
+        "新闻",
+        "24小时"
+      ],
       "verified": true
     },
     {
@@ -37,7 +77,10 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv1/",
       "desc": "央视综合频道官方直播页，新闻联播、晚间新闻与重点节目。",
-      "tags": ["央视", "综合"],
+      "tags": [
+        "央视",
+        "综合"
+      ],
       "verified": true
     },
     {
@@ -49,7 +92,11 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv4/",
       "desc": "央视中文国际频道官方直播页，面向全球华人的新闻与专题。",
-      "tags": ["央视", "国际", "中文"],
+      "tags": [
+        "央视",
+        "国际",
+        "中文"
+      ],
       "verified": true
     },
     {
@@ -61,7 +108,10 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/",
       "desc": "央视网官方直播总入口，可切换全部央视频道与央视频直播。",
-      "tags": ["央视", "总入口"],
+      "tags": [
+        "央视",
+        "总入口"
+      ],
       "verified": true
     },
     {
@@ -73,7 +123,11 @@
       "language": "English",
       "url": "https://www.cgtn.com/live",
       "desc": "CGTN 官方英文直播页，国际新闻与专题节目。",
-      "tags": ["央视", "English", "国际"],
+      "tags": [
+        "央视",
+        "English",
+        "国际"
+      ],
       "verified": true
     },
     {
@@ -85,7 +139,11 @@
       "language": "English",
       "url": "https://www.aljazeera.com/live",
       "desc": "半岛电视台英文频道官方直播页，中东与国际新闻见长。",
-      "tags": ["English", "国际", "中东"],
+      "tags": [
+        "English",
+        "国际",
+        "中东"
+      ],
       "verified": true
     },
     {
@@ -97,7 +155,11 @@
       "language": "English",
       "url": "https://www3.nhk.or.jp/nhkworld/en/live/",
       "desc": "日本 NHK 国际频道官方英文直播，日本与亚洲新闻、文化节目。",
-      "tags": ["English", "日本", "亚洲"],
+      "tags": [
+        "English",
+        "日本",
+        "亚洲"
+      ],
       "verified": true
     },
     {
@@ -109,7 +171,11 @@
       "language": "English",
       "url": "https://news.sky.com/watch-live",
       "desc": "英国 Sky News 官方直播页，突发新闻与英欧资讯。",
-      "tags": ["English", "英国", "突发"],
+      "tags": [
+        "English",
+        "英国",
+        "突发"
+      ],
       "verified": true
     },
     {
@@ -121,7 +187,10 @@
       "language": "English",
       "url": "https://www.euronews.com/live",
       "desc": "欧洲新闻台官方直播，多语种欧洲与国际新闻。",
-      "tags": ["English", "欧洲"],
+      "tags": [
+        "English",
+        "欧洲"
+      ],
       "verified": true
     },
     {
@@ -133,7 +202,10 @@
       "language": "English",
       "url": "https://www.cbsnews.com/live/",
       "desc": "CBS News 官方直播频道，美国与全球新闻直播。",
-      "tags": ["English", "美国"],
+      "tags": [
+        "English",
+        "美国"
+      ],
       "verified": true
     },
     {
@@ -145,7 +217,10 @@
       "language": "English",
       "url": "https://www.nbcnews.com/now",
       "desc": "NBC News 官方流媒体直播，滚动新闻与深度报道。",
-      "tags": ["English", "美国"],
+      "tags": [
+        "English",
+        "美国"
+      ],
       "verified": true
     },
     {
@@ -157,7 +232,10 @@
       "language": "English",
       "url": "https://www.channelnewsasia.com/watch",
       "desc": "新加坡新传媒亚洲新闻台官方直播入口，东南亚视角。",
-      "tags": ["English", "东南亚"],
+      "tags": [
+        "English",
+        "东南亚"
+      ],
       "verified": true
     },
     {
@@ -169,7 +247,10 @@
       "language": "English",
       "url": "https://www.cbc.ca/player/live",
       "desc": "加拿大广播公司 CBC 官方直播播放器，加拿大新闻与民生。",
-      "tags": ["English", "加拿大"],
+      "tags": [
+        "English",
+        "加拿大"
+      ],
       "verified": true
     },
     {
@@ -181,7 +262,10 @@
       "language": "English",
       "url": "https://globalnews.ca/live/",
       "desc": "加拿大 Global News 官方直播页，新闻与公共事务。",
-      "tags": ["English", "加拿大"],
+      "tags": [
+        "English",
+        "加拿大"
+      ],
       "verified": true
     },
     {
@@ -193,7 +277,10 @@
       "language": "English",
       "url": "https://www.abc.net.au/news/newschannel/",
       "desc": "澳大利亚广播公司 ABC 新闻频道官方入口，澳洲与亚太新闻。",
-      "tags": ["English", "澳大利亚"],
+      "tags": [
+        "English",
+        "澳大利亚"
+      ],
       "verified": true
     },
     {
@@ -205,7 +292,10 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv5/",
       "desc": "央视体育频道官方直播页，重点赛事与体育新闻。",
-      "tags": ["央视", "体育"],
+      "tags": [
+        "央视",
+        "体育"
+      ],
       "verified": true
     },
     {
@@ -217,7 +307,11 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv5plus/",
       "desc": "央视体育赛事频道官方直播页，补充赛事直播。",
-      "tags": ["央视", "体育", "赛事"],
+      "tags": [
+        "央视",
+        "体育",
+        "赛事"
+      ],
       "verified": true
     },
     {
@@ -229,7 +323,10 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv2/",
       "desc": "央视财经频道官方直播页，财经新闻与市场观察。",
-      "tags": ["央视", "财经"],
+      "tags": [
+        "央视",
+        "财经"
+      ],
       "verified": true
     },
     {
@@ -241,7 +338,11 @@
       "language": "English",
       "url": "https://www.cnbc.com/live-tv/",
       "desc": "CNBC 官方财经直播，美股与全球市场实时评论。",
-      "tags": ["English", "财经", "美股"],
+      "tags": [
+        "English",
+        "财经",
+        "美股"
+      ],
       "verified": true
     },
     {
@@ -253,7 +354,11 @@
       "language": "English",
       "url": "https://www.nasa.gov/live/",
       "desc": "NASA 官方直播入口，发射任务、太空行走与新闻发布会。",
-      "tags": ["English", "航天", "NASA"],
+      "tags": [
+        "English",
+        "航天",
+        "NASA"
+      ],
       "verified": true
     },
     {
@@ -265,7 +370,11 @@
       "language": "English",
       "url": "https://plus.nasa.gov/",
       "desc": "NASA 官方流媒体平台 NASA+，可看直播与点播纪录片。",
-      "tags": ["English", "航天", "点播"],
+      "tags": [
+        "English",
+        "航天",
+        "点播"
+      ],
       "verified": true
     },
     {
@@ -277,7 +386,11 @@
       "language": "English",
       "url": "https://www.esa.int/ESA_Multimedia/ESA_Web_TV",
       "desc": "欧洲空间局官方网络电视，发射任务与科学节目。",
-      "tags": ["English", "航天", "欧洲"],
+      "tags": [
+        "English",
+        "航天",
+        "欧洲"
+      ],
       "verified": true
     },
     {
@@ -289,7 +402,11 @@
       "language": "English",
       "url": "https://explore.org/livecams",
       "desc": "自然与野生动物慢直播集合，棕熊、鲸鱼、鸟巢等官方摄像头。",
-      "tags": ["English", "慢直播", "动物"],
+      "tags": [
+        "English",
+        "慢直播",
+        "动物"
+      ],
       "verified": true
     },
     {
@@ -301,7 +418,11 @@
       "language": "English",
       "url": "https://www.montereybayaquarium.org/animals/live-cams",
       "desc": "蒙特雷湾水族馆官方水母、海獭与深海摄像头直播。",
-      "tags": ["English", "海洋", "慢直播"],
+      "tags": [
+        "English",
+        "海洋",
+        "慢直播"
+      ],
       "verified": true
     },
     {
@@ -313,7 +434,11 @@
       "language": "English",
       "url": "https://nationalzoo.si.edu/webcams",
       "desc": "美国史密森尼国家动物园官方动物摄像头，大熊猫、象群等。",
-      "tags": ["English", "动物", "慢直播"],
+      "tags": [
+        "English",
+        "动物",
+        "慢直播"
+      ],
       "verified": true
     },
     {
@@ -325,7 +450,11 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv11/",
       "desc": "央视戏曲频道官方直播页，京剧、越剧等戏曲节目。",
-      "tags": ["央视", "戏曲", "文化"],
+      "tags": [
+        "央视",
+        "戏曲",
+        "文化"
+      ],
       "verified": true
     },
     {
@@ -337,7 +466,299 @@
       "language": "中文",
       "url": "https://tv.cctv.com/live/cctv15/",
       "desc": "央视音乐频道官方直播页，音乐节目与演出。",
-      "tags": ["央视", "音乐", "文化"],
+      "tags": [
+        "央视",
+        "音乐",
+        "文化"
+      ],
+      "verified": true
+    },
+    {
+      "id": "france24",
+      "name": "France 24 English",
+      "org": "France Médias Monde",
+      "category": "news",
+      "region": "法国",
+      "language": "English",
+      "url": "https://www.france24.com/en/live",
+      "desc": "法国国际新闻频道 English 官方直播页，24 小时国际新闻与专题。",
+      "tags": [
+        "国际",
+        "新闻",
+        "英语"
+      ],
+      "verified": true
+    },
+    {
+      "id": "dwnews",
+      "name": "DW News",
+      "org": "Deutsche Welle",
+      "category": "news",
+      "region": "德国",
+      "language": "English",
+      "url": "https://www.dw.com/en/live-tv/s-100825",
+      "desc": "德国之声英语新闻官方直播入口。",
+      "tags": [
+        "国际",
+        "新闻",
+        "欧洲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "abclive",
+      "name": "ABC News Live",
+      "org": "ABC News",
+      "category": "news",
+      "region": "美国",
+      "language": "English",
+      "url": "https://abcnews.go.com/Live",
+      "desc": "美国 ABC News 官方 24 小时直播流页面。",
+      "tags": [
+        "美国",
+        "新闻",
+        "英语"
+      ],
+      "verified": true
+    },
+    {
+      "id": "wion",
+      "name": "WION Live",
+      "org": "WION",
+      "category": "news",
+      "region": "印度",
+      "language": "English",
+      "url": "https://www.wionews.com/live-tv",
+      "desc": "印度 WION 英语国际新闻官方直播页。",
+      "tags": [
+        "印度",
+        "国际",
+        "新闻"
+      ],
+      "verified": true
+    },
+    {
+      "id": "trtworld",
+      "name": "TRT World Live",
+      "org": "TRT",
+      "category": "news",
+      "region": "土耳其",
+      "language": "English",
+      "url": "https://www.trtworld.com/live",
+      "desc": "土耳其 TRT World 英语国际新闻官方直播入口。",
+      "tags": [
+        "国际",
+        "新闻",
+        "中东"
+      ],
+      "verified": true
+    },
+    {
+      "id": "arirang",
+      "name": "Arirang TV",
+      "org": "Arirang",
+      "category": "news",
+      "region": "韩国",
+      "language": "English",
+      "url": "https://www.arirang.com/live",
+      "desc": "韩国阿里郎国际电视台官方直播页。",
+      "tags": [
+        "韩国",
+        "国际",
+        "文化"
+      ],
+      "verified": true
+    },
+    {
+      "id": "fifaplus",
+      "name": "FIFA+",
+      "org": "FIFA",
+      "category": "sports",
+      "region": "国际",
+      "language": "多语言",
+      "url": "https://www.fifa.com/en/fifa-plus",
+      "desc": "国际足联官方免费内容平台，赛事集锦与部分直播以官方排期为准。",
+      "tags": [
+        "足球",
+        "赛事",
+        "集锦"
+      ],
+      "verified": true
+    },
+    {
+      "id": "redbulltv",
+      "name": "Red Bull TV",
+      "org": "Red Bull",
+      "category": "sports",
+      "region": "国际",
+      "language": "English",
+      "url": "https://www.redbull.com/int-en/tv/",
+      "desc": "Red Bull TV 官方免费极限运动与音乐直播入口。",
+      "tags": [
+        "极限运动",
+        "音乐",
+        "直播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "bloomberglive",
+      "name": "Bloomberg Television Live",
+      "org": "Bloomberg",
+      "category": "finance",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.bloomberg.com/live",
+      "desc": "彭博电视官方直播页，市场与财经节目。",
+      "tags": [
+        "财经",
+        "市场",
+        "英语"
+      ],
+      "verified": true
+    },
+    {
+      "id": "yahoofinance",
+      "name": "Yahoo Finance Live",
+      "org": "Yahoo Finance",
+      "category": "finance",
+      "region": "美国",
+      "language": "English",
+      "url": "https://finance.yahoo.com/live/",
+      "desc": "Yahoo Finance 官方市场直播与节目入口。",
+      "tags": [
+        "财经",
+        "美股",
+        "直播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX Launch Webcast",
+      "org": "SpaceX",
+      "category": "tech",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.spacex.com/launches/",
+      "desc": "SpaceX 官方发射任务页面，直播入口以任务页为准。",
+      "tags": [
+        "航天",
+        "火箭",
+        "发射"
+      ],
+      "verified": true
+    },
+    {
+      "id": "blueorigin",
+      "name": "Blue Origin Live",
+      "org": "Blue Origin",
+      "category": "tech",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.blueorigin.com/",
+      "desc": "Blue Origin 官方任务与直播入口，含发射与试飞。",
+      "tags": [
+        "航天",
+        "火箭",
+        "直播"
+      ],
+      "verified": true
+    },
+    {
+      "id": "rocketlab",
+      "name": "Rocket Lab Live",
+      "org": "Rocket Lab",
+      "category": "tech",
+      "region": "新西兰",
+      "language": "English",
+      "url": "https://www.rocketlabusa.com/live-stream/",
+      "desc": "Rocket Lab 官方发射直播页。",
+      "tags": [
+        "航天",
+        "火箭",
+        "新西兰"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sdzoocams",
+      "name": "San Diego Zoo Live Cams",
+      "org": "San Diego Zoo",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://zoo.sandiegozoo.org/live-cams",
+      "desc": "圣迭戈动物园官方动物摄像头页面，含企鹅、长颈鹿等。",
+      "tags": [
+        "动物",
+        "摄像头",
+        "自然"
+      ],
+      "verified": true
+    },
+    {
+      "id": "houstonzoo",
+      "name": "Houston Zoo Webcams",
+      "org": "Houston Zoo",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://www.houstonzoo.org/explore/webcams/",
+      "desc": "休斯敦动物园官方摄像头，含长颈鹿与大象展区。",
+      "tags": [
+        "动物",
+        "摄像头",
+        "自然"
+      ],
+      "verified": true
+    },
+    {
+      "id": "katmai",
+      "name": "Katmai Brown Bear Cams",
+      "org": "explore.org",
+      "category": "nature",
+      "region": "美国",
+      "language": "English",
+      "url": "https://explore.org/livecams/brown-bears/brown-bear-salmon-cams",
+      "desc": "explore.org 卡特迈棕熊吃鲑鱼慢直播入口。",
+      "tags": [
+        "棕熊",
+        "慢直播",
+        "自然"
+      ],
+      "verified": true
+    },
+    {
+      "id": "boilerroom",
+      "name": "Boiler Room",
+      "org": "Boiler Room",
+      "category": "culture",
+      "region": "英国",
+      "language": "English",
+      "url": "https://boilerroom.tv/",
+      "desc": "Boiler Room 官方音乐现场与 DJ 演出平台。",
+      "tags": [
+        "音乐",
+        "现场",
+        "DJ"
+      ],
+      "verified": true
+    },
+    {
+      "id": "radiofrance",
+      "name": "Radio France Live",
+      "org": "Radio France",
+      "category": "culture",
+      "region": "法国",
+      "language": "Français",
+      "url": "https://www.radiofrance.fr/",
+      "desc": "法国广播电台官方直播与点播入口，含音乐与文化频道。",
+      "tags": [
+        "广播",
+        "音乐",
+        "法国"
+      ],
       "verified": true
     }
   ]
