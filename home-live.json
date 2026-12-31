@@ -1,0 +1,24 @@
+{
+  "zh": [
+    "cctv1",
+    "cctv13",
+    "cctv5",
+    "cctv6",
+    "cctv8",
+    "hunan",
+    "zhejiang",
+    "dongfang"
+  ],
+  "en": [
+    "abclive",
+    "cbsnews",
+    "nbcnews",
+    "cnn",
+    "livenowfox",
+    "skynews",
+    "aljazeera",
+    "bbc-iplayer"
+  ],
+  "updatedAt": "2026-12-31",
+  "note": "首页顶部 8+8 直播入口。全部为官方直达链接，新窗口打开，不内嵌播放器，也不承诺正在直播；链接可播性以官方页面为准。节目单与临时调整以官方为准，构建时校验 id 存在且 lastStatus 不为 notfound。"
+}

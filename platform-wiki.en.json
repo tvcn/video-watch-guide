@@ -1,0 +1,1269 @@
+{
+  "meta": {
+    "title": "Platform guide",
+    "updatedAt": "2026-12-31",
+    "note": "English guides to 30 major video platforms: what each one is, what to watch, access, region and language notes, FAQs and the official entry. Prices and catalogues change; check the official site."
+  },
+  "items": [
+    {
+      "id": "bilibili",
+      "name": "Bilibili",
+      "domain": "bilibili.com",
+      "url": "https://www.bilibili.com/",
+      "summary": "Bilibili is China’s leading interest-community video platform, known for mid- and long-form knowledge, technology, animation and creator videos.",
+      "points": [
+        "Knowledge, tech, software and humanities explainers, often as multi-part series.",
+        "Anime, donghua and film commentary; some titles are region-locked.",
+        "Live streams, study-with-me sessions and creator tutorials.",
+        "Most creator videos play on the web; 1080p+ quality and some anime need an account or premium membership."
+      ],
+      "access": "Free for most uploads; premium for some anime, films and high bitrate.",
+      "login": "Not required for most videos; account or premium for higher quality and some licensed titles.",
+      "region": "Mainland China; anime and licensed content vary by region.",
+      "faq": [
+        {
+          "q": "Do I need an account to watch?",
+          "a": "Most creator videos and live streams play without an account. Some licensed anime and 1080p+ quality require sign-in or premium."
+        },
+        {
+          "q": "How do I find a structured course?",
+          "a": "Search a topic plus “tutorial” or “series”, then pick playlists with a clear episode list and recent updates."
+        }
+      ],
+      "related": [
+        "youtube",
+        "douyin",
+        "icourse163"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Bilibili official site",
+          "url": "https://www.bilibili.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "douyin",
+      "name": "Douyin",
+      "domain": "douyin.com",
+      "url": "https://www.douyin.com/",
+      "summary": "Douyin is the Chinese short-video and live-streaming platform (the sister app of TikTok), best known for trend discovery and live commerce.",
+      "points": [
+        "Trending news, food, travel, lifestyle and quick knowledge clips.",
+        "Brand live rooms and local-life promotions.",
+        "Search a topic or creator name to reach public videos and some live streams on the web.",
+        "Without an account the web version limits playback, quality and live-room features."
+      ],
+      "access": "Free to watch; live commerce and tips follow platform rules.",
+      "login": "Account required for interaction and most full live experiences.",
+      "region": "Mainland China.",
+      "faq": [
+        {
+          "q": "Can I watch live streams on the web?",
+          "a": "Some official and brand live rooms open on the web, but the full list, quality and chat work better in the official app."
+        },
+        {
+          "q": "Is it good for learning?",
+          "a": "Useful for quick tips, not for structured courses; use a specific search term and move to Bilibili or a MOOC for full lessons."
+        }
+      ],
+      "related": [
+        "tiktok",
+        "bilibili",
+        "kuaishou"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "live-sports-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Douyin official site",
+          "url": "https://www.douyin.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "kuaishou",
+      "name": "Kuaishou",
+      "domain": "kuaishou.com",
+      "url": "https://www.kuaishou.com/",
+      "summary": "Kuaishou is a short-video and live-streaming platform with a strong focus on everyday life, local communities, talent shows and short dramas.",
+      "points": [
+        "Short dramas, rural life, food, crafts and live talent shows.",
+        "Creator live rooms and replay clips.",
+        "Search a creator or drama title on the web to reach public videos.",
+        "Sign-in is needed for following, comments and full live features."
+      ],
+      "access": "Free to watch; live tips and shopping follow platform rules.",
+      "login": "Mostly free to browse; account for interaction and following.",
+      "region": "Mainland China.",
+      "faq": [
+        {
+          "q": "Kuaishou or Douyin?",
+          "a": "Both are short-video platforms; Kuaishou leans toward everyday life and live communities, while Douyin is faster for trends. Try both with the same keyword."
+        },
+        {
+          "q": "Can I follow a short drama on the web?",
+          "a": "Public compilations may be visible, but full serials and reminders are best in the official app."
+        }
+      ],
+      "related": [
+        "douyin",
+        "bilibili",
+        "hongguo"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Kuaishou official site",
+          "url": "https://www.kuaishou.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "vqq",
+      "name": "Tencent Video",
+      "domain": "v.qq.com",
+      "url": "https://v.qq.com/",
+      "summary": "Tencent Video is a major Chinese long-form platform covering dramas, films, variety, anime, documentaries and sports.",
+      "points": [
+        "Chinese dramas, variety shows and anime; many new releases need VIP.",
+        "Tencent Sports for NBA and football, often sold separately.",
+        "Documentaries, kids’ animation and talk shows.",
+        "The web player works directly; non-members get ads and previews only on some titles."
+      ],
+      "access": "Free with ads for basic content; VIP or separate purchases for premium dramas, films and sport.",
+      "login": "Not required to browse; account and membership for HD and premium titles.",
+      "region": "Mainland China; WeTV serves some international audiences.",
+      "faq": [
+        {
+          "q": "Does the web version work without an app?",
+          "a": "Yes. Search the title on the official site and play in the browser; some rights-restricted titles require membership or a mainland network."
+        },
+        {
+          "q": "What if a show is not available?",
+          "a": "Check which platform holds the rights in your region; outside mainland China, some titles move to WeTV."
+        }
+      ],
+      "related": [
+        "wetv",
+        "iqiyi",
+        "mgtv"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Tencent Video official site",
+          "url": "https://v.qq.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "iqiyi",
+      "name": "iQIYI",
+      "domain": "iqiyi.com",
+      "url": "https://www.iqiyi.com/",
+      "summary": "iQIYI is a major Chinese streaming platform with dramas, films, variety, anime and sports, known for original series and its Mystery Theatre slate.",
+      "points": [
+        "Original and exclusive Chinese dramas, variety and anime.",
+        "Film library and kids’ animation.",
+        "iQIYI Sports for football and tennis, usually requiring a sports membership.",
+        "The web player offers free episodes or previews; premium titles require sign-in and a plan."
+      ],
+      "access": "Free for basic content; membership or single purchases for premium dramas, films and sports.",
+      "login": "Account for membership and HD; not required for free browsing.",
+      "region": "Mainland China; an international edition exists in some regions.",
+      "faq": [
+        {
+          "q": "Is sports membership the same as video membership?",
+          "a": "Usually not. iQIYI Sports is a separate package; check the event page before buying."
+        },
+        {
+          "q": "Why is only the first episode free?",
+          "a": "Many new dramas are VIP-only after the opening episodes; the official page marks VIP episodes clearly."
+        }
+      ],
+      "related": [
+        "vqq",
+        "youku",
+        "tencent-sports"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "live-sports-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "iQIYI official site",
+          "url": "https://www.iqiyi.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "youku",
+      "name": "Youku",
+      "domain": "youku.com",
+      "url": "https://www.youku.com/",
+      "summary": "Youku is Alibaba’s long-form video platform, covering Chinese dramas, films, variety, anime, documentaries and a notable Hong Kong drama library.",
+      "points": [
+        "Chinese dramas, Hong Kong classics and variety shows.",
+        "Films, anime and kids’ content.",
+        "Direct web playback; non-members see ads and previews.",
+        "Some overseas series and films are available in mainland China only."
+      ],
+      "access": "Free with ads; VIP for exclusives, films and HD.",
+      "login": "Not required for basic viewing; account for membership and sync.",
+      "region": "Mainland China; licensed content varies by region.",
+      "faq": [
+        {
+          "q": "What is Youku good for?",
+          "a": "Hong Kong dramas, classic series, Chinese variety and parts of its film library; check VIP labels before starting a new exclusive."
+        },
+        {
+          "q": "Are old dramas restored?",
+          "a": "Some classics have restored versions; choose the quality label on the title page, as original masters may be SD only."
+        }
+      ],
+      "related": [
+        "vqq",
+        "iqiyi",
+        "mgtv"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Youku official site",
+          "url": "https://www.youku.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "mgtv",
+      "name": "Mango TV",
+      "domain": "mgtv.com",
+      "url": "https://www.mgtv.com/",
+      "summary": "Mango TV is Hunan Broadcasting’s streaming platform, built around Hunan Satellite TV variety shows, original series and youth dramas.",
+      "points": [
+        "Hunan TV and Mango original variety shows, often day-and-date with broadcast.",
+        "Youth and urban dramas plus exclusive releases.",
+        "Kids’ animation and documentaries.",
+        "Free episodes carry ads; premium shows offer early access and exclusive dramas need VIP."
+      ],
+      "access": "Free with ads; VIP for early access, exclusives and HD.",
+      "login": "Not required to browse; account for VIP and interactivity.",
+      "region": "Mainland China.",
+      "faq": [
+        {
+          "q": "How is Mango TV related to Hunan TV live?",
+          "a": "Mango TV is Hunan Broadcasting’s official online platform. Use our Live section for the Hunan TV live entry; replays usually live on Mango TV."
+        },
+        {
+          "q": "Is VIP worth it?",
+          "a": "Only if you follow Mango exclusives or want early access to variety shows; otherwise stay on free episodes."
+        }
+      ],
+      "related": [
+        "bilibili",
+        "vqq",
+        "youku"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Mango TV official site",
+          "url": "https://www.mgtv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "migu",
+      "name": "Migu Video",
+      "domain": "miguvideo.com",
+      "url": "https://www.miguvideo.com/",
+      "summary": "Migu Video is China Mobile’s video platform, strong in sports rights, live events and multi-screen access, plus film and TV on demand.",
+      "points": [
+        "Football, basketball, volleyball and other live sports, some requiring a sports pass.",
+        "CCTV and satellite channels plus films, dramas and variety.",
+        "Multi-screen membership across phone, web and TV.",
+        "Sports rights change by season; check the official schedule before buying."
+      ],
+      "access": "Basic entertainment is free; sports passes and some films need payment.",
+      "login": "Account for sports passes and multi-screen rights; free content usually opens without sign-in.",
+      "region": "Mainland China.",
+      "faq": [
+        {
+          "q": "What is Migu mainly used for?",
+          "a": "Live sports and replays first, then CCTV/satellite live TV and on-demand entertainment."
+        },
+        {
+          "q": "Does one sports pass cover every match?",
+          "a": "No. Coverage depends on the competition and package; confirm the specific match on the official schedule page."
+        }
+      ],
+      "related": [
+        "cctv-sports",
+        "tencent-sports",
+        "yangshipin"
+      ],
+      "guides": [
+        "live-sports-guide-en",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "Migu Video official site",
+          "url": "https://www.miguvideo.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "yangshipin",
+      "name": "Yangshipin",
+      "domain": "yangshipin.cn",
+      "url": "https://www.yangshipin.cn/",
+      "summary": "Yangshipin is the official video platform of China Media Group, aggregating CCTV channel live streams, replays and original programmes.",
+      "points": [
+        "Live streams and replays for CCTV-1 to CCTV-17 and CCTV-5+.",
+        "Major galas, sports events, documentaries and news specials.",
+        "Works on web and mobile; some items require an account or app.",
+        "Major-event streams may be rights-restricted; follow the official notice."
+      ],
+      "access": "Mostly free; a few special items follow page rules.",
+      "login": "Usually no sign-in for live channels; account for favourites and some replays.",
+      "region": "Mainland China; some programmes are restricted overseas.",
+      "faq": [
+        {
+          "q": "Can I watch CCTV live on the web?",
+          "a": "Yes. Our Live section lists official entries for each CCTV channel; open the channel page in a browser."
+        },
+        {
+          "q": "Where are programme replays?",
+          "a": "Use the channel schedule on Yangshipin or CCTV.com to pick an aired programme; rights-restricted shows may not be replayable."
+        }
+      ],
+      "related": [
+        "cctv-doc",
+        "cctv-sports",
+        "yangshipin"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "live-sports-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Yangshipin official site",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "hongguo",
+      "name": "Hongguo Short Drama",
+      "domain": "hongguoduanju.com",
+      "url": "https://hongguoduanju.com/",
+      "summary": "Hongguo is ByteDance’s free vertical short-drama platform, offering serialised mini-dramas across romance, period, revenge and urban genres.",
+      "points": [
+        "Vertical short dramas in urban, period, romance and suspense genres.",
+        "Free to watch with ads in many cases; rules vary by title.",
+        "Our Shorts section indexes 80 popular titles with 29 local covers and genre filters.",
+        "Full serials and release updates are usually in the official app; the web is mainly an entry point."
+      ],
+      "access": "Free with ads; titles are not guaranteed to stay free.",
+      "login": "Account for full viewing and following; browsing summaries needs no login.",
+      "region": "Mainland China.",
+      "faq": [
+        {
+          "q": "Can I finish a drama on the web?",
+          "a": "The web usually shows summaries or clips; full viewing is in the official app. We only link to the official entry."
+        },
+        {
+          "q": "How do I choose a short drama?",
+          "a": "Filter by genre on our Shorts page, read the synopsis, then open the official entry and check whether an app is required."
+        }
+      ],
+      "related": [
+        "douyin",
+        "kuaishou",
+        "bilibili"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Hongguo Short Drama official site",
+          "url": "https://hongguoduanju.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "Xiaohongshu (RED)",
+      "domain": "xiaohongshu.com",
+      "url": "https://www.xiaohongshu.com/",
+      "summary": "Xiaohongshu (RED) is a lifestyle community where short videos focus on fashion, food, travel, home, study and local visits.",
+      "points": [
+        "Quick fashion, beauty, cooking and travel tips.",
+        "Study notes, exam experience and workplace advice.",
+        "Local restaurant reviews and lifestyle vlogs; search beats scrolling.",
+        "The web version often asks you to sign in before playing or searching."
+      ],
+      "access": "Free to browse; shopping and local deals follow merchant rules.",
+      "login": "Sign-in usually required on the web for full content.",
+      "region": "Mainland China; overseas access may need a phone number and works differently.",
+      "faq": [
+        {
+          "q": "Do I have to log in on the web?",
+          "a": "Many pages prompt for login and guest access is limited; search snippets may help before signing in."
+        },
+        {
+          "q": "Is it good for systematic learning?",
+          "a": "It is best for inspiration and quick tips; move to Bilibili or a MOOC for a complete course."
+        }
+      ],
+      "related": [
+        "douyin",
+        "bilibili",
+        "icourse163"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Xiaohongshu (RED) official site",
+          "url": "https://www.xiaohongshu.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "weibo-video",
+      "name": "Weibo Video",
+      "domain": "weibo.com",
+      "url": "https://video.weibo.com/",
+      "summary": "Weibo Video is the official video hub of Weibo, fast for breaking-news clips, entertainment moments and creator videos.",
+      "points": [
+        "Breaking-news clips, press conferences and on-the-ground footage.",
+        "Entertainment, trailers and variety-show clips.",
+        "Creator videos and live replay entries.",
+        "Some clips require a Weibo login or open in the app."
+      ],
+      "access": "Free to browse; some content needs login; membership adds perks.",
+      "login": "Login for some videos and search.",
+      "region": "Mainland China; speed and visibility vary overseas.",
+      "faq": [
+        {
+          "q": "How is it different from Weibo itself?",
+          "a": "It is the video aggregation channel of Weibo and shares the same account and content pool; public clips play directly."
+        },
+        {
+          "q": "What should I check in a trending clip?",
+          "a": "Check the posting account, original source and full context; secondary edits can omit crucial context."
+        }
+      ],
+      "related": [
+        "douyin",
+        "bilibili",
+        "1905"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Weibo Video official site",
+          "url": "https://video.weibo.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "1905",
+      "name": "1905 Movie Network",
+      "domain": "1905.com",
+      "url": "https://www.1905.com/",
+      "summary": "1905 Movie Network is CCTV-6’s official film site, offering licensed films, trailers, reviews and film news.",
+      "points": [
+        "Free licensed classic Chinese films and selected modern titles.",
+        "Trailers, behind-the-scenes clips and reviews.",
+        "Search by title or genre; some films need a login.",
+        "The catalogue changes with rights; follow the on-page payment or membership label."
+      ],
+      "access": "Most films free; some new titles or sections need login or payment.",
+      "login": "Login for some films.",
+      "region": "Mainland China; some titles are geo-restricted.",
+      "faq": [
+        {
+          "q": "Is 1905 free?",
+          "a": "Most classic Chinese films and trailers are free; a few new titles or special sections may charge or require login."
+        },
+        {
+          "q": "Why does a video fail to open?",
+          "a": "Rights may have expired or the title is region-locked; try another entry on the official site."
+        }
+      ],
+      "related": [
+        "cctv-doc",
+        "bilibili",
+        "pbs"
+      ],
+      "guides": [
+        "documentary-youtube-guide-en",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "1905 Movie Network official site",
+          "url": "https://www.1905.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "icourse163",
+      "name": "China University MOOC",
+      "domain": "icourse163.org",
+      "url": "https://www.icourse163.org/",
+      "summary": "China University MOOC aggregates university courses and lecture videos for structured study rather than short-form browsing.",
+      "points": [
+        "Computer science, languages, business, science and general education.",
+        "Courses run by week with videos, quizzes, discussion and final tests.",
+        "Most courses are free to audit; verified certificates usually cost money.",
+        "An account tracks progress; some courses follow a set schedule."
+      ],
+      "access": "Free to audit; certificates and some services are paid.",
+      "login": "Account required to enrol and track progress.",
+      "region": "Mainland China; courses are mainly in Chinese.",
+      "faq": [
+        {
+          "q": "Do certificates cost money?",
+          "a": "Most courses are free to audit; verified certificates or credit services are priced on the course page."
+        },
+        {
+          "q": "Can I watch after the course ends?",
+          "a": "Some courses keep replays open, others only run during the scheduled session; check the course page before enrolling."
+        }
+      ],
+      "related": [
+        "xuetangx",
+        "open163",
+        "smartedu"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "China University MOOC official site",
+          "url": "https://www.icourse163.org/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "babybus",
+      "name": "BabyBus",
+      "domain": "babybus.com",
+      "url": "https://www.babybus.com/",
+      "summary": "BabyBus is a children’s brand for nursery rhymes, animation and early learning, with official songs, stories and games.",
+      "points": [
+        "Nursery rhymes, bedtime stories and habit-building cartoons for ages 0–6.",
+        "Colours, numbers, animals and preschool concepts.",
+        "The website shows selected official content and app introductions; the full library is in the official app.",
+        "Parents can pick by age and topic and limit session length."
+      ],
+      "access": "Website content is free; the app has free and in-app purchase content.",
+      "login": "Most website content needs no login.",
+      "region": "Mainland China and Chinese-speaking families worldwide; multiple languages.",
+      "faq": [
+        {
+          "q": "Can I watch cartoons on the BabyBus site?",
+          "a": "Some official songs and clips are available; full series are usually in the official app. We only link to the official entry."
+        },
+        {
+          "q": "What age is it for?",
+          "a": "Nursery rhymes and early-learning cartoons target roughly ages 0–6; co-view and limit screen time."
+        }
+      ],
+      "related": [
+        "pinkfong",
+        "cocomelon",
+        "supersimple"
+      ],
+      "guides": [
+        "kids-video-guide-en",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "BabyBus official site",
+          "url": "https://www.babybus.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "domain": "youtube.com",
+      "url": "https://www.youtube.com/",
+      "summary": "YouTube is the world’s largest video platform, spanning music, tutorials, news, sport, documentaries and creator content, with availability varying by country and account.",
+      "points": [
+        "Official channels for news organisations, broadcasters, sports leagues, museums and universities.",
+        "Tutorials, reviews, podcasts, music videos and long-form documentaries.",
+        "Live streams and premieres for news, esports, launches and creators.",
+        "Sign-in for subscriptions and age-restricted videos; some regions need additional access."
+      ],
+      "access": "Free with ads; YouTube Premium removes ads and adds offline viewing.",
+      "login": "Mostly free to browse; subscriptions, playlists and age-restricted videos need an account.",
+      "region": "Global, with content and features varying by country.",
+      "faq": [
+        {
+          "q": "How do I confirm an official channel?",
+          "a": "Look for the verification badge, the website link in the channel description and sources in the video description; do not trust a channel name alone."
+        },
+        {
+          "q": "Why is a video unavailable?",
+          "a": "It may be private, region-locked, age-restricted or require sign-in; check the official channel or a press release."
+        }
+      ],
+      "related": [
+        "bilibili",
+        "tiktok",
+        "twitch"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "YouTube official site",
+          "url": "https://www.youtube.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "domain": "netflix.com",
+      "url": "https://www.netflix.com/",
+      "summary": "Netflix is a global subscription streaming service known for original series, films, documentaries and reality shows, with libraries that differ by country.",
+      "points": [
+        "Netflix originals across drama, film, documentary and reality.",
+        "Country-specific catalogues: the same account sees different titles abroad.",
+        "Multiple profiles and devices; some plans are ad-supported.",
+        "Requires a paid subscription; prices and plans vary by region."
+      ],
+      "access": "Paid subscription; some regions offer a cheaper ad-supported plan.",
+      "login": "Account and active subscription required.",
+      "region": "Many countries; catalogue varies by licensing region.",
+      "faq": [
+        {
+          "q": "Netflix or YouTube?",
+          "a": "Netflix is for original series and films; YouTube is for free tutorials, news and creators. They serve different needs."
+        },
+        {
+          "q": "Why can’t I find a title?",
+          "a": "Catalogues are region-specific and titles come and go; trust the official search in your region."
+        }
+      ],
+      "related": [
+        "disneyplus",
+        "primevideo",
+        "max"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "us-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "Netflix official site",
+          "url": "https://www.netflix.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "primevideo",
+      "name": "Prime Video",
+      "domain": "primevideo.com",
+      "url": "https://www.primevideo.com/",
+      "summary": "Prime Video is Amazon’s streaming service with films, series, originals, live sport and optional add-on channels.",
+      "points": [
+        "Prime originals, films and live sport where available.",
+        "Some titles are included with Prime; others are rent-to-buy.",
+        "Prime Video Channels adds third-party subscriptions.",
+        "Catalogue and sports rights differ by country; prices follow the local site."
+      ],
+      "access": "Included with Prime for some titles; new films, sport and add-on channels may cost extra.",
+      "login": "Amazon account plus active subscription or purchase.",
+      "region": "Many countries with regional catalogues.",
+      "faq": [
+        {
+          "q": "Do I need Prime membership?",
+          "a": "Some titles need Prime, while new releases can be rented or bought; compare the price of a rental with a month of membership."
+        },
+        {
+          "q": "Is all sport included?",
+          "a": "No. Sports rights and add-on channels are often separate; check the official event page before subscribing."
+        }
+      ],
+      "related": [
+        "netflix",
+        "disneyplus",
+        "espn"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "live-sports-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Prime Video official site",
+          "url": "https://www.primevideo.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "disneyplus",
+      "name": "Disney+",
+      "domain": "disneyplus.com",
+      "url": "https://www.disneyplus.com/",
+      "summary": "Disney+ is Disney’s subscription service bundling Disney, Pixar, Marvel, Star Wars, National Geographic and Star in some regions, strong for family viewing.",
+      "points": [
+        "Disney and Pixar animation, Marvel and Star Wars.",
+        "National Geographic documentaries and kids’ shows.",
+        "Star hub in some regions adds broader series and films.",
+        "Plan prices and ad-supported tiers vary by country."
+      ],
+      "access": "Paid subscription; ad-supported plans exist in some regions.",
+      "login": "Account and subscription required.",
+      "region": "Many countries; catalogue and Star content vary by region.",
+      "faq": [
+        {
+          "q": "Is Disney+ good for children?",
+          "a": "The kids’ hub is strong, but set parental controls by rating; ratings and titles differ by country."
+        },
+        {
+          "q": "How is it related to Hulu?",
+          "a": "Both are Disney-owned and bundled in the US; elsewhere Star often carries part of the general-entertainment catalogue."
+        }
+      ],
+      "related": [
+        "netflix",
+        "hulu",
+        "appletv"
+      ],
+      "guides": [
+        "kids-video-guide-en",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "Disney+ official site",
+          "url": "https://www.disneyplus.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "max",
+      "name": "Max",
+      "domain": "max.com",
+      "url": "https://www.max.com/",
+      "summary": "Max is Warner Bros. Discovery’s streaming service, anchored by HBO originals, Warner films, DC and documentaries.",
+      "points": [
+        "HBO originals and limited series, Warner Bros. films and DC titles.",
+        "Documentaries and Discovery content.",
+        "Some plans include sport or live channels depending on region.",
+        "Available in the US and selected countries; catalogue varies."
+      ],
+      "access": "Paid subscription; plans vary by region.",
+      "login": "Account and subscription required.",
+      "region": "US and selected countries; availability can change.",
+      "faq": [
+        {
+          "q": "How is Max related to HBO?",
+          "a": "Max is the platform; HBO is its flagship content brand. HBO series usually arrive on Max, subject to local availability."
+        },
+        {
+          "q": "What if an old HBO show is missing?",
+          "a": "Search Max in your region; if absent, rights may have expired or the title may be restricted. Avoid unofficial mirrors."
+        }
+      ],
+      "related": [
+        "hulu",
+        "primevideo",
+        "appletv"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "us-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "Max official site",
+          "url": "https://www.max.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "domain": "hulu.com",
+      "url": "https://www.hulu.com/",
+      "summary": "Hulu is a US streaming service with current-season TV, films, originals and the Hulu + Live TV package.",
+      "points": [
+        "Next-day US network TV, Hulu originals and films.",
+        "Hulu + Live TV with live channels and cloud DVR.",
+        "Often bundled with Disney+.",
+        "Primarily for US users with US payment and network access."
+      ],
+      "access": "Paid plans, some ad-supported; live TV costs more.",
+      "login": "Account and subscription required.",
+      "region": "United States.",
+      "faq": [
+        {
+          "q": "Can I watch Hulu outside the US?",
+          "a": "Hulu is geo-restricted to the US and needs US payment and network access; it is not directly available in mainland China."
+        },
+        {
+          "q": "Hulu or Disney+?",
+          "a": "In the US, Hulu is stronger for current TV and live TV, Disney+ for family franchises; a bundle covers both."
+        }
+      ],
+      "related": [
+        "disneyplus",
+        "max",
+        "netflix"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "us-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "Hulu official site",
+          "url": "https://www.hulu.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "appletv",
+      "name": "Apple TV+",
+      "domain": "apple.com",
+      "url": "https://tv.apple.com/",
+      "summary": "Apple TV+ is Apple’s subscription service for original series and films, small in volume but high in original production, available on the web and Apple devices.",
+      "points": [
+        "Apple original series, films and documentaries.",
+        "Trailers and programme pages on the web.",
+        "Family sharing and offline downloads in the app.",
+        "Requires an Apple ID and subscription; catalogue varies slightly by region."
+      ],
+      "access": "Paid subscription, often with a new-user trial; some titles sold separately.",
+      "login": "Apple ID and subscription required.",
+      "region": "Many countries.",
+      "faq": [
+        {
+          "q": "Apple TV+ or the Apple TV app?",
+          "a": "Apple TV+ is the subscription; the Apple TV app is the player and store. Subscribe to TV+ to watch its originals."
+        },
+        {
+          "q": "Is it worth subscribing?",
+          "a": "The library is originals-led and updates are slower; subscribe for a month when a specific show interests you."
+        }
+      ],
+      "related": [
+        "netflix",
+        "disneyplus",
+        "primevideo"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Apple TV+ official site",
+          "url": "https://tv.apple.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "domain": "twitch.tv",
+      "url": "https://www.twitch.tv/",
+      "summary": "Twitch is Amazon’s live-streaming platform focused on gaming, esports and creator communities, with chat as a core part of the experience.",
+      "points": [
+        "Game streams, esports and developer broadcasts.",
+        "Music, art and Just Chatting channels.",
+        "Free VODs and clips after live broadcasts.",
+        "Watching is free; an account is needed to chat and follow."
+      ],
+      "access": "Free to watch; channel subscriptions, Bits and Turbo are paid.",
+      "login": "Not needed to watch public streams; account for chat and following.",
+      "region": "Global, with some region and age restrictions.",
+      "faq": [
+        {
+          "q": "Can I watch Twitch without logging in?",
+          "a": "Public live streams and VODs usually play, but chat, following and age-restricted channels need an account."
+        },
+        {
+          "q": "Where are past broadcasts?",
+          "a": "Use the channel’s Videos or Clips tab; many creators also post highlights to their official YouTube channel."
+        }
+      ],
+      "related": [
+        "youtube",
+        "bilibili",
+        "douyin"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "live-sports-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Twitch official site",
+          "url": "https://www.twitch.tv/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "domain": "tiktok.com",
+      "url": "https://www.tiktok.com/",
+      "summary": "TikTok is the international short-video platform from ByteDance, offering vertical videos, live streams and creator content worldwide.",
+      "points": [
+        "Global trends, challenges, music and lifestyle clips.",
+        "Official accounts from newsrooms and brands for first-hand clips.",
+        "Live streams and creator content, with feeds differing by region.",
+        "Not directly available in mainland China; needs an overseas network and account."
+      ],
+      "access": "Free to watch; live gifts and shopping follow local rules.",
+      "login": "Sign-in for some browsing and all interaction and posting.",
+      "region": "Most countries, with region-specific content.",
+      "faq": [
+        {
+          "q": "How is TikTok different from Douyin?",
+          "a": "Both are ByteDance products but serve different markets with separate accounts and content libraries."
+        },
+        {
+          "q": "How do I find reliable news?",
+          "a": "Follow verified news accounts and open the original source linked in the caption; do not rely on secondary edits alone."
+        }
+      ],
+      "related": [
+        "douyin",
+        "youtube",
+        "twitch"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "us-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "TikTok official site",
+          "url": "https://www.tiktok.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "domain": "crunchyroll.com",
+      "url": "https://www.crunchyroll.com/",
+      "summary": "Crunchyroll is an anime-focused streaming service with simulcast seasons, classics, anime films and some Asian live-action drama.",
+      "points": [
+        "Seasonal anime simulcasts, classics and films.",
+        "Subtitles vary by title and region, often including English and several other languages.",
+        "Some titles are free with ads; most new seasons need membership.",
+        "Not directly available in mainland China."
+      ],
+      "access": "Some free ad-supported titles; most simulcasts and the full library need membership.",
+      "login": "An account is needed even for some free viewing.",
+      "region": "Many countries worldwide, excluding mainland China and other unlaunched regions.",
+      "faq": [
+        {
+          "q": "Are subtitles available in my language?",
+          "a": "Subtitle languages vary by title and region; check the episode page’s subtitle list before subscribing."
+        },
+        {
+          "q": "Are new episodes simulcast?",
+          "a": "Most seasonal titles arrive within hours of Japanese broadcast, but delays and region rights differ by title."
+        }
+      ],
+      "related": [
+        "bilibili",
+        "netflix",
+        "primevideo"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Crunchyroll official site",
+          "url": "https://www.crunchyroll.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "wetv",
+      "name": "WeTV",
+      "domain": "wetv.vip",
+      "url": "https://www.wetv.vip/",
+      "summary": "WeTV is Tencent Video’s international service for Chinese dramas, variety, animation and selected films, usually with multilingual subtitles.",
+      "points": [
+        "Chinese period, urban and romance dramas plus variety.",
+        "Subtitles often include English, Thai, Spanish and more.",
+        "Free and VIP titles are mixed; hit dramas usually need VIP.",
+        "Catalogue varies substantially by country and rights."
+      ],
+      "access": "Some free episodes; VIP for hit dramas and HD.",
+      "login": "Account required to watch; some free items open directly.",
+      "region": "Southeast Asia, North America, Europe and other overseas markets, excluding mainland China.",
+      "faq": [
+        {
+          "q": "Is WeTV membership the same as Tencent Video in China?",
+          "a": "No. WeTV is a separate international service with its own accounts and subscriptions."
+        },
+        {
+          "q": "Why use WeTV for Chinese dramas?",
+          "a": "Rights are sold by region; some dramas are only available outside mainland China through WeTV. Search the title first."
+        }
+      ],
+      "related": [
+        "vqq",
+        "iqiyi",
+        "youku"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "WeTV official site",
+          "url": "https://www.wetv.vip/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "domain": "espn.com",
+      "url": "https://www.espn.com/",
+      "summary": "ESPN is a US sports media hub for news, scores, shows and Watch live entries; live viewing usually needs a TV provider login or ESPN+.",
+      "points": [
+        "NBA, NFL, MLB, college sports and football news and scores.",
+        "ESPN Watch leads to TV-provider authentication or ESPN+.",
+        "Studio shows, analysis and sports documentaries.",
+        "Rights and availability differ sharply outside the US."
+      ],
+      "access": "News and scores are free; live streams need a TV subscription or ESPN+.",
+      "login": "TV-provider or ESPN account for live streams.",
+      "region": "Primarily the US; some news and text are global.",
+      "faq": [
+        {
+          "q": "ESPN or ESPN+?",
+          "a": "ESPN is the cable network and website; ESPN+ is a separate paid streaming service and does not include all ESPN TV channel content."
+        },
+        {
+          "q": "How do I watch without US cable?",
+          "a": "Free news, scores and some clips are open; live streams need a legitimate TV service or ESPN+ in a supported region."
+        }
+      ],
+      "related": [
+        "espnplus",
+        "nflplus",
+        "fifa"
+      ],
+      "guides": [
+        "live-sports-guide-en",
+        "us-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "ESPN official site",
+          "url": "https://www.espn.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "pbs",
+      "name": "PBS",
+      "domain": "pbs.org",
+      "url": "https://www.pbs.org/",
+      "summary": "PBS is the US public broadcasting service, offering news, documentaries, culture, kids’ content and local station programmes, much of it free online.",
+      "points": [
+        "PBS NewsHour, Frontline, Nature and NOVA.",
+        "PBS KIDS children’s shows and learning resources.",
+        "Local station programmes vary by region.",
+        "Some titles are time-limited or region-restricted; PBS Passport adds more for members."
+      ],
+      "access": "Much content is free; PBS Passport is a member benefit.",
+      "login": "Most content needs no login; Passport requires a member account.",
+      "region": "Primarily the US; some news and documentaries are global.",
+      "faq": [
+        {
+          "q": "Can I watch PBS outside the US?",
+          "a": "News and some documentaries are accessible, but certain videos are geo-blocked; follow the on-page notice."
+        },
+        {
+          "q": "How is PBS KIDS related?",
+          "a": "PBS KIDS is PBS’s children’s brand with its own free site of shows and games at pbskids.org."
+        }
+      ],
+      "related": [
+        "pbskids",
+        "nprmusic",
+        "bbc-iplayer"
+      ],
+      "guides": [
+        "public-broadcaster-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "PBS official site",
+          "url": "https://www.pbs.org/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "bbc-iplayer",
+      "name": "BBC iPlayer",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/iplayer",
+      "summary": "BBC iPlayer is the BBC’s official on-demand and live platform for BBC channels, documentaries, drama and news in the UK.",
+      "points": [
+        "Live channels and catch-up for BBC One, BBC Two and more.",
+        "BBC documentaries, drama, comedy and children’s shows.",
+        "Requires a UK location and a TV licence for live and most on-demand viewing.",
+        "Not directly available to overseas viewers."
+      ],
+      "access": "Free to use in the UK with a TV licence; no separate subscription.",
+      "login": "BBC account and TV licence confirmation required.",
+      "region": "United Kingdom.",
+      "faq": [
+        {
+          "q": "Can I use BBC iPlayer in mainland China?",
+          "a": "No. It is geo-restricted to the UK and needs a TV licence; overseas viewers can read BBC News and watch some official clips."
+        },
+        {
+          "q": "Are BBC shows on YouTube official?",
+          "a": "BBC Earth, BBC News and other official channels post clips and some full programmes, but not the full iPlayer catalogue."
+        }
+      ],
+      "related": [
+        "pbs",
+        "tubi",
+        "youtube"
+      ],
+      "guides": [
+        "public-broadcaster-guide",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "BBC iPlayer official site",
+          "url": "https://www.bbc.co.uk/iplayer"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "tubi",
+      "name": "Tubi",
+      "domain": "tubitv.com",
+      "url": "https://tubitv.com/",
+      "summary": "Tubi is Fox’s free ad-supported streaming service with films, series, documentaries and live channels, mainly for US viewers.",
+      "points": [
+        "Free films, series, anime and reality shows with ads.",
+        "Genre browsing with a deep catalogue of older and genre titles.",
+        "Some live channels and sports content.",
+        "Primarily US; access and catalogue are limited elsewhere."
+      ],
+      "access": "Completely free with ads.",
+      "login": "No login needed; optional account for watchlists.",
+      "region": "Primarily the US, with limited availability elsewhere.",
+      "faq": [
+        {
+          "q": "Is Tubi really free?",
+          "a": "Yes, it is ad-supported and needs no subscription, but titles rotate and may leave the catalogue."
+        },
+        {
+          "q": "Can I use Tubi from China?",
+          "a": "It generally needs a US network and is geo-restricted; outside supported regions it will not play normally."
+        }
+      ],
+      "related": [
+        "roku",
+        "plex",
+        "samsungtvplus"
+      ],
+      "guides": [
+        "english-free-tv-guide",
+        "documentary-youtube-guide-en"
+      ],
+      "sources": [
+        {
+          "label": "Tubi official site",
+          "url": "https://tubitv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    }
+  ]
+}

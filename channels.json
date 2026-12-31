@@ -1,0 +1,1439 @@
+{
+  "meta": {
+    "title": "央视频道与头部卫视百科",
+    "updatedAt": "2026-12-31",
+    "note": "18 个央视频道品牌 + 14 家头部卫视，共 32 页。每页说明频道定位、常设栏目、官方观看入口与常见问题；节目排播与版权以官方为准。"
+  },
+  "items": [
+    {
+      "slug": "cctv1",
+      "liveId": "cctv1",
+      "name": "CCTV-1 综合",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "中央广播电视总台综合频道，新闻、重大报道、文化节目和黄金档电视剧并重。",
+      "programs": [
+        "新闻联播",
+        "焦点访谈",
+        "今日说法",
+        "开讲啦"
+      ],
+      "watch": "央视网官方直播页直接提供 CCTV-1 直播，节目单与回看可在同一官方页面选择；大型直播以总台排播为准。",
+      "faq": [
+        {
+          "q": "CCTV-1 综合主要看什么？",
+          "a": "中央广播电视总台综合频道，新闻、重大报道、文化节目和黄金档电视剧并重。 常设栏目包括《新闻联播》《焦点访谈》《今日说法》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-1 综合官方直播？",
+          "a": "央视网官方直播页直接提供 CCTV-1 直播，节目单与回看可在同一官方页面选择；大型直播以总台排播为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "cctv5",
+        "cctv2"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-1 综合 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv1/"
+        },
+        {
+          "label": "CCTV-1 综合 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv2",
+      "liveId": "cctv2",
+      "name": "CCTV-2 财经",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "财经频道，覆盖宏观经济、市场资讯、消费与生活服务。",
+      "programs": [
+        "第一时间",
+        "经济半小时",
+        "消费主张",
+        "回家吃饭"
+      ],
+      "watch": "央视网 CCTV-2 官方直播页免费观看；财经数据与节目回看以央视网页面为准。",
+      "faq": [
+        {
+          "q": "CCTV-2 财经主要看什么？",
+          "a": "财经频道，覆盖宏观经济、市场资讯、消费与生活服务。 常设栏目包括《第一时间》《经济半小时》《消费主张》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-2 财经官方直播？",
+          "a": "央视网 CCTV-2 官方直播页免费观看；财经数据与节目回看以央视网页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-2 财经 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv2/"
+        },
+        {
+          "label": "CCTV-2 财经 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv3",
+      "liveId": "cctv3",
+      "name": "CCTV-3 综艺",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "综艺频道，以晚会、音乐、曲艺、文化综艺和大型活动为主。",
+      "programs": [
+        "开门大吉",
+        "星光大道",
+        "国家宝藏",
+        "越战越勇"
+      ],
+      "watch": "央视网 CCTV-3 官方直播页可看直播；热门综艺回看按节目页提示选择。",
+      "faq": [
+        {
+          "q": "CCTV-3 综艺主要看什么？",
+          "a": "综艺频道，以晚会、音乐、曲艺、文化综艺和大型活动为主。 常设栏目包括《开门大吉》《星光大道》《国家宝藏》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-3 综艺官方直播？",
+          "a": "央视网 CCTV-3 官方直播页可看直播；热门综艺回看按节目页提示选择。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-3 综艺 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv3/"
+        },
+        {
+          "label": "CCTV-3 综艺 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv4",
+      "liveId": "cctv4",
+      "name": "CCTV-4 中文国际",
+      "category": "cctv",
+      "region": "全球华人",
+      "positioning": "中文国际频道，面向全球华人的新闻、文化、历史与两岸资讯，分亚洲、欧洲、美洲版。",
+      "programs": [
+        "中国新闻",
+        "海峡两岸",
+        "今日关注",
+        "远方的家"
+      ],
+      "watch": "央视网提供 CCTV-4 亚洲版官方直播；欧洲版、美洲版可在央视频或当地官方入口切换。",
+      "faq": [
+        {
+          "q": "CCTV-4 中文国际主要看什么？",
+          "a": "中文国际频道，面向全球华人的新闻、文化、历史与两岸资讯，分亚洲、欧洲、美洲版。 常设栏目包括《中国新闻》《海峡两岸》《今日关注》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-4 中文国际官方直播？",
+          "a": "央视网提供 CCTV-4 亚洲版官方直播；欧洲版、美洲版可在央视频或当地官方入口切换。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-4 中文国际 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv4/"
+        },
+        {
+          "label": "CCTV-4 中文国际 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv5",
+      "liveId": "cctv5",
+      "name": "CCTV-5 体育",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "体育频道，赛事直播、体育新闻和专题节目集中，热门赛事版权随赛程变化。",
+      "programs": [
+        "体育新闻",
+        "天下足球",
+        "篮球公园",
+        "体育世界"
+      ],
+      "watch": "央视网 CCTV-5 官方直播页免费观看；无版权的赛事会改为演播室节目或专题。",
+      "faq": [
+        {
+          "q": "CCTV-5 体育主要看什么？",
+          "a": "体育频道，赛事直播、体育新闻和专题节目集中，热门赛事版权随赛程变化。 常设栏目包括《体育新闻》《天下足球》《篮球公园》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-5 体育官方直播？",
+          "a": "央视网 CCTV-5 官方直播页免费观看；无版权的赛事会改为演播室节目或专题。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv2"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-5 体育 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv5/"
+        },
+        {
+          "label": "CCTV-5 体育 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv5plus",
+      "liveId": "cctv5plus",
+      "name": "CCTV-5+ 体育赛事",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "体育赛事频道，以完整赛事直播和录播为主，常与 CCTV-5 分流同时段比赛。",
+      "programs": [
+        "体育赛事直播",
+        "赛事录播",
+        "体育新闻",
+        "专题节目"
+      ],
+      "watch": "央视网 CCTV-5+ 官方直播页可直接看；具体直播场次以央视体育节目单为准。",
+      "faq": [
+        {
+          "q": "CCTV-5+ 体育赛事主要看什么？",
+          "a": "体育赛事频道，以完整赛事直播和录播为主，常与 CCTV-5 分流同时段比赛。 常设栏目包括《体育赛事直播》《赛事录播》《体育新闻》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-5+ 体育赛事官方直播？",
+          "a": "央视网 CCTV-5+ 官方直播页可直接看；具体直播场次以央视体育节目单为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-5+ 体育赛事 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv5plus/"
+        },
+        {
+          "label": "CCTV-5+ 体育赛事 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv6",
+      "liveId": "cctv6",
+      "name": "CCTV-6 电影",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "电影频道，全天播出电影、电影资讯与栏目，部分节目带版权限制。",
+      "programs": [
+        "电影直播",
+        "佳片有约",
+        "中国电影报道",
+        "电影快讯"
+      ],
+      "watch": "央视网 CCTV-6 官方直播页可看；电影版权按排播变化，网页回看可能受限。",
+      "faq": [
+        {
+          "q": "CCTV-6 电影主要看什么？",
+          "a": "电影频道，全天播出电影、电影资讯与栏目，部分节目带版权限制。 常设栏目包括《电影直播》《佳片有约》《中国电影报道》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-6 电影官方直播？",
+          "a": "央视网 CCTV-6 官方直播页可看；电影版权按排播变化，网页回看可能受限。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-6 电影 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv6/"
+        },
+        {
+          "label": "CCTV-6 电影 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv7",
+      "liveId": "cctv7",
+      "name": "CCTV-7 国防军事",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "国防军事频道，提供国防新闻、军事专题、装备与历史节目。",
+      "programs": [
+        "军事报道",
+        "国防军事早新闻",
+        "讲武堂",
+        "正午国防军事"
+      ],
+      "watch": "央视网 CCTV-7 官方直播页直接观看；专题节目回看在央视网节目页查找。",
+      "faq": [
+        {
+          "q": "CCTV-7 国防军事主要看什么？",
+          "a": "国防军事频道，提供国防新闻、军事专题、装备与历史节目。 常设栏目包括《军事报道》《国防军事早新闻》《讲武堂》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-7 国防军事官方直播？",
+          "a": "央视网 CCTV-7 官方直播页直接观看；专题节目回看在央视网节目页查找。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-7 国防军事 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv7/"
+        },
+        {
+          "label": "CCTV-7 国防军事 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv8",
+      "liveId": "cctv8",
+      "name": "CCTV-8 电视剧",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "电视剧频道，全天剧场排播国产剧与引进剧，黄金档新剧集中。",
+      "programs": [
+        "黄金强档",
+        "魅力剧场",
+        "电视剧预告",
+        "海外剧场"
+      ],
+      "watch": "央视网 CCTV-8 官方直播页可看直播；电视剧回看按剧集版权提示。",
+      "faq": [
+        {
+          "q": "CCTV-8 电视剧主要看什么？",
+          "a": "电视剧频道，全天剧场排播国产剧与引进剧，黄金档新剧集中。 常设栏目包括《黄金强档》《魅力剧场》《电视剧预告》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-8 电视剧官方直播？",
+          "a": "央视网 CCTV-8 官方直播页可看直播；电视剧回看按剧集版权提示。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-8 电视剧 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv8/"
+        },
+        {
+          "label": "CCTV-8 电视剧 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv9",
+      "liveId": "cctv9",
+      "name": "CCTV-9 纪录",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "纪录频道，播出自然、人文、历史、社会与科学纪录片，中英文双语品牌。",
+      "programs": [
+        "自然",
+        "人文地理",
+        "寰宇视野",
+        "特别呈现"
+      ],
+      "watch": "央视网 CCTV-9 官方直播页免费观看；纪录片回看可在央视网纪录频道查找。",
+      "faq": [
+        {
+          "q": "CCTV-9 纪录主要看什么？",
+          "a": "纪录频道，播出自然、人文、历史、社会与科学纪录片，中英文双语品牌。 常设栏目包括《自然》《人文地理》《寰宇视野》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-9 纪录官方直播？",
+          "a": "央视网 CCTV-9 官方直播页免费观看；纪录片回看可在央视网纪录频道查找。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-9 纪录 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv9/"
+        },
+        {
+          "label": "CCTV-9 纪录 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv10",
+      "liveId": "cctv10",
+      "name": "CCTV-10 科教",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "科教频道，以讲座、探索、健康、地理与科技节目为主。",
+      "programs": [
+        "百家讲坛",
+        "探索·发现",
+        "健康之路",
+        "地理·中国"
+      ],
+      "watch": "央视网 CCTV-10 官方直播页可看；《百家讲坛》等栏目回看在央视网节目页。",
+      "faq": [
+        {
+          "q": "CCTV-10 科教主要看什么？",
+          "a": "科教频道，以讲座、探索、健康、地理与科技节目为主。 常设栏目包括《百家讲坛》《探索·发现》《健康之路》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-10 科教官方直播？",
+          "a": "央视网 CCTV-10 官方直播页可看；《百家讲坛》等栏目回看在央视网节目页。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-10 科教 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv10/"
+        },
+        {
+          "label": "CCTV-10 科教 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv11",
+      "liveId": "cctv11",
+      "name": "CCTV-11 戏曲",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "戏曲频道，覆盖京剧、越剧、豫剧等剧种，剧场演出与名段欣赏并重。",
+      "programs": [
+        "空中剧院",
+        "梨园周刊",
+        "名家名段",
+        "九州大戏台"
+      ],
+      "watch": "央视网 CCTV-11 官方直播页可看；完整演出回看以版权与节目页为准。",
+      "faq": [
+        {
+          "q": "CCTV-11 戏曲主要看什么？",
+          "a": "戏曲频道，覆盖京剧、越剧、豫剧等剧种，剧场演出与名段欣赏并重。 常设栏目包括《空中剧院》《梨园周刊》《名家名段》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-11 戏曲官方直播？",
+          "a": "央视网 CCTV-11 官方直播页可看；完整演出回看以版权与节目页为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-11 戏曲 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv11/"
+        },
+        {
+          "label": "CCTV-11 戏曲 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv12",
+      "liveId": "cctv12",
+      "name": "CCTV-12 社会与法",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "社会与法频道，聚焦法治案例、社会故事、道德观察与普法节目。",
+      "programs": [
+        "今日说法",
+        "一线",
+        "法律讲堂",
+        "道德观察"
+      ],
+      "watch": "央视网 CCTV-12 官方直播页免费观看；案例节目回看在央视网节目页。",
+      "faq": [
+        {
+          "q": "CCTV-12 社会与法主要看什么？",
+          "a": "社会与法频道，聚焦法治案例、社会故事、道德观察与普法节目。 常设栏目包括《今日说法》《一线》《法律讲堂》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-12 社会与法官方直播？",
+          "a": "央视网 CCTV-12 官方直播页免费观看；案例节目回看在央视网节目页。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-12 社会与法 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv12/"
+        },
+        {
+          "label": "CCTV-12 社会与法 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv13",
+      "liveId": "cctv13",
+      "name": "CCTV-13 新闻",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "新闻频道，24 小时新闻滚动、重大事件直播与新闻评论。",
+      "programs": [
+        "新闻联播",
+        "朝闻天下",
+        "新闻直播间",
+        "新闻 1+1"
+      ],
+      "watch": "央视网 CCTV-13 官方直播页可看直播；突发新闻以总台直播流为准。",
+      "faq": [
+        {
+          "q": "CCTV-13 新闻主要看什么？",
+          "a": "新闻频道，24 小时新闻滚动、重大事件直播与新闻评论。 常设栏目包括《新闻联播》《朝闻天下》《新闻直播间》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-13 新闻官方直播？",
+          "a": "央视网 CCTV-13 官方直播页可看直播；突发新闻以总台直播流为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv5",
+        "cctv2"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-13 新闻 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv13/"
+        },
+        {
+          "label": "CCTV-13 新闻 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv14",
+      "liveId": "cctv14",
+      "name": "CCTV-14 少儿",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "少儿频道，面向儿童和家庭的动画、益智、亲子与才艺节目。",
+      "programs": [
+        "大风车",
+        "智慧树",
+        "七巧板",
+        "动画大放映"
+      ],
+      "watch": "央视网 CCTV-14 官方直播页可看（直播地址为 cctvchild）；孩子观看建议家长陪同。",
+      "faq": [
+        {
+          "q": "CCTV-14 少儿主要看什么？",
+          "a": "少儿频道，面向儿童和家庭的动画、益智、亲子与才艺节目。 常设栏目包括《大风车》《智慧树》《七巧板》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-14 少儿官方直播？",
+          "a": "央视网 CCTV-14 官方直播页可看（直播地址为 cctvchild）；孩子观看建议家长陪同。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-14 少儿 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctvchild/"
+        },
+        {
+          "label": "CCTV-14 少儿 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv15",
+      "liveId": "cctv15",
+      "name": "CCTV-15 音乐",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "音乐频道，播出音乐现场、音乐会、民歌与音乐专题。",
+      "programs": [
+        "音乐公开课",
+        "精彩音乐汇",
+        "民歌·中国",
+        "一起音乐吧"
+      ],
+      "watch": "央视网 CCTV-15 官方直播页可看；音乐会回看按节目版权提示。",
+      "faq": [
+        {
+          "q": "CCTV-15 音乐主要看什么？",
+          "a": "音乐频道，播出音乐现场、音乐会、民歌与音乐专题。 常设栏目包括《音乐公开课》《精彩音乐汇》《民歌·中国》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-15 音乐官方直播？",
+          "a": "央视网 CCTV-15 官方直播页可看；音乐会回看按节目版权提示。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-15 音乐 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv15/"
+        },
+        {
+          "label": "CCTV-15 音乐 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv16",
+      "liveId": "cctv16",
+      "name": "CCTV-16 奥林匹克",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "奥林匹克频道，聚焦奥运赛事、奥林匹克文化与体育专题，4K 信号按地区提供。",
+      "programs": [
+        "奥运赛事直播",
+        "体坛快讯",
+        "奥林匹克文化",
+        "专题节目"
+      ],
+      "watch": "央视网 CCTV-16 官方直播页可看；4K 频道是否可用取决于当地网络与设备。",
+      "faq": [
+        {
+          "q": "CCTV-16 奥林匹克主要看什么？",
+          "a": "奥林匹克频道，聚焦奥运赛事、奥林匹克文化与体育专题，4K 信号按地区提供。 常设栏目包括《奥运赛事直播》《体坛快讯》《奥林匹克文化》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-16 奥林匹克官方直播？",
+          "a": "央视网 CCTV-16 官方直播页可看；4K 频道是否可用取决于当地网络与设备。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-16 奥林匹克 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv16/"
+        },
+        {
+          "label": "CCTV-16 奥林匹克 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cctv17",
+      "liveId": "cctv17",
+      "name": "CCTV-17 农业农村",
+      "category": "cctv",
+      "region": "全国",
+      "positioning": "农业农村频道，服务三农，覆盖农业技术、乡村振兴与乡村文化。",
+      "programs": [
+        "三农群英汇",
+        "乡村大舞台",
+        "致富经",
+        "田间示范秀"
+      ],
+      "watch": "央视网 CCTV-17 官方直播页免费观看；节目回看在央视网节目页。",
+      "faq": [
+        {
+          "q": "CCTV-17 农业农村主要看什么？",
+          "a": "农业农村频道，服务三农，覆盖农业技术、乡村振兴与乡村文化。 常设栏目包括《三农群英汇》《乡村大舞台》《致富经》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看CCTV-17 农业农村官方直播？",
+          "a": "央视网 CCTV-17 官方直播页免费观看；节目回看在央视网节目页。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv1",
+        "cctv13",
+        "cctv5"
+      ],
+      "relatedGuides": [
+        "cctv-satellite-live-guide",
+        "live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CCTV-17 农业农村 官方直播入口",
+          "url": "https://tv.cctv.com/live/cctv17/"
+        },
+        {
+          "label": "CCTV-17 农业农村 所属机构官网",
+          "url": "https://tv.cctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "hunan",
+      "liveId": "hunan",
+      "name": "湖南卫视",
+      "category": "satellite",
+      "region": "湖南",
+      "positioning": "湖南广播电视台卫星频道，综艺娱乐与青春剧集强势，芒果 TV 为其官方网络平台。",
+      "programs": [
+        "你好，星期六",
+        "歌手",
+        "乘风",
+        "天天向上"
+      ],
+      "watch": "本站直播入口指向央视频的湖南卫视官方频道；综艺回看与会员节目在芒果 TV 官方页面。",
+      "faq": [
+        {
+          "q": "湖南卫视主要看什么？",
+          "a": "湖南广播电视台卫星频道，综艺娱乐与青春剧集强势，芒果 TV 为其官方网络平台。 常设栏目包括《你好，星期六》《歌手》《乘风》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看湖南卫视官方直播？",
+          "a": "本站直播入口指向央视频的湖南卫视官方频道；综艺回看与会员节目在芒果 TV 官方页面。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "湖南卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002475"
+        },
+        {
+          "label": "湖南卫视 所属机构官网",
+          "url": "https://www.hunantv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "zhejiang",
+      "liveId": "zhejiang",
+      "name": "浙江卫视",
+      "category": "satellite",
+      "region": "浙江",
+      "positioning": "浙江广播电视集团卫星频道，综艺、文化节目与新闻并重，综艺制作辨识度高。",
+      "programs": [
+        "奔跑吧",
+        "王牌对王牌",
+        "天赐的声音",
+        "浙江新闻联播"
+      ],
+      "watch": "本站直播入口指向央视频的浙江卫视官方频道；节目回看以浙江卫视/中国蓝官方页面为准。",
+      "faq": [
+        {
+          "q": "浙江卫视主要看什么？",
+          "a": "浙江广播电视集团卫星频道，综艺、文化节目与新闻并重，综艺制作辨识度高。 常设栏目包括《奔跑吧》《王牌对王牌》《天赐的声音》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看浙江卫视官方直播？",
+          "a": "本站直播入口指向央视频的浙江卫视官方频道；节目回看以浙江卫视/中国蓝官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "浙江卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002520"
+        },
+        {
+          "label": "浙江卫视 所属机构官网",
+          "url": "https://www.zjstv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "dongfang",
+      "liveId": "dongfang",
+      "name": "东方卫视",
+      "category": "satellite",
+      "region": "上海",
+      "positioning": "上海广播电视台卫星频道，新闻、综艺、纪录片与都市文化内容兼具。",
+      "programs": [
+        "东方新闻",
+        "极限挑战",
+        "我们的歌",
+        "新相亲大会"
+      ],
+      "watch": "本站直播入口指向央视频的东方卫视官方频道；回看与独播综艺在百视 TV/东方卫视官方页面。",
+      "faq": [
+        {
+          "q": "东方卫视主要看什么？",
+          "a": "上海广播电视台卫星频道，新闻、综艺、纪录片与都市文化内容兼具。 常设栏目包括《东方新闻》《极限挑战》《我们的歌》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看东方卫视官方直播？",
+          "a": "本站直播入口指向央视频的东方卫视官方频道；回看与独播综艺在百视 TV/东方卫视官方页面。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "东方卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002483"
+        },
+        {
+          "label": "东方卫视 所属机构官网",
+          "url": "https://www.dragontv.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "jiangsu",
+      "liveId": "jiangsu",
+      "name": "江苏卫视",
+      "category": "satellite",
+      "region": "江苏",
+      "positioning": "江苏省广播电视总台卫星频道，情感综艺、益智节目与新闻资讯并重。",
+      "programs": [
+        "非诚勿扰",
+        "最强大脑",
+        "一站到底",
+        "江苏新时空"
+      ],
+      "watch": "本站直播入口指向央视频的江苏卫视官方频道；回看以江苏卫视官方页面为准。",
+      "faq": [
+        {
+          "q": "江苏卫视主要看什么？",
+          "a": "江苏省广播电视总台卫星频道，情感综艺、益智节目与新闻资讯并重。 常设栏目包括《非诚勿扰》《最强大脑》《一站到底》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看江苏卫视官方直播？",
+          "a": "本站直播入口指向央视频的江苏卫视官方频道；回看以江苏卫视官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "江苏卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002521"
+        },
+        {
+          "label": "江苏卫视 所属机构官网",
+          "url": "https://www.jstv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "beijing",
+      "liveId": "beijing",
+      "name": "北京卫视",
+      "category": "satellite",
+      "region": "北京",
+      "positioning": "北京广播电视台卫星频道，新闻、文化、健康与纪录片内容较突出。",
+      "programs": [
+        "北京新闻",
+        "养生堂",
+        "档案",
+        "上新了·故宫"
+      ],
+      "watch": "本站直播入口指向央视频的北京卫视官方频道；官方节目与回看以北京广播电视台页面为准。",
+      "faq": [
+        {
+          "q": "北京卫视主要看什么？",
+          "a": "北京广播电视台卫星频道，新闻、文化、健康与纪录片内容较突出。 常设栏目包括《北京新闻》《养生堂》《档案》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看北京卫视官方直播？",
+          "a": "本站直播入口指向央视频的北京卫视官方频道；官方节目与回看以北京广播电视台页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "北京卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002309"
+        },
+        {
+          "label": "北京卫视 所属机构官网",
+          "url": "https://www.brtv.com.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "guangdong",
+      "liveId": "guangdong",
+      "name": "广东卫视",
+      "category": "satellite",
+      "region": "广东",
+      "positioning": "广东广播电视台卫星频道，岭南文化、财经与美食纪录片是特色。",
+      "programs": [
+        "广东新闻联播",
+        "财经郎眼",
+        "老广的味道",
+        "国乐大典"
+      ],
+      "watch": "本站直播入口指向央视频的广东卫视官方频道；粤语与本地节目可看荔枝网/触电新闻。",
+      "faq": [
+        {
+          "q": "广东卫视主要看什么？",
+          "a": "广东广播电视台卫星频道，岭南文化、财经与美食纪录片是特色。 常设栏目包括《广东新闻联播》《财经郎眼》《老广的味道》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看广东卫视官方直播？",
+          "a": "本站直播入口指向央视频的广东卫视官方频道；粤语与本地节目可看荔枝网/触电新闻。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "广东卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002485"
+        },
+        {
+          "label": "广东卫视 所属机构官网",
+          "url": "https://www.gdtv.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "shenzhen",
+      "liveId": "shenzhen",
+      "name": "深圳卫视",
+      "category": "satellite",
+      "region": "深圳",
+      "positioning": "深圳广播电影电视集团卫星频道，新闻、港澳台资讯与都市文化并重。",
+      "programs": [
+        "直播港澳台",
+        "深视新闻",
+        "正午 30 分",
+        "时间的朋友"
+      ],
+      "watch": "本站直播入口指向央视频的深圳卫视官方频道；回看以深圳卫视官方页面为准。",
+      "faq": [
+        {
+          "q": "深圳卫视主要看什么？",
+          "a": "深圳广播电影电视集团卫星频道，新闻、港澳台资讯与都市文化并重。 常设栏目包括《直播港澳台》《深视新闻》《正午 30 分》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看深圳卫视官方直播？",
+          "a": "本站直播入口指向央视频的深圳卫视官方频道；回看以深圳卫视官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "深圳卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002481"
+        },
+        {
+          "label": "深圳卫视 所属机构官网",
+          "url": "https://www.sztv.com.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "henan",
+      "liveId": "henan",
+      "name": "河南卫视",
+      "category": "satellite",
+      "region": "河南",
+      "positioning": "河南广播电视台卫星频道，以戏曲、武术和“中国节日”系列文化节目出圈。",
+      "programs": [
+        "河南新闻联播",
+        "梨园春",
+        "武林风",
+        "中国节日系列"
+      ],
+      "watch": "本站直播入口指向央视频的河南卫视官方频道；文化节目完整版以河南卫视官方页面为准。",
+      "faq": [
+        {
+          "q": "河南卫视主要看什么？",
+          "a": "河南广播电视台卫星频道，以戏曲、武术和“中国节日”系列文化节目出圈。 常设栏目包括《河南新闻联播》《梨园春》《武林风》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看河南卫视官方直播？",
+          "a": "本站直播入口指向央视频的河南卫视官方频道；文化节目完整版以河南卫视官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "河南卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002525"
+        },
+        {
+          "label": "河南卫视 所属机构官网",
+          "url": "https://www.hntv.tv/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "hubei",
+      "liveId": "hubei",
+      "name": "湖北卫视",
+      "category": "satellite",
+      "region": "湖北",
+      "positioning": "湖北广播电视台卫星频道，长江文化、新闻评论与文化访谈节目较有特色。",
+      "programs": [
+        "湖北新闻",
+        "长江新闻号",
+        "非正式会谈",
+        "调解面对面"
+      ],
+      "watch": "本站直播入口指向央视频的湖北卫视官方频道；回看以湖北广播电视台官方页面为准。",
+      "faq": [
+        {
+          "q": "湖北卫视主要看什么？",
+          "a": "湖北广播电视台卫星频道，长江文化、新闻评论与文化访谈节目较有特色。 常设栏目包括《湖北新闻》《长江新闻号》《非正式会谈》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看湖北卫视官方直播？",
+          "a": "本站直播入口指向央视频的湖北卫视官方频道；回看以湖北广播电视台官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "湖北卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002508"
+        },
+        {
+          "label": "湖北卫视 所属机构官网",
+          "url": "https://www.hbtv.com.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "sichuan",
+      "liveId": "sichuan",
+      "name": "四川卫视",
+      "category": "satellite",
+      "region": "四川",
+      "positioning": "四川广播电视台卫星频道，巴蜀文化、新闻与综艺内容并重。",
+      "programs": [
+        "四川新闻",
+        "黄金 30 分",
+        "熊猫观察",
+        "花开天下"
+      ],
+      "watch": "本站直播入口指向央视频的四川卫视官方频道；回看以四川广播电视台官方页面为准。",
+      "faq": [
+        {
+          "q": "四川卫视主要看什么？",
+          "a": "四川广播电视台卫星频道，巴蜀文化、新闻与综艺内容并重。 常设栏目包括《四川新闻》《黄金 30 分》《熊猫观察》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看四川卫视官方直播？",
+          "a": "本站直播入口指向央视频的四川卫视官方频道；回看以四川广播电视台官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "四川卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002516"
+        },
+        {
+          "label": "四川卫视 所属机构官网",
+          "url": "https://www.sctv.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "anhui",
+      "liveId": "anhui",
+      "name": "安徽卫视",
+      "category": "satellite",
+      "region": "安徽",
+      "positioning": "安徽广播电视台卫星频道，以电视剧剧场、综艺与新闻为主。",
+      "programs": [
+        "安徽新闻联播",
+        "超级演说家",
+        "男生女生向前冲",
+        "海豚第一剧场"
+      ],
+      "watch": "本站直播入口指向央视频的安徽卫视官方频道；回看以安徽卫视官方页面为准。",
+      "faq": [
+        {
+          "q": "安徽卫视主要看什么？",
+          "a": "安徽广播电视台卫星频道，以电视剧剧场、综艺与新闻为主。 常设栏目包括《安徽新闻联播》《超级演说家》《男生女生向前冲》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看安徽卫视官方直播？",
+          "a": "本站直播入口指向央视频的安徽卫视官方频道；回看以安徽卫视官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "安徽卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002532"
+        },
+        {
+          "label": "安徽卫视 所属机构官网",
+          "url": "https://www.ahtv.cn/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "shandong",
+      "liveId": "shandong",
+      "name": "山东卫视",
+      "category": "satellite",
+      "region": "山东",
+      "positioning": "山东广播电视台卫星频道，新闻、文化综艺与民生节目并重。",
+      "programs": [
+        "山东新闻联播",
+        "问政山东",
+        "国学小名士",
+        "超级语文课"
+      ],
+      "watch": "本站直播入口指向央视频的山东卫视官方频道；回看以山东广播电视台官方页面为准。",
+      "faq": [
+        {
+          "q": "山东卫视主要看什么？",
+          "a": "山东广播电视台卫星频道，新闻、文化综艺与民生节目并重。 常设栏目包括《山东新闻联播》《问政山东》《国学小名士》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看山东卫视官方直播？",
+          "a": "本站直播入口指向央视频的山东卫视官方频道；回看以山东广播电视台官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "山东卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002513"
+        },
+        {
+          "label": "山东卫视 所属机构官网",
+          "url": "https://www.iqilu.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "tianjin",
+      "liveId": "tianjin",
+      "name": "天津卫视",
+      "category": "satellite",
+      "region": "天津",
+      "positioning": "天津广播电视台卫星频道，职场、情感综艺与新闻节目较有辨识度。",
+      "programs": [
+        "天津新闻",
+        "非你莫属",
+        "爱情保卫战",
+        "群英会"
+      ],
+      "watch": "本站直播入口指向央视频的天津卫视官方频道；回看以天津广播电视台官方页面为准。",
+      "faq": [
+        {
+          "q": "天津卫视主要看什么？",
+          "a": "天津广播电视台卫星频道，职场、情感综艺与新闻节目较有辨识度。 常设栏目包括《天津新闻》《非你莫属》《爱情保卫战》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看天津卫视官方直播？",
+          "a": "本站直播入口指向央视频的天津卫视官方频道；回看以天津广播电视台官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "天津卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600152137"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "chongqing",
+      "liveId": "chongqing",
+      "name": "重庆卫视",
+      "category": "satellite",
+      "region": "重庆",
+      "positioning": "重庆广播电视集团卫星频道，新闻、民生故事与本土文化节目并重。",
+      "programs": [
+        "重庆新闻联播",
+        "谢谢你来了",
+        "拍案说法",
+        "健康到家"
+      ],
+      "watch": "本站直播入口指向央视频的重庆卫视官方频道；回看以重庆广播电视集团官方页面为准。",
+      "faq": [
+        {
+          "q": "重庆卫视主要看什么？",
+          "a": "重庆广播电视集团卫星频道，新闻、民生故事与本土文化节目并重。 常设栏目包括《重庆新闻联播》《谢谢你来了》《拍案说法》等，具体排播以官方节目单为准。"
+        },
+        {
+          "q": "在哪里看重庆卫视官方直播？",
+          "a": "本站直播入口指向央视频的重庆卫视官方频道；回看以重庆广播电视集团官方页面为准。 本站只做官方入口导航，不内嵌播放器；遇到版权节目或临时调整，以官方页面提示为准。"
+        }
+      ],
+      "relatedLiveIds": [
+        "cctv13",
+        "hunan",
+        "zhejiang"
+      ],
+      "relatedGuides": [
+        "local-tv-website-guide",
+        "cctv-satellite-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "重庆卫视 官方直播入口",
+          "url": "https://www.yangshipin.cn/tv/home?pid=600002531"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    }
+  ]
+}

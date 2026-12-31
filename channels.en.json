@@ -1,0 +1,741 @@
+{
+  "meta": {
+    "title": "Live channels in English",
+    "updatedAt": "2026-12-31",
+    "note": "16 English-language live channel guides: ABC News Live, CBS News 24/7, NBC News NOW, LiveNOW from FOX, CNN Live, Sky News, Al Jazeera English, France 24 English, DW News, NHK WORLD-JAPAN, CBC News Live, ABC News Australia, CNA Live, Euronews Live, NASA Live and BBC One on iPlayer. Each page explains the channel, regular programmes, official stream and region notes."
+  },
+  "items": [
+    {
+      "slug": "abclive",
+      "liveId": "abclive",
+      "name": "ABC News Live",
+      "org": "ABC News (Disney)",
+      "category": "news",
+      "region": "United States",
+      "positioning": "ABC News’ 24/7 streaming news channel with breaking coverage, live events and primetime specials.",
+      "programs": [
+        "ABC News Live Prime",
+        "ABC News Live Weekend",
+        "Breaking-news special reports",
+        "ABC News Live updates"
+      ],
+      "watch": "The official ABC News Live page and ABC News app carry the stream free; availability outside the US can vary.",
+      "faq": [
+        {
+          "q": "What is ABC News Live best for?",
+          "a": "ABC News’ 24/7 streaming news channel with breaking coverage, live events and primetime specials. Regular programmes include ABC News Live Prime and ABC News Live Weekend; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch ABC News Live officially?",
+          "a": "The official ABC News Live page and ABC News app carry the stream free; availability outside the US can vary. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "cbsnews",
+        "nbcnews",
+        "cnn"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "ABC News Live official live page",
+          "url": "https://abcnews.go.com/Live"
+        },
+        {
+          "label": "ABC News (Disney) official site",
+          "url": "https://abcnews.go.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cbsnews",
+      "liveId": "cbsnews",
+      "name": "CBS News 24/7",
+      "org": "CBS News (Paramount)",
+      "category": "news",
+      "region": "United States",
+      "positioning": "CBS News’ free 24/7 streaming channel, combining live news, anchored shows and breaking coverage.",
+      "programs": [
+        "CBS News 24/7",
+        "The Daily Report",
+        "CBS Mornings highlights",
+        "Face the Nation clips"
+      ],
+      "watch": "Watch on the official CBS News site or app; the stream is free and does not need a cable login.",
+      "faq": [
+        {
+          "q": "What is CBS News 24/7 best for?",
+          "a": "CBS News’ free 24/7 streaming channel, combining live news, anchored shows and breaking coverage. Regular programmes include CBS News 24/7 and The Daily Report; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch CBS News 24/7 officially?",
+          "a": "Watch on the official CBS News site or app; the stream is free and does not need a cable login. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "nbcnews",
+        "cnn"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CBS News 24/7 official live page",
+          "url": "https://www.cbsnews.com/live/"
+        },
+        {
+          "label": "CBS News (Paramount) official site",
+          "url": "https://www.cbsnews.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "nbcnews",
+      "liveId": "nbcnews",
+      "name": "NBC News NOW",
+      "org": "NBC News (NBCUniversal)",
+      "category": "news",
+      "region": "United States",
+      "positioning": "NBC News’ free streaming news network with live reporting, explainers and extended coverage.",
+      "programs": [
+        "NBC News NOW",
+        "NBC Nightly News clips",
+        "TODAY highlights",
+        "Meet the Press clips"
+      ],
+      "watch": "Watch on the official NBC News site, NBC News app or Peacock; some regional access may differ.",
+      "faq": [
+        {
+          "q": "What is NBC News NOW best for?",
+          "a": "NBC News’ free streaming news network with live reporting, explainers and extended coverage. Regular programmes include NBC News NOW and NBC Nightly News clips; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch NBC News NOW officially?",
+          "a": "Watch on the official NBC News site, NBC News app or Peacock; some regional access may differ. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "cnn"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "NBC News NOW official live page",
+          "url": "https://www.nbcnews.com/now"
+        },
+        {
+          "label": "NBC News (NBCUniversal) official site",
+          "url": "https://www.nbcnews.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "livenowfox",
+      "liveId": "livenowfox",
+      "name": "LiveNOW from FOX",
+      "org": "Fox Television Stations",
+      "category": "news",
+      "region": "United States",
+      "positioning": "Fox’s free live news streaming service focusing on breaking news, live events and raw feeds.",
+      "programs": [
+        "LiveNOW from FOX",
+        "Breaking-news coverage",
+        "Live event streams",
+        "Fox local news clips"
+      ],
+      "watch": "The official LiveNOW from FOX site and connected-TV apps carry the free stream.",
+      "faq": [
+        {
+          "q": "What is LiveNOW from FOX best for?",
+          "a": "Fox’s free live news streaming service focusing on breaking news, live events and raw feeds. Regular programmes include LiveNOW from FOX and Breaking-news coverage; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch LiveNOW from FOX officially?",
+          "a": "The official LiveNOW from FOX site and connected-TV apps carry the free stream. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "LiveNOW from FOX official live page",
+          "url": "https://www.livenowfox.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cnn",
+      "liveId": "cnn",
+      "name": "CNN Live",
+      "org": "CNN (Warner Bros. Discovery)",
+      "category": "news",
+      "region": "United States",
+      "positioning": "CNN’s live news entry for headline coverage, breaking events and selected anchored programming.",
+      "programs": [
+        "CNN Live",
+        "Headline updates",
+        "Breaking-news specials",
+        "CNN show clips"
+      ],
+      "watch": "CNN Live is available through the official CNN site and app; a TV-provider login may be needed for some streams.",
+      "faq": [
+        {
+          "q": "What is CNN Live best for?",
+          "a": "CNN’s live news entry for headline coverage, breaking events and selected anchored programming. Regular programmes include CNN Live and Headline updates; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch CNN Live officially?",
+          "a": "CNN Live is available through the official CNN site and app; a TV-provider login may be needed for some streams. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CNN Live official live page",
+          "url": "https://edition.cnn.com/videos/live"
+        },
+        {
+          "label": "CNN (Warner Bros. Discovery) official site",
+          "url": "https://www.cnn.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "skynews",
+      "liveId": "skynews",
+      "name": "Sky News",
+      "org": "Sky (Comcast)",
+      "category": "news",
+      "region": "United Kingdom",
+      "positioning": "Sky News’ free 24/7 news channel with UK and world news, business and live events.",
+      "programs": [
+        "Sky News Live",
+        "Business Live",
+        "The World",
+        "Sky News at Ten"
+      ],
+      "watch": "The official Sky News site, app and YouTube channel carry a free live stream.",
+      "faq": [
+        {
+          "q": "What is Sky News best for?",
+          "a": "Sky News’ free 24/7 news channel with UK and world news, business and live events. Regular programmes include Sky News Live and Business Live; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch Sky News officially?",
+          "a": "The official Sky News site, app and YouTube channel carry a free live stream. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "Sky News official live page",
+          "url": "https://news.sky.com/watch-live"
+        },
+        {
+          "label": "Sky (Comcast) official site",
+          "url": "https://news.sky.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "aljazeera",
+      "liveId": "aljazeera",
+      "name": "Al Jazeera English",
+      "org": "Al Jazeera Media Network",
+      "category": "news",
+      "region": "Qatar / global",
+      "positioning": "Al Jazeera’s English news and documentary channel covering world affairs from a Global South perspective.",
+      "programs": [
+        "Al Jazeera English Live",
+        "The Stream",
+        "Inside Story",
+        "101 East"
+      ],
+      "watch": "Watch free on the official Al Jazeera English site and app; some features are region-based.",
+      "faq": [
+        {
+          "q": "What is Al Jazeera English best for?",
+          "a": "Al Jazeera’s English news and documentary channel covering world affairs from a Global South perspective. Regular programmes include Al Jazeera English Live and The Stream; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch Al Jazeera English officially?",
+          "a": "Watch free on the official Al Jazeera English site and app; some features are region-based. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "Al Jazeera English official live page",
+          "url": "https://www.aljazeera.com/live"
+        },
+        {
+          "label": "Al Jazeera Media Network official site",
+          "url": "https://www.aljazeera.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "france24",
+      "liveId": "france24",
+      "name": "France 24 English",
+      "org": "France Médias Monde",
+      "category": "news",
+      "region": "France / global",
+      "positioning": "France 24’s English-language international news channel with European and world coverage.",
+      "programs": [
+        "France 24 English Live",
+        "The News",
+        "Focus",
+        "The 51%"
+      ],
+      "watch": "The official France 24 English site and YouTube channel carry a free live stream.",
+      "faq": [
+        {
+          "q": "What is France 24 English best for?",
+          "a": "France 24’s English-language international news channel with European and world coverage. Regular programmes include France 24 English Live and The News; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch France 24 English officially?",
+          "a": "The official France 24 English site and YouTube channel carry a free live stream. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "France 24 English official live page",
+          "url": "https://www.france24.com/en/live"
+        },
+        {
+          "label": "France Médias Monde official site",
+          "url": "https://www.france24.com/en/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "dwnews",
+      "liveId": "dwnews",
+      "name": "DW News",
+      "org": "Deutsche Welle",
+      "category": "news",
+      "region": "Germany / global",
+      "positioning": "Germany’s international broadcaster in English, covering Europe, world news and explainers.",
+      "programs": [
+        "DW News Live",
+        "Conflict Zone",
+        "Made in Germany",
+        "Inside Europe"
+      ],
+      "watch": "Watch free on the official DW English site and YouTube channel.",
+      "faq": [
+        {
+          "q": "What is DW News best for?",
+          "a": "Germany’s international broadcaster in English, covering Europe, world news and explainers. Regular programmes include DW News Live and Conflict Zone; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch DW News officially?",
+          "a": "Watch free on the official DW English site and YouTube channel. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "DW News official live page",
+          "url": "https://www.dw.com/en/live-tv/channel-english"
+        },
+        {
+          "label": "Deutsche Welle official site",
+          "url": "https://www.dw.com/en/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "nhkworld",
+      "liveId": "nhkworld",
+      "name": "NHK WORLD-JAPAN",
+      "org": "NHK",
+      "category": "news",
+      "region": "Japan / global",
+      "positioning": "NHK’s English-language international service with Japan and Asia news, culture and lifestyle.",
+      "programs": [
+        "NHK NEWSLINE",
+        "Newsroom Tokyo",
+        "Japanology Plus",
+        "Trails to Oishii Kyoto"
+      ],
+      "watch": "Watch free on the official NHK WORLD-JAPAN site and app.",
+      "faq": [
+        {
+          "q": "What is NHK WORLD-JAPAN best for?",
+          "a": "NHK’s English-language international service with Japan and Asia news, culture and lifestyle. Regular programmes include NHK NEWSLINE and Newsroom Tokyo; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch NHK WORLD-JAPAN officially?",
+          "a": "Watch free on the official NHK WORLD-JAPAN site and app. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "NHK WORLD-JAPAN official live page",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/live/"
+        },
+        {
+          "label": "NHK official site",
+          "url": "https://www3.nhk.or.jp/nhkworld/en/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cbc",
+      "liveId": "cbc",
+      "name": "CBC News Live",
+      "org": "Canadian Broadcasting Corporation",
+      "category": "news",
+      "region": "Canada",
+      "positioning": "Canada’s public broadcaster news channel with national and international news and analysis.",
+      "programs": [
+        "CBC News Network",
+        "The National",
+        "Power & Politics",
+        "News at Six"
+      ],
+      "watch": "Watch on the official CBC News site and CBC Gem; some streams are Canada-only.",
+      "faq": [
+        {
+          "q": "What is CBC News Live best for?",
+          "a": "Canada’s public broadcaster news channel with national and international news and analysis. Regular programmes include CBC News Network and The National; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch CBC News Live officially?",
+          "a": "Watch on the official CBC News site and CBC Gem; some streams are Canada-only. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CBC News Live official live page",
+          "url": "https://www.cbc.ca/player/live"
+        },
+        {
+          "label": "Canadian Broadcasting Corporation official site",
+          "url": "https://www.cbc.ca/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "abcaus",
+      "liveId": "abcaus",
+      "name": "ABC News Australia",
+      "org": "Australian Broadcasting Corporation",
+      "category": "news",
+      "region": "Australia",
+      "positioning": "Australia’s public broadcaster news channel with domestic, Asia-Pacific and world coverage.",
+      "programs": [
+        "ABC News Channel",
+        "News Breakfast",
+        "7.30",
+        "Australian Story"
+      ],
+      "watch": "Watch on the official ABC News site and ABC iview; some streams are Australia-only.",
+      "faq": [
+        {
+          "q": "What is ABC News Australia best for?",
+          "a": "Australia’s public broadcaster news channel with domestic, Asia-Pacific and world coverage. Regular programmes include ABC News Channel and News Breakfast; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch ABC News Australia officially?",
+          "a": "Watch on the official ABC News site and ABC iview; some streams are Australia-only. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "ABC News Australia official live page",
+          "url": "https://www.abc.net.au/news/newschannel/"
+        },
+        {
+          "label": "Australian Broadcasting Corporation official site",
+          "url": "https://www.abc.net.au/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "cna",
+      "liveId": "cna",
+      "name": "CNA Live",
+      "org": "Mediacorp",
+      "category": "news",
+      "region": "Singapore / Asia",
+      "positioning": "Singapore’s Mediacorp news channel covering Asia, business and world affairs in English.",
+      "programs": [
+        "CNA News Live",
+        "Asia First",
+        "Asia Tonight",
+        "The Big Picture"
+      ],
+      "watch": "Watch on the official CNA site and YouTube channel; the live stream is free.",
+      "faq": [
+        {
+          "q": "What is CNA Live best for?",
+          "a": "Singapore’s Mediacorp news channel covering Asia, business and world affairs in English. Regular programmes include CNA News Live and Asia First; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch CNA Live officially?",
+          "a": "Watch on the official CNA site and YouTube channel; the live stream is free. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "CNA Live official live page",
+          "url": "https://www.channelnewsasia.com/watch"
+        },
+        {
+          "label": "Mediacorp official site",
+          "url": "https://www.channelnewsasia.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "euronews",
+      "liveId": "euronews",
+      "name": "Euronews Live",
+      "org": "Euronews",
+      "category": "news",
+      "region": "Europe / global",
+      "positioning": "European news network with live multilingual coverage and explainers.",
+      "programs": [
+        "Euronews Live",
+        "Europe Now",
+        "Global Japan",
+        "Euronews Tech Talks"
+      ],
+      "watch": "Watch on the official Euronews site and YouTube channel; streams are free.",
+      "faq": [
+        {
+          "q": "What is Euronews Live best for?",
+          "a": "European news network with live multilingual coverage and explainers. Regular programmes include Euronews Live and Europe Now; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch Euronews Live officially?",
+          "a": "Watch on the official Euronews site and YouTube channel; streams are free. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "us-news-live-guide",
+        "international-news-live-guide"
+      ],
+      "sources": [
+        {
+          "label": "Euronews Live official live page",
+          "url": "https://www.euronews.com/live"
+        },
+        {
+          "label": "Euronews official site",
+          "url": "https://www.euronews.com/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "nasa",
+      "liveId": "nasa",
+      "name": "NASA Live",
+      "org": "NASA",
+      "category": "public",
+      "region": "United States / global",
+      "positioning": "NASA’s official live channel for launches, spacewalks, mission briefings and International Space Station views.",
+      "programs": [
+        "NASA Live",
+        "Launch coverage",
+        "Spacewalk coverage",
+        "ISS live views"
+      ],
+      "watch": "Watch free on the official NASA site, NASA app and NASA YouTube channel; schedules move with missions.",
+      "faq": [
+        {
+          "q": "What is NASA Live best for?",
+          "a": "NASA’s official live channel for launches, spacewalks, mission briefings and International Space Station views. Regular programmes include NASA Live and Launch coverage; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch NASA Live officially?",
+          "a": "Watch free on the official NASA site, NASA app and NASA YouTube channel; schedules move with missions. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "public-broadcaster-guide",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "NASA Live official live page",
+          "url": "https://www.nasa.gov/live/"
+        },
+        {
+          "label": "NASA official site",
+          "url": "https://www.nasa.gov/"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "slug": "bbc-iplayer",
+      "liveId": "bbc-iplayer",
+      "name": "BBC One Live",
+      "org": "BBC",
+      "category": "public",
+      "region": "United Kingdom",
+      "positioning": "BBC’s flagship channel live page on iPlayer, with news, drama, documentaries and entertainment.",
+      "programs": [
+        "BBC News",
+        "BBC Breakfast",
+        "Question Time",
+        "BBC One drama"
+      ],
+      "watch": "BBC iPlayer live channels are UK-only and require a TV licence; overseas viewers can use BBC News and official YouTube channels.",
+      "faq": [
+        {
+          "q": "What is BBC One Live best for?",
+          "a": "BBC’s flagship channel live page on iPlayer, with news, drama, documentaries and entertainment. Regular programmes include BBC News and BBC Breakfast; schedules can change for breaking coverage or live events."
+        },
+        {
+          "q": "Where can I watch BBC One Live officially?",
+          "a": "BBC iPlayer live channels are UK-only and require a TV licence; overseas viewers can use BBC News and official YouTube channels. TVCN links to the official stream only and does not host or embed the broadcast."
+        }
+      ],
+      "relatedLiveIds": [
+        "abclive",
+        "cbsnews",
+        "nbcnews"
+      ],
+      "relatedGuides": [
+        "public-broadcaster-guide",
+        "english-free-tv-guide"
+      ],
+      "sources": [
+        {
+          "label": "BBC One Live official live page",
+          "url": "https://www.bbc.co.uk/iplayer/live/bbcone"
+        },
+        {
+          "label": "BBC official site",
+          "url": "https://www.bbc.co.uk/iplayer"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 看视频指南：全球直播与热播短剧 · 完整目录
 
-> 更新：2026-12-31 · 中文版直播 136 条 · 中文版短剧 80 部 · 中文观看指南 8 篇 · 英文版英语直播 91 条 · 国际短剧平台 8 个 · 英文观看指南 8 篇
+> 更新：2026-12-31 · 中文版直播 136 条 · 中文版短剧 80 部 · 中文观看指南 16 篇 · 英文版英语直播 96 条 · 国际短剧平台 14 个 · 英文观看指南 16 篇
 
 本文件由数据文件自动生成：`live.json`、`shorts.json`、`guides.json`、`live.en.json`、`shorts.en.json`、`guides.en.json`。
 
@@ -9,6 +9,9 @@
 - [全球直播入口](#全球直播入口)
 - [热播短剧推荐](#热播短剧推荐)
 - [中文观看指南](#中文观看指南)
+- [官方平台目录](#官方平台目录)
+- [频道百科](#频道百科)
+- [平台百科](#平台百科)
 - [英语官方直播](#英语官方直播)
 - [国际英文短剧官方平台](#国际英文短剧官方平台)
 - [英文观看指南](#英文观看指南)
@@ -315,7 +318,7 @@ CCTV-14、CBeebies、Disney Junior、Nickelodeon、芝麻街与 YouTube Kids 等
 | ---: | --- | --- | ---: | --- | --- | --- |
 | 16 | 七零漂亮小媳妇不追了 | AI剧 | 128 | 6015万 | 5.9 | [红果短剧](https://hongguoduanju.com/detail?series_id=7714901876327599128) |
 | 24 | 春山有信，旧人不侯 | 成长 | 68 | — | — | [红果短剧](https://hongguoduanju.com/detail?series_id=7715848793123458073) |
-| 25 | 此婚一别不回头 | 成长 | 73 | — | — | [红果短剧](https://hongguoduanju.com/detail?series_id=7710529905368239166) |
+| 25 | 此婚一别不回头 | 成长 | 73 | — | — | [红果短剧](https://hongguoduanju.com/search?query=%E6%AD%A4%E5%A9%9A%E4%B8%80%E5%88%AB%E4%B8%8D%E5%9B%9E%E5%A4%B4) |
 | 34 | 南初向晴 | 成长 | 64 | — | — | [红果短剧](https://hongguoduanju.com/detail?series_id=7714343577165253657) |
 | 50 | 走了二十年，我翻过那座山 | 成长 | 64 | — | — | [红果短剧](https://hongguoduanju.com/detail?series_id=7717219491817475096) |
 | 66 | 姐姐求我带孩子，姐夫要我交伙食费 | AI短剧 | 84 | 分类热播 | — | [红果短剧](https://hongguoduanju.com/detail?series_id=7704504409945803801) |
@@ -388,7 +391,7 @@ CCTV-14、CBeebies、Disney Junior、Nickelodeon、芝麻街与 YouTube Kids 等
 
 | 指南 | 范围 | 步骤 | 来源 | 站点页 |
 | --- | --- | ---: | ---: | --- |
-| 全球直播怎么看：入口、时区与排期指南 | 64 个官方入口 · 8 类 | 5 | 6 | [Open guide](https://watch.tvcn.org/guides/live-guide/) |
+| 全球直播怎么看：入口、时区与排期指南 | 136 个官方入口 · 8 类 | 5 | 6 | [Open guide](https://watch.tvcn.org/guides/live-guide/) |
 | 热播短剧怎么看：榜单口径、十类题材与选剧方法 | 80 部 · 10 类题材 | 5 | 7 | [Open guide](https://watch.tvcn.org/guides/short-drama-guide/) |
 | 体育直播怎么找官方入口：时区、排期与版权边界 | 时区 / 排期 / 版权 · Time zones, schedules, rights | 5 | 4 | [Open guide](https://watch.tvcn.org/guides/sports-live-guide/) |
 | 全球新闻直播怎么按地区与语言找 | 语言 / 地区 / 官方入口 · Language, region, official entries | 4 | 6 | [Open guide](https://watch.tvcn.org/guides/world-news-live-guide/) |
@@ -396,6 +399,204 @@ CCTV-14、CBeebies、Disney Junior、Nickelodeon、芝麻街与 YouTube Kids 等
 | 短剧十类题材怎么看：套路、看点与避雷 | 10 类 / 选剧 · 10 genres, choosing | 4 | 7 | [Open guide](https://watch.tvcn.org/guides/short-drama-genres-guide/) |
 | 竖屏短剧术语表：钩子、反转、投流、HE/BE | 术语 / 口径 · Terms and usage | 3 | 6 | [Open guide](https://watch.tvcn.org/guides/short-drama-glossary/) |
 | 短剧官方平台怎么选：应用、网页与观看边界 | 平台 / 官方入口 · Platforms, official entries | 4 | 6 | [Open guide](https://watch.tvcn.org/guides/short-drama-platform-guide/) |
+| 央视与卫视直播观看指南：官方入口、节目单与回看 | 直播 / 央视频道与卫视 · Live TV, CCTV and satellite | 4 | 3 | [Open guide](https://watch.tvcn.org/guides/cctv-satellite-live-guide/) |
+| 地方卫视与广电官网怎么用：直播、回看与本地新闻 | 地方广电 / 官网与自家平台 · Local broadcasters, official sites and apps | 4 | 4 | [Open guide](https://watch.tvcn.org/guides/local-tv-website-guide/) |
+| 免费 FAST 电视怎么选：广告支持频道与公共点播 | 免费电视 / FAST · Free ad-supported TV | 4 | 4 | [Open guide](https://watch.tvcn.org/guides/free-fast-tv-guide/) |
+| 体育赛事正版直播平台指南：项目、版权与地区 | 体育直播 / 版权与平台 · Sports live, rights and platforms | 4 | 4 | [Open guide](https://watch.tvcn.org/guides/sports-live-platform-guide/) |
+| 免费公开课与知识视频平台指南：先选课再学习 | 学习视频 / 公开课与慕课 · Learning video, open courses and MOOCs | 4 | 4 | [Open guide](https://watch.tvcn.org/guides/learning-video-guide/) |
+| 少儿动画与英语启蒙视频指南：年龄、语言与家长控制 | 少儿视频 / 儿歌与启蒙 · Kids video, songs and early learning | 4 | 4 | [Open guide](https://watch.tvcn.org/guides/kids-video-guide/) |
+| 纪录片与纪实平台指南：官方片库、频道与字幕 | 纪录片 / 官方片库与频道 · Documentary, official libraries and channels | 4 | 4 | [Open guide](https://watch.tvcn.org/guides/documentary-platform-guide/) |
+| 综合视频平台怎么选：长视频、短视频与官方入口 | 综合平台 / 选平台与官方入口 · General platforms, choosing and official entries | 4 | 4 | [Open guide](https://watch.tvcn.org/guides/video-platform-guide/) |
+
+## 官方平台目录
+
+> 只收录平台与机构的官方入口，不收录短链、聚合站或未授权转播源。2026-12-31 扩充至 90 条，新增 50 条已逐条实测；地区与登录限制以官方页面为准；自动检测受限的入口如实标注，不承诺可播。
+
+| 平台 | 官方域名 | 内容类型 | 地区 | 语言 | 门槛 | 官方入口 | 百科 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| YouTube | youtube.com | 长短视频、直播、教程 | 全球/多地区 | multi | free | [官方入口](https://www.youtube.com/) | [百科](https://watch.tvcn.org/platforms/youtube/) |
+| Netflix | netflix.com | 长短视频、电影、剧集、纪录片 | 全球/多地区 | multi | member | [官方入口](https://www.netflix.com/) | [百科](https://watch.tvcn.org/platforms/netflix/) |
+| 哔哩哔哩 | bilibili.com | 长短视频、直播、教程 | 中国大陆 | zh | mixed | [官方入口](https://www.bilibili.com/) | [百科](https://watch.tvcn.org/platforms/bilibili/) |
+| 抖音 | douyin.com | 长短视频、直播、短剧 | 中国大陆 | zh | free | [官方入口](https://www.douyin.com/) | [百科](https://watch.tvcn.org/platforms/douyin/) |
+| 腾讯视频 | v.qq.com | 长短视频、剧集、综艺、短剧 | 中国大陆 | zh | mixed | [官方入口](https://v.qq.com/) | [百科](https://watch.tvcn.org/platforms/vqq/) |
+| 爱奇艺 | iqiyi.com | 长短视频、剧集、综艺、短剧 | 中国大陆 | zh | mixed | [官方入口](https://www.iqiyi.com/) | [百科](https://watch.tvcn.org/platforms/iqiyi/) |
+| 优酷 | youku.com | 长短视频、剧集、综艺、短剧 | 中国大陆 | zh | mixed | [官方入口](https://www.youku.com/) | [百科](https://watch.tvcn.org/platforms/youku/) |
+| 芒果TV | mgtv.com | 长短视频、直播、综艺、短剧 | 中国大陆 | zh | mixed | [官方入口](https://www.mgtv.com/) | [百科](https://watch.tvcn.org/platforms/mgtv/) |
+| 央视频 | yangshipin.cn | 直播、长短视频、新闻 | 中国大陆 | zh | free | [官方入口](https://www.yangshipin.cn/) | [百科](https://watch.tvcn.org/platforms/yangshipin/) |
+| 咪咕视频 | miguvideo.com | 长短视频、直播、体育 | 中国大陆 | zh | mixed | [官方入口](https://www.miguvideo.com/) | [百科](https://watch.tvcn.org/platforms/migu/) |
+| 快手 | kuaishou.com | 长短视频、直播、短剧 | 中国大陆 | zh | free | [官方入口](https://www.kuaishou.com/) | [百科](https://watch.tvcn.org/platforms/kuaishou/) |
+| 小红书 | xiaohongshu.com | 长短视频、直播 | 中国大陆 | zh | mixed | [官方入口](https://www.xiaohongshu.com/) | [百科](https://watch.tvcn.org/platforms/xiaohongshu/) |
+| 微博视频 | weibo.com | 长短视频、新闻 | 中国大陆 | zh | mixed | [官方入口](https://video.weibo.com/) | [百科](https://watch.tvcn.org/platforms/weibo-video/) |
+| TikTok | tiktok.com | 长短视频 | 全球/多地区 | multi | mixed | [官方入口](https://www.tiktok.com/) | [百科](https://watch.tvcn.org/platforms/tiktok/) |
+| Prime Video | primevideo.com | 电影、剧集、直播 | 全球/多地区 | multi | member | [官方入口](https://www.primevideo.com/) | [百科](https://watch.tvcn.org/platforms/primevideo/) |
+| Disney+ | disneyplus.com | 电影、剧集、少儿 | 全球/多地区 | multi | member | [官方入口](https://www.disneyplus.com/) | [百科](https://watch.tvcn.org/platforms/disneyplus/) |
+| Max | max.com | 电影、剧集、纪录片 | 美国 / 全球/多地区 | en / multi | member | [官方入口](https://www.max.com/) | [百科](https://watch.tvcn.org/platforms/max/) |
+| Hulu | hulu.com | 剧集、电影、直播 | 美国 | en | member | [官方入口](https://www.hulu.com/) | [百科](https://watch.tvcn.org/platforms/hulu/) |
+| Apple TV+ | apple.com | 剧集、电影 | 全球/多地区 | multi | member | [官方入口](https://tv.apple.com/) | [百科](https://watch.tvcn.org/platforms/appletv/) |
+| Twitch | twitch.tv | 直播、游戏电竞 | 全球/多地区 | multi | free | [官方入口](https://www.twitch.tv/) | [百科](https://watch.tvcn.org/platforms/twitch/) |
+| 红果短剧 | hongguoduanju.com | 短剧 | 中国大陆 | zh | free | [官方入口](https://hongguoduanju.com/) | [百科](https://watch.tvcn.org/platforms/hongguo/) |
+| 央视体育 | cctv.com | 体育、新闻、直播 | 中国大陆 | zh | free | [官方入口](https://sports.cctv.com/) | — |
+| 中国大学MOOC | icourse163.org | 教程 | 中国大陆 | zh | free | [官方入口](https://www.icourse163.org/) | [百科](https://watch.tvcn.org/platforms/icourse163/) |
+| 宝宝巴士 | babybus.com | 少儿 | 中国大陆 / 全球/多地区 | zh / en | free | [官方入口](https://www.babybus.com/) | [百科](https://watch.tvcn.org/platforms/babybus/) |
+| ESPN | espn.com | 体育、新闻、直播 | 美国 / 全球/多地区 | en | mixed | [官方入口](https://www.espn.com/) | [百科](https://watch.tvcn.org/platforms/espn/) |
+| PBS | pbs.org | 纪录片、新闻、少儿 | 美国 | en | free | [官方入口](https://www.pbs.org/) | [百科](https://watch.tvcn.org/platforms/pbs/) |
+| BBC iPlayer | bbc.co.uk | 直播、长短视频、纪录片 | 英国 | en | free | [官方入口](https://www.bbc.co.uk/iplayer) | [百科](https://watch.tvcn.org/platforms/bbc-iplayer/) |
+| Tubi | tubitv.com | 长短视频、电影 | 美国 | en | free | [官方入口](https://tubitv.com/) | [百科](https://watch.tvcn.org/platforms/tubi/) |
+| WeTV | wetv.vip | 剧集、综艺、电影 | 全球/多地区 | multi | mixed | [官方入口](https://www.wetv.vip/) | [百科](https://watch.tvcn.org/platforms/wetv/) |
+| Crunchyroll | crunchyroll.com | 剧集、电影 | 全球/多地区 | multi | mixed | [官方入口](https://www.crunchyroll.com/) | [百科](https://watch.tvcn.org/platforms/crunchyroll/) |
+| 西瓜视频 | ixigua.com | 长短视频、电影、短剧 | 中国大陆 | zh | free | [官方入口](https://www.ixigua.com/) | — |
+| 爱奇艺国际版 | iq.com | 长短视频、电视剧、剧集 | 全球/多地区 | zh / en / multi | mixed | [官方入口](https://www.iq.com/) | — |
+| 搜狐视频 | tv.sohu.com | 长短视频、剧集 | 中国大陆 | zh | free | [官方入口](https://tv.sohu.com/) | — |
+| Vimeo | vimeo.com | 长短视频、电影、教程 | 全球/多地区 | multi | mixed | [官方入口](https://vimeo.com/) | — |
+| TED | ted.com | 长短视频、演讲、教程 | 全球/多地区 | en / multi | free | [官方入口](https://www.ted.com/) | — |
+| 互联网档案馆影视库 | archive.org | 长短视频、档案 | 全球/多地区 | multi | free | [官方入口](https://archive.org/details/movies) | — |
+| Pluto TV | pluto.tv | 直播、长短视频 | 美国 / 欧洲 | en / multi | free | [官方入口](https://pluto.tv/) | — |
+| Rakuten Viki | viki.com | 长短视频、电视剧、剧集 | 全球/多地区 | multi | mixed | [官方入口](https://www.viki.com/) | — |
+| 国家地理频道 | natgeotv.com | 纪录片、自然 | 全球/多地区 | en / multi | member | [官方入口](https://www.natgeotv.com/) | — |
+| 史密森尼频道 | smithsonianchannel.com | 纪录片、档案 | 美国 | en | free | [官方入口](https://www.smithsonianchannel.com/) | — |
+| Curiosity Stream | curiositystream.com | 纪录片、教程 | 全球/多地区 | multi | member | [官方入口](https://curiositystream.com/) | — |
+| 中国纪录片网 | docuchina.cn | 纪录片、档案 | 中国大陆 | zh | free | [官方入口](https://www.docuchina.cn/) | — |
+| 哔哩哔哩纪录片 | bilibili.com | 纪录片、长短视频 | 中国大陆 | zh | mixed | [官方入口](https://www.bilibili.com/documentary/) | — |
+| 熊猫频道 | ipanda.com | 自然、直播、纪录片 | 中国大陆 | zh / en | free | [官方入口](https://www.ipanda.com/) | — |
+| Africam 非洲野生动物直播 | africam.com | 自然、直播 | 全球/多地区 | en | free | [官方入口](https://www.africam.com/) | — |
+| 佐治亚水族馆直播 | georgiaaquarium.org | 自然、直播 | 美国 | en | free | [官方入口](https://www.georgiaaquarium.org/webcam/) | — |
+| 国家大剧院古典音乐频道 | ncpa-classic.com | 音乐、文化演出 | 中国大陆 | zh | free | [官方入口](https://www.ncpa-classic.com/) | — |
+| medici.tv | medici.tv | 音乐、文化演出 | 全球/多地区 | multi | mixed | [官方入口](https://www.medici.tv/) | — |
+| OperaVision | operavision.eu | 文化演出、音乐 | 欧洲 | multi | free | [官方入口](https://operavision.eu/) | — |
+| 柏林爱乐数字音乐厅 | digitalconcerthall.com | 音乐、文化演出 | 全球/多地区 | multi | member | [官方入口](https://www.digitalconcerthall.com/) | — |
+| YouTube Kids | youtubekids.com | 少儿 | 全球/多地区 | multi | free | [官方入口](https://www.youtubekids.com/) | — |
+| Nickelodeon | nick.com | 少儿 | 美国 / 全球/多地区 | en | free | [官方入口](https://www.nick.com/) | — |
+| Sesame Street | sesamestreet.org | 少儿、教程 | 全球/多地区 | en | free | [官方入口](https://www.sesamestreet.org/) | — |
+| Disney Junior | disneyjunior.com | 少儿 | 美国 | en | free | [官方入口](https://www.disneyjunior.com/) | — |
+| 国家地理儿童版 | kids.nationalgeographic.com | 少儿、教程、自然 | 全球/多地区 | en | free | [官方入口](https://kids.nationalgeographic.com/) | — |
+| 1905电影网 | 1905.com | 电影、长短视频 | 中国大陆 | zh | free | [官方入口](https://www.1905.com/) | [百科](https://watch.tvcn.org/platforms/1905/) |
+| 腾讯体育 | qq.com | 体育、直播 | 中国大陆 | zh | mixed | [官方入口](https://sports.qq.com/) | — |
+| 爱奇艺体育 | iqiyi.com | 体育、直播 | 中国大陆 | zh | mixed | [官方入口](https://sports.iqiyi.com/) | — |
+| 学堂在线 | xuetangx.com | 教程 | 中国大陆 | zh | free | [官方入口](https://www.xuetangx.com/) | — |
+| 网易公开课 | 163.com | 教程、演讲 | 中国大陆 | zh | free | [官方入口](https://open.163.com/) | — |
+| 国家中小学智慧教育平台 | smartedu.cn | 教程 | 中国大陆 | zh | free | [官方入口](https://basic.smartedu.cn/) | — |
+| 碰碰狐 | pinkfong.com | 少儿、音乐 | 全球/多地区 / 美国 | en / multi | mixed | [官方入口](https://www.pinkfong.com/) | — |
+| CoComelon | cocomelon.com | 少儿、音乐 | 美国 / 全球/多地区 | en | free | [官方入口](https://www.cocomelon.com/) | — |
+| Super Simple Songs | supersimple.com | 少儿、音乐、教程 | 美国 / 全球/多地区 | en | free | [官方入口](https://supersimple.com/) | — |
+| 央视网纪录片 | cctv.com | 纪录片 | 中国大陆 | zh | free | [官方入口](https://jishi.cctv.com/) | — |
+| BBC Earth | bbcearth.com | 纪录片、自然 | 英国 / 全球/多地区 | en | free | [官方入口](https://www.bbcearth.com/) | — |
+| DW Documentary | dw.com | 纪录片、新闻 | 欧洲 / 全球/多地区 | en / multi | free | [官方入口](https://www.dw.com/en/tv/docfilm/s-3610) | — |
+| NPR Music | npr.org | 音乐、文化演出 | 美国 / 全球/多地区 | en | free | [官方入口](https://www.npr.org/music/) | — |
+| Vevo | vevo.com | 音乐 | 美国 / 全球/多地区 | en / multi | free | [官方入口](https://www.vevo.com/) | — |
+| Paramount+ | paramountplus.com | 剧集、电影、直播 | 美国 / 全球/多地区 | en | member | [官方入口](https://www.paramountplus.com/) | — |
+| Peacock | peacocktv.com | 剧集、电影、直播 | 美国 | en | mixed | [官方入口](https://www.peacocktv.com/) | — |
+| ITVX | itv.com | 剧集、电影、直播、新闻 | 英国 | en | free | [官方入口](https://www.itv.com/itvx) | — |
+| Channel 4 | channel4.com | 剧集、电影、直播、纪录片 | 英国 | en | free | [官方入口](https://www.channel4.com/) | — |
+| My5 | channel5.com | 剧集、纪录片、直播 | 英国 | en | free | [官方入口](https://www.channel5.com/) | — |
+| The Roku Channel | roku.com | 电影、剧集、直播 | 美国 | en | free | [官方入口](https://therokuchannel.roku.com/) | — |
+| Samsung TV Plus | samsungtvplus.com | 直播、电影、剧集 | 美国 / 全球/多地区 | en | free | [官方入口](https://www.samsungtvplus.com/) | — |
+| Plex | plex.tv | 电影、剧集、直播 | 美国 / 全球/多地区 | en / multi | mixed | [官方入口](https://www.plex.tv/) | — |
+| PBS KIDS | pbskids.org | 少儿、教程 | 美国 | en | free | [官方入口](https://pbskids.org/) | — |
+| CBeebies | bbc.co.uk | 少儿、教程 | 英国 / 全球/多地区 | en | free | [官方入口](https://www.bbc.co.uk/cbeebies) | — |
+| ESPN+ | espn.com | 体育、直播 | 美国 | en | member | [官方入口](https://plus.espn.com/) | — |
+| DAZN | dazn.com | 体育、直播 | 全球/多地区 | multi | member | [官方入口](https://www.dazn.com/) | — |
+| Olympics.com | olympics.com | 体育、直播、新闻 | 全球/多地区 | multi | free | [官方入口](https://www.olympics.com/) | — |
+| UEFA.tv | uefa.tv | 体育、直播 | 欧洲 / 全球/多地区 | multi | free | [官方入口](https://www.uefa.tv/) | — |
+| FIFA+ | fifa.com | 体育、直播、纪录片 | 全球/多地区 | multi | free | [官方入口](https://www.fifa.com/en/fifa-plus) | — |
+| NFL+ | nfl.com | 体育、直播 | 美国 | en | member | [官方入口](https://www.nfl.com/plus/) | — |
+| NBA League Pass | nba.com | 体育、直播 | 全球/多地区 | multi | member | [官方入口](https://www.nba.com/watch) | — |
+| MLB.TV | mlb.com | 体育、直播 | 全球/多地区 | en | member | [官方入口](https://www.mlb.com/tv) | — |
+| F1 TV | formula1.com | 体育、直播 | 全球/多地区 | multi | mixed | [官方入口](https://f1tv.formula1.com/) | — |
+| Tennis TV | tennistv.com | 体育、直播 | 全球/多地区 | en | member | [官方入口](https://www.tennistv.com/) | — |
+| FIBA | fiba.basketball | 体育、直播、新闻 | 全球/多地区 | multi | free | [官方入口](https://www.fiba.basketball/) | — |
+
+## 频道百科
+
+| 频道 | 类型 | 地区 | 官方直播 | 频道百科 |
+| --- | --- | --- | --- | --- |
+| CCTV-1 综合 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv1/) | [频道百科](https://watch.tvcn.org/channels/cctv1/) |
+| CCTV-2 财经 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv2/) | [频道百科](https://watch.tvcn.org/channels/cctv2/) |
+| CCTV-3 综艺 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv3/) | [频道百科](https://watch.tvcn.org/channels/cctv3/) |
+| CCTV-4 中文国际 | 央视 | 全球华人 | [官方入口](https://tv.cctv.com/live/cctv4/) | [频道百科](https://watch.tvcn.org/channels/cctv4/) |
+| CCTV-5 体育 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv5/) | [频道百科](https://watch.tvcn.org/channels/cctv5/) |
+| CCTV-5+ 体育赛事 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv5plus/) | [频道百科](https://watch.tvcn.org/channels/cctv5plus/) |
+| CCTV-6 电影 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv6/) | [频道百科](https://watch.tvcn.org/channels/cctv6/) |
+| CCTV-7 国防军事 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv7/) | [频道百科](https://watch.tvcn.org/channels/cctv7/) |
+| CCTV-8 电视剧 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv8/) | [频道百科](https://watch.tvcn.org/channels/cctv8/) |
+| CCTV-9 纪录 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv9/) | [频道百科](https://watch.tvcn.org/channels/cctv9/) |
+| CCTV-10 科教 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv10/) | [频道百科](https://watch.tvcn.org/channels/cctv10/) |
+| CCTV-11 戏曲 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv11/) | [频道百科](https://watch.tvcn.org/channels/cctv11/) |
+| CCTV-12 社会与法 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv12/) | [频道百科](https://watch.tvcn.org/channels/cctv12/) |
+| CCTV-13 新闻 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv13/) | [频道百科](https://watch.tvcn.org/channels/cctv13/) |
+| CCTV-14 少儿 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctvchild/) | [频道百科](https://watch.tvcn.org/channels/cctv14/) |
+| CCTV-15 音乐 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv15/) | [频道百科](https://watch.tvcn.org/channels/cctv15/) |
+| CCTV-16 奥林匹克 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv16/) | [频道百科](https://watch.tvcn.org/channels/cctv16/) |
+| CCTV-17 农业农村 | 央视 | 全国 | [官方入口](https://tv.cctv.com/live/cctv17/) | [频道百科](https://watch.tvcn.org/channels/cctv17/) |
+| 湖南卫视 | 卫视 | 湖南 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002475) | [频道百科](https://watch.tvcn.org/channels/hunan/) |
+| 浙江卫视 | 卫视 | 浙江 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002520) | [频道百科](https://watch.tvcn.org/channels/zhejiang/) |
+| 东方卫视 | 卫视 | 上海 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002483) | [频道百科](https://watch.tvcn.org/channels/dongfang/) |
+| 江苏卫视 | 卫视 | 江苏 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002521) | [频道百科](https://watch.tvcn.org/channels/jiangsu/) |
+| 北京卫视 | 卫视 | 北京 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002309) | [频道百科](https://watch.tvcn.org/channels/beijing/) |
+| 广东卫视 | 卫视 | 广东 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002485) | [频道百科](https://watch.tvcn.org/channels/guangdong/) |
+| 深圳卫视 | 卫视 | 深圳 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002481) | [频道百科](https://watch.tvcn.org/channels/shenzhen/) |
+| 河南卫视 | 卫视 | 河南 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002525) | [频道百科](https://watch.tvcn.org/channels/henan/) |
+| 湖北卫视 | 卫视 | 湖北 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002508) | [频道百科](https://watch.tvcn.org/channels/hubei/) |
+| 四川卫视 | 卫视 | 四川 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002516) | [频道百科](https://watch.tvcn.org/channels/sichuan/) |
+| 安徽卫视 | 卫视 | 安徽 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002532) | [频道百科](https://watch.tvcn.org/channels/anhui/) |
+| 山东卫视 | 卫视 | 山东 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002513) | [频道百科](https://watch.tvcn.org/channels/shandong/) |
+| 天津卫视 | 卫视 | 天津 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600152137) | [频道百科](https://watch.tvcn.org/channels/tianjin/) |
+| 重庆卫视 | 卫视 | 重庆 | [官方入口](https://www.yangshipin.cn/tv/home?pid=600002531) | [频道百科](https://watch.tvcn.org/channels/chongqing/) |
+
+English channel guides:
+
+| Channel | Region | Official entry | Guide |
+| --- | --- | --- | --- |
+| ABC News Live | United States | [Official](https://abcnews.go.com/Live) | [Channel guide](https://watch.tvcn.org/en/channels/abclive/) |
+| CBS News 24/7 | United States | [Official](https://www.cbsnews.com/live/) | [Channel guide](https://watch.tvcn.org/en/channels/cbsnews/) |
+| NBC News NOW | United States | [Official](https://www.nbcnews.com/now) | [Channel guide](https://watch.tvcn.org/en/channels/nbcnews/) |
+| LiveNOW from FOX | United States | [Official](https://www.livenowfox.com/) | [Channel guide](https://watch.tvcn.org/en/channels/livenowfox/) |
+| CNN Live | United States | [Official](https://edition.cnn.com/videos/live) | [Channel guide](https://watch.tvcn.org/en/channels/cnn/) |
+| Sky News | United Kingdom | [Official](https://news.sky.com/watch-live) | [Channel guide](https://watch.tvcn.org/en/channels/skynews/) |
+| Al Jazeera English | Qatar / global | [Official](https://www.aljazeera.com/live) | [Channel guide](https://watch.tvcn.org/en/channels/aljazeera/) |
+| France 24 English | France / global | [Official](https://www.france24.com/en/live) | [Channel guide](https://watch.tvcn.org/en/channels/france24/) |
+| DW News | Germany / global | [Official](https://www.dw.com/en/live-tv/channel-english) | [Channel guide](https://watch.tvcn.org/en/channels/dwnews/) |
+| NHK WORLD-JAPAN | Japan / global | [Official](https://www3.nhk.or.jp/nhkworld/en/live/) | [Channel guide](https://watch.tvcn.org/en/channels/nhkworld/) |
+| CBC News Live | Canada | [Official](https://www.cbc.ca/player/live) | [Channel guide](https://watch.tvcn.org/en/channels/cbc/) |
+| ABC News Australia | Australia | [Official](https://www.abc.net.au/news/newschannel/) | [Channel guide](https://watch.tvcn.org/en/channels/abcaus/) |
+| CNA Live | Singapore / Asia | [Official](https://www.channelnewsasia.com/watch) | [Channel guide](https://watch.tvcn.org/en/channels/cna/) |
+| Euronews Live | Europe / global | [Official](https://www.euronews.com/live) | [Channel guide](https://watch.tvcn.org/en/channels/euronews/) |
+| NASA Live | United States / global | [Official](https://www.nasa.gov/live/) | [Channel guide](https://watch.tvcn.org/en/channels/nasa/) |
+| BBC One Live | United Kingdom | [Official](https://www.bbc.co.uk/iplayer/live/bbcone) | [Channel guide](https://watch.tvcn.org/en/channels/bbc-iplayer/) |
+
+## 平台百科
+
+| 平台 | 中文百科 | English guide | 官方入口 |
+| --- | --- | --- | --- |
+| 哔哩哔哩 | [中文](https://www.bilibili.com/) | [English](https://watch.tvcn.org/en/platforms/bilibili/) | [官方入口](https://www.bilibili.com/) |
+| 抖音 | [中文](https://www.douyin.com/) | [English](https://watch.tvcn.org/en/platforms/douyin/) | [官方入口](https://www.douyin.com/) |
+| 快手 | [中文](https://www.kuaishou.com/) | [English](https://watch.tvcn.org/en/platforms/kuaishou/) | [官方入口](https://www.kuaishou.com/) |
+| 腾讯视频 | [中文](https://v.qq.com/) | [English](https://watch.tvcn.org/en/platforms/vqq/) | [官方入口](https://v.qq.com/) |
+| 爱奇艺 | [中文](https://www.iqiyi.com/) | [English](https://watch.tvcn.org/en/platforms/iqiyi/) | [官方入口](https://www.iqiyi.com/) |
+| 优酷 | [中文](https://www.youku.com/) | [English](https://watch.tvcn.org/en/platforms/youku/) | [官方入口](https://www.youku.com/) |
+| 芒果TV | [中文](https://www.mgtv.com/) | [English](https://watch.tvcn.org/en/platforms/mgtv/) | [官方入口](https://www.mgtv.com/) |
+| 咪咕视频 | [中文](https://www.miguvideo.com/) | [English](https://watch.tvcn.org/en/platforms/migu/) | [官方入口](https://www.miguvideo.com/) |
+| 央视频 | [中文](https://www.yangshipin.cn/) | [English](https://watch.tvcn.org/en/platforms/yangshipin/) | [官方入口](https://www.yangshipin.cn/) |
+| 红果短剧 | [中文](https://hongguoduanju.com/) | [English](https://watch.tvcn.org/en/platforms/hongguo/) | [官方入口](https://hongguoduanju.com/) |
+| 小红书 | [中文](https://www.xiaohongshu.com/) | [English](https://watch.tvcn.org/en/platforms/xiaohongshu/) | [官方入口](https://www.xiaohongshu.com/) |
+| 微博视频 | [中文](https://video.weibo.com/) | [English](https://watch.tvcn.org/en/platforms/weibo-video/) | [官方入口](https://video.weibo.com/) |
+| 1905电影网 | [中文](https://www.1905.com/) | [English](https://watch.tvcn.org/en/platforms/1905/) | [官方入口](https://www.1905.com/) |
+| 中国大学MOOC | [中文](https://www.icourse163.org/) | [English](https://watch.tvcn.org/en/platforms/icourse163/) | [官方入口](https://www.icourse163.org/) |
+| 宝宝巴士 | [中文](https://www.babybus.com/) | [English](https://watch.tvcn.org/en/platforms/babybus/) | [官方入口](https://www.babybus.com/) |
+| YouTube | [中文](https://www.youtube.com/) | [English](https://watch.tvcn.org/en/platforms/youtube/) | [官方入口](https://www.youtube.com/) |
+| Netflix | [中文](https://www.netflix.com/) | [English](https://watch.tvcn.org/en/platforms/netflix/) | [官方入口](https://www.netflix.com/) |
+| Prime Video | [中文](https://www.primevideo.com/) | [English](https://watch.tvcn.org/en/platforms/primevideo/) | [官方入口](https://www.primevideo.com/) |
+| Disney+ | [中文](https://www.disneyplus.com/) | [English](https://watch.tvcn.org/en/platforms/disneyplus/) | [官方入口](https://www.disneyplus.com/) |
+| Max | [中文](https://www.max.com/) | [English](https://watch.tvcn.org/en/platforms/max/) | [官方入口](https://www.max.com/) |
+| Hulu | [中文](https://www.hulu.com/) | [English](https://watch.tvcn.org/en/platforms/hulu/) | [官方入口](https://www.hulu.com/) |
+| Apple TV+ | [中文](https://tv.apple.com/) | [English](https://watch.tvcn.org/en/platforms/appletv/) | [官方入口](https://tv.apple.com/) |
+| Twitch | [中文](https://www.twitch.tv/) | [English](https://watch.tvcn.org/en/platforms/twitch/) | [官方入口](https://www.twitch.tv/) |
+| TikTok | [中文](https://www.tiktok.com/) | [English](https://watch.tvcn.org/en/platforms/tiktok/) | [官方入口](https://www.tiktok.com/) |
+| Crunchyroll | [中文](https://www.crunchyroll.com/) | [English](https://watch.tvcn.org/en/platforms/crunchyroll/) | [官方入口](https://www.crunchyroll.com/) |
+| WeTV | [中文](https://www.wetv.vip/) | [English](https://watch.tvcn.org/en/platforms/wetv/) | [官方入口](https://www.wetv.vip/) |
+| ESPN | [中文](https://www.espn.com/) | [English](https://watch.tvcn.org/en/platforms/espn/) | [官方入口](https://www.espn.com/) |
+| PBS | [中文](https://www.pbs.org/) | [English](https://watch.tvcn.org/en/platforms/pbs/) | [官方入口](https://www.pbs.org/) |
+| BBC iPlayer | [中文](https://www.bbc.co.uk/iplayer) | [English](https://watch.tvcn.org/en/platforms/bbc-iplayer/) | [官方入口](https://www.bbc.co.uk/iplayer) |
+| Tubi | [中文](https://tubitv.com/) | [English](https://watch.tvcn.org/en/platforms/tubi/) | [官方入口](https://tubitv.com/) |
 
 ## 英语官方直播
 
@@ -428,6 +629,7 @@ Free 24/7 US news and weather streams plus world newsrooms in English — CBS, N
 | TRT World Live | TRT | Türkiye | English | [Open official page](https://www.trtworld.com/live) | ok (2026-12-31) |
 | Arirang TV | Arirang | South Korea | English | [Open official page](https://www.arirang.com/live) | ok (2026-12-31) |
 | CGTN English News | China Media Group | International | English | [Open official page](https://www.cgtn.com/live) | ok (2026-12-31) |
+| NewsNation | Nexstar Media Group | United States | English | [Open official page](https://www.newsnationnow.com/) | blocked (2026-12-31) |
 
 ### 📺 Live TV & Streaming（24 条）
 
@@ -459,6 +661,9 @@ Free services and paid live-TV plans: Pluto TV, Tubi, Plex, Samsung TV Plus, Rok
 | DIRECTV STREAM | DIRECTV | United States | English | [Open official page](https://www.directv.com/stream/) | blocked (2026-12-31) |
 | Peacock | NBCUniversal | United States | English | [Open official page](https://www.peacocktv.com/) | unreachable (2026-12-31) |
 | Crave | Bell Media | Canada | English | [Open official page](https://www.crave.ca/en/live) | ok (2026-12-31) |
+| 9Now Live | Nine Network | Australia | English | [Open official page](https://www.9now.com.au/live/channel-9) | ok (2026-12-31) |
+| 7plus Live | Seven West Media | Australia | English | [Open official page](https://7plus.com.au/live-tv) | blocked (2026-12-31) |
+| CTV Live | Bell Media | Canada | English | [Open official page](https://www.ctv.ca/live) | ok (2026-12-31) |
 
 ### ⚽ Sports & Esports（9 条）
 
@@ -475,6 +680,7 @@ Free football and action sports (FIFA+, Red Bull TV), esports on Twitch, and US 
 | MLB.TV | MLB | United States / Global | English | [Open official page](https://www.mlb.com/tv) | ok (2026-12-31) |
 | ESL on Twitch | ESL | Global | English | [Open official page](https://www.twitch.tv/esl_csgo) | ok (2026-12-31) |
 | BLAST on Twitch | BLAST | Global | English | [Open official page](https://www.twitch.tv/blast) | ok (2026-12-31) |
+| CBS Sports HQ | Paramount / CBS Sports | United States | English | [Open official page](https://www.cbssports.com/cbs-sports-hq/) | ok (2026-12-31) |
 
 ### 📈 Business & Markets（3 条）
 
@@ -563,12 +769,18 @@ English kids’ channels and safe video hubs — PBS KIDS, CBeebies live, Sesame
 | --- | --- | --- | --- | --- | --- |
 | DramaBox | STORYMATRIX | Official website + iOS and Android apps | English | [Official website](https://www.dramabox.com/) | blocked · HTTP 403 · 2026-12-28 |
 | DramaWave | DramaWave | Official website + mobile apps | English | [Official website](https://mydramawave.com/) | ok · HTTP 200 · 2026-12-28 |
+| DreameShort | CRATER PTE. LTD. | Official website + iOS and Android apps | English | [Official website](https://www.dreameshort.com/) | ok · HTTP 200 · 2026-12-31 |
 | FlareFlow | FlareFlow Pte. Ltd. | Official website + iOS and Android apps | English | [Official website](https://flareflow.tv/) | unreachable · HTTP 0 · 2026-12-28 |
+| FlexTV | YUDER PTE. LTD. | Official website + iOS and Android apps | English | [Official website](https://flextv.cc/) | ok · HTTP 200 · 2026-12-31 |
+| FlickReels | FARSUN PTE. LTD. | Official website + iOS and Android apps | English | [Official website](https://flickreels.net/) | ok · HTTP 200 · 2026-12-31 |
 | GoodShort | GoodNovel / Singapore New Reading Technology | Official website + iOS and Android apps | English | [Official website](https://www.goodshort.com/) | blocked · HTTP 403 · 2026-12-28 |
+| JoyReels | JoyReels | Official website + iOS and Android apps | English | [Official website](https://www.joyreels.com/) | ok · HTTP 200 · 2026-12-31 |
 | Kalos TV | Storyverse Co., Limited | Official website + iOS and Android apps | English | [Official website](https://www.kalostv.com/) | ok · HTTP 200 · 2026-12-28 |
+| MoboReels | MOBOREADER TECHNOLOGY USA CO LTD | Official website + iOS and Android apps | English | [Official website](https://www.moboreels.com/) | ok · HTTP 200 · 2026-12-31 |
 | NetShort | NetShort | Official website + iOS and Android apps | English | [Official website](https://netshort.com/) | blocked · HTTP 403 · 2026-12-28 |
 | ReelShort | NewLeaf Publishing | Official website + iOS and Android apps | English | [Official website](https://www.reelshort.com/) | blocked · HTTP 403 · 2026-12-28 |
 | ShortMax | SHORTTV LIMITED | Official website + Google Play app | English | [Official website](https://www.shorttv.live/) | unreachable · HTTP 0 · 2026-12-28 |
+| Stardust TV | Hongxing Media Co., Limited | Official website + iOS and Android apps | English | [Official website](https://www.stardusttv.cc/) | ok · HTTP 200 · 2026-12-31 |
 
 ### DramaBox
 
@@ -596,6 +808,19 @@ DramaWave presents itself on its official homepage as a next-generation HD strea
 
 Official sources: [DramaWave official website](https://mydramawave.com/)
 
+### DreameShort
+
+DreameShort is the short-drama service connected to the Dreame reading brand. Its English website lists serialised vertical dramas with episode pages and app links, while the reading and viewing experience is centred on the mobile app. Use the official site to check titles and region availability.
+
+- **Positioning:** English short-drama service from Dreame with web and app catalogue
+- **Tags:** Vertical series, Romance, Fantasy, Dreame, App + web
+- **Audio & subtitles:** The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.
+- **Region & access:** Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.
+- **Payment & renewal:** Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.
+- **Content & safety:** Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.
+
+Official sources: [DreameShort official website](https://www.dreameshort.com/)
+
 ### FlareFlow
 
 FlareFlow is a short-drama platform operated by FlareFlow Pte. Ltd. Its official English website and app listings describe “1-minute dramas” across romance, revenge, suspense, fantasy and thrillers, built for swipe-first mobile viewing. The website promotes a membership tier with ad-free 1080p viewing; check the current offer in your own region before paying.
@@ -608,6 +833,32 @@ FlareFlow is a short-drama platform operated by FlareFlow Pte. Ltd. Its official
 - **Content & safety:** Revenge, suspense and thriller plots are common. Check the age rating and title-level content notes, and use parental controls where appropriate.
 
 Official sources: [FlareFlow official website](https://flareflow.tv/)
+
+### FlexTV
+
+FlexTV is published by YUDER PTE. LTD. and presents a catalogue of vertical drama series on its English website, with genre browsing and title pages that show episode counts and viewing options. It is designed for short episodes on a phone and also works as a discovery site on the web.
+
+- **Positioning:** Vertical short-drama platform with an English web catalogue and apps
+- **Tags:** Vertical series, Romance, Revenge, Fantasy, App + web
+- **Audio & subtitles:** The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.
+- **Region & access:** Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.
+- **Payment & renewal:** Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.
+- **Content & safety:** Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.
+
+Official sources: [FlexTV official website](https://flextv.cc/)
+
+### FlickReels
+
+FlickReels is operated by FARSUN PTE. LTD. and distributes vertical short dramas through its website and apps. Title pages show episode information and available viewing options; the official site also links to the app stores. Check the domain flickreels.net rather than look-alike sites.
+
+- **Positioning:** Vertical short-drama and mini-series platform
+- **Tags:** Vertical series, Romance, Billionaire, Fantasy, App + web
+- **Audio & subtitles:** The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.
+- **Region & access:** Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.
+- **Payment & renewal:** Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.
+- **Content & safety:** Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.
+
+Official sources: [FlickReels official website](https://flickreels.net/)
 
 ### GoodShort
 
@@ -622,6 +873,19 @@ GoodShort is a short-drama platform from the GoodNovel / Singapore New Reading T
 
 Official sources: [GoodShort official website](https://www.goodshort.com/) · [GoodShort official terms of use](https://www.goodshort.com/term-of-use) · [GoodShort official privacy policy](https://www.goodshort.com/privacy-policy)
 
+### JoyReels
+
+JoyReels presents serialised short dramas on an English website and through mobile apps. The site offers genre browsing and episode pages, with a mix of free and paid unlocks depending on the title and region. Use the official website to reach the current app links.
+
+- **Positioning:** Short-drama streaming service with web and app catalogue
+- **Tags:** Vertical series, Romance, Family, Revenge, App + web
+- **Audio & subtitles:** The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.
+- **Region & access:** Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.
+- **Payment & renewal:** Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.
+- **Content & safety:** Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.
+
+Official sources: [JoyReels official website](https://www.joyreels.com/)
+
 ### Kalos TV
 
 Kalos TV is a short-drama and reels service from Storyverse Co., Limited. Its official app listings describe exclusive original dramas spanning urban romance, teen idols, historical fantasy and werewolf war heroes, plus playback speed controls from 0.75x to 2x. The official website is a lightweight English-language entry point; the app store listing carries more of the current catalogue and feature detail.
@@ -634,6 +898,19 @@ Kalos TV is a short-drama and reels service from Storyverse Co., Limited. Its of
 - **Content & safety:** Historical fantasy, werewolf and romance titles can include action or mature themes. Check the 13+ rating shown on the store listing and set parental controls as needed.
 
 Official sources: [Kalos TV official website](https://www.kalostv.com/)
+
+### MoboReels
+
+MoboReels is operated by MOBOREADER TECHNOLOGY USA CO LTD and offers serialised vertical dramas through a website and apps. The site groups titles by genre and presents episode lists, so viewers can compare series before installing the app or starting a paid unlock.
+
+- **Positioning:** Vertical short-drama platform with web and app catalogue
+- **Tags:** Vertical series, Romance, Werewolf, Revenge, App + web
+- **Audio & subtitles:** The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.
+- **Region & access:** Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.
+- **Payment & renewal:** Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.
+- **Content & safety:** Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.
+
+Official sources: [MoboReels official website](https://www.moboreels.com/)
 
 ### NetShort
 
@@ -674,18 +951,39 @@ ShortMax is a short-drama platform operated by SHORTTV LIMITED. Its official web
 
 Official sources: [ShortMax official website](https://www.shorttv.live/) · [ShortMax official Google Play listing](https://play.google.com/store/apps/details?id=live.shorttv.apps&hl=en)
 
+### Stardust TV
+
+Stardust TV is published by Hongxing Media Co., Limited. The official website introduces the app and a browsable catalogue of short dramas; full episodes and episode unlocks are normally handled in the mobile app. Confirm the latest app store listing from the official website before installing.
+
+- **Positioning:** Vertical short-drama platform with an English web presence
+- **Tags:** Vertical series, Romance, Fantasy, Revenge, App + web
+- **Audio & subtitles:** The official site is presented in English. Series may offer English dubbing or subtitles, but tracks differ by title and region; sample the first episode before paying.
+- **Region & access:** Catalogue visibility, app availability and payment currency can differ by country. Use the official site or your local app store listing as the source of truth.
+- **Payment & renewal:** Expect coin packs, episode unlocks or subscription passes. Read renewal and refund terms on the official site, and keep receipts.
+- **Content & safety:** Common themes include revenge, betrayal and family conflict. Check each title’s rating and description, and set parental controls on shared devices.
+
+Official sources: [Stardust TV official website](https://www.stardusttv.cc/)
+
 ## 英文观看指南
 
 | Guide | Scope | Steps | Sources | Page |
 | --- | --- | ---: | ---: | --- |
-| How to watch English live TV: official entries, time zones and geo-blocks | 42 official entries · 7 categories | 6 | 6 | [Open guide](https://watch.tvcn.org/en/guides/live-guide/) |
-| How to follow world news live across regions and time zones | 17 English news streams · global | 5 | 6 | [Open guide](https://watch.tvcn.org/en/guides/world-news-live-guide/) |
+| How to watch English live TV: official entries, time zones and geo-blocks | 42 official entries · 9 categories | 6 | 6 | [Open guide](https://watch.tvcn.org/en/guides/live-guide/) |
+| How to follow world news live across regions and time zones | 22 English news streams · global | 5 | 6 | [Open guide](https://watch.tvcn.org/en/guides/world-news-live-guide/) |
 | How to watch sports live legally: official rights, blackouts and schedules | 4 official sports & esports entries | 5 | 6 | [Open guide](https://watch.tvcn.org/en/guides/sports-live-guide/) |
 | How to watch concerts and performances online: official streams and schedules | 2 official culture entries · global & Europe | 4 | 5 | [Open guide](https://watch.tvcn.org/en/guides/culture-live-guide/) |
 | What are vertical short dramas? A spoiler-free guide for English viewers | Format guide · 8 official platforms | 5 | 5 | [Open guide](https://watch.tvcn.org/en/guides/short-drama-guide/) |
 | Vertical short-drama genres explained: romance, revenge, werewolf and more | 10 genre families · spoiler-light | 5 | 6 | [Open guide](https://watch.tvcn.org/en/guides/short-drama-genres-guide/) |
 | Short-drama glossary: 26 terms English viewers actually see | 26 terms · plain-English definitions | 5 | 6 | [Open guide](https://watch.tvcn.org/en/guides/short-drama-glossary/) |
-| Where to watch English short dramas: 8 official platforms compared | 8 official platforms · alphabetical, not ranked | 5 | 8 | [Open guide](https://watch.tvcn.org/en/guides/short-drama-platform-guide/) |
+| Where to watch English short dramas: 14 official platforms compared | 14 official platforms · alphabetical, not ranked | 5 | 8 | [Open guide](https://watch.tvcn.org/en/guides/short-drama-platform-guide/) |
+| Free TV and FAST channels in English: official entries and limits | Free TV / FAST and public streaming · Free ad-supported TV | 4 | 4 | [Open guide](https://watch.tvcn.org/en/guides/english-free-tv-guide/) |
+| US news live streams: free networks, apps and context | News live / US networks · Live news, US networks | 4 | 4 | [Open guide](https://watch.tvcn.org/en/guides/us-news-live-guide/) |
+| International news in English: global broadcasters and region limits | News live / international broadcasters · Global news in English | 4 | 4 | [Open guide](https://watch.tvcn.org/en/guides/international-news-live-guide/) |
+| Live sports in English: official platforms, rights and schedules | Sports live / rights and packages · Live sport, official platforms | 4 | 4 | [Open guide](https://watch.tvcn.org/en/guides/live-sports-guide-en/) |
+| Public broadcasters and archives: PBS, BBC, CBC, ABC and more | Public media / broadcasters and archives · Public broadcasting, free archives | 4 | 4 | [Open guide](https://watch.tvcn.org/en/guides/public-broadcaster-guide/) |
+| Learning video platforms in English: courses, lectures and official channels | Learning video / courses and explainers · Learning video, free courses | 4 | 3 | [Open guide](https://watch.tvcn.org/en/guides/learning-video-guide-en/) |
+| Kids video and English learning: safe official entries and age notes | Kids video / songs and early learning · Kids video, songs and early learning | 4 | 4 | [Open guide](https://watch.tvcn.org/en/guides/kids-video-guide-en/) |
+| Documentaries and official YouTube channels: how to verify sources | Documentary / official channels and verification · Documentary, official channels, verification | 4 | 4 | [Open guide](https://watch.tvcn.org/en/guides/documentary-youtube-guide-en/) |
 
 ---
 
