@@ -1,6 +1,6 @@
 # 看视频指南：全球直播与热播短剧 · 完整目录
 
-> 更新：2026-12-27 · 中文版直播 64 条 · 中文版短剧 80 部 · 中文观看指南 8 篇 · 英文版英语直播 42 条 · 国际短剧平台 8 个 · 英文观看指南 8 篇
+> 更新：2026-12-31 · 中文版直播 136 条 · 中文版短剧 80 部 · 中文观看指南 8 篇 · 英文版英语直播 91 条 · 国际短剧平台 8 个 · 英文观看指南 8 篇
 
 本文件由数据文件自动生成：`live.json`、`shorts.json`、`guides.json`、`live.en.json`、`shorts.en.json`、`guides.en.json`。
 
@@ -15,18 +15,98 @@
 
 ## 全球直播入口
 
-> 本站只导航各机构官方公开直播页，不托管、不盗链直播流；入口可能因机构排期或地区限制变化，失效时请以官方页面为准。
+> 中文版官方直播导航：央视 20 个频道、全国 33 个卫视与教育台、10 个看电视聚合入口，以及新闻、体育、财经、科技、自然、文化、纪录、少儿分类。本站只导航官方公开页面，不托管、不转播直播流；节目与地区限制以官方页为准。
 
-### 📰 新闻综合（27 条）
+### 📺 央视直播（20 条）
 
-中文与国际新闻频道的官方直播入口，适合跟踪全球热点。
+中央广播电视总台 CCTV 公开频道：CCTV-1 到 CCTV-17、CCTV-5+ 与 CCTV-4 欧洲/美洲版，按常用度排序，点开即看。。
 
 | 频道 | 机构 | 地区 | 语言 | 官方入口 |
 | --- | --- | --- | --- | --- |
-| CCTV-13 新闻 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv13/) |
 | CCTV-1 综合 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv1/) |
-| CCTV-4 中文国际 | 中央广播电视总台 | 全球 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv4/) |
+| CCTV-13 新闻 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv13/) |
+| CCTV-5 体育 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv5/) |
+| CCTV-2 财经 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv2/) |
+| CCTV-6 电影 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv6/) |
+| CCTV-3 综艺 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv3/) |
+| CCTV-8 电视剧 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv8/) |
+| CCTV-4 中文国际（亚洲） | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv4/) |
+| CCTV-17 农业农村 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv17/) |
+| CCTV-12 社会与法 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv12/) |
+| CCTV-10 科教 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv10/) |
+| CCTV-11 戏曲 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv11/) |
+| CCTV-15 音乐 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv15/) |
+| CCTV-7 国防军事 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv7/) |
+| CCTV-14 少儿 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctvchild/) |
+| CCTV-9 纪录 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv9/) |
+| CCTV-16 奥林匹克 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv16/) |
+| CCTV-5+ 体育赛事 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv5plus/) |
+| CCTV-4 欧洲版 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctveurope/) |
+| CCTV-4 美洲版 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctvamerica/) |
+
+### 🛰️ 地方卫视（33 条）
+
+全国 31 个省级卫视、深圳卫视与 CETV-1：湖南、浙江、东方、江苏、北京等热门台排最前；25 个走央视频官方源，7 个走各省广电官网。。
+
+| 频道 | 机构 | 地区 | 语言 | 官方入口 |
+| --- | --- | --- | --- | --- |
+| 湖南卫视 | 湖南广播电视台 | 湖南 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002475) |
+| 浙江卫视 | 浙江广播电视集团 | 浙江 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002520) |
+| 东方卫视 | 上海广播电视台 | 上海 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002483) |
+| 江苏卫视 | 江苏省广播电视总台 | 江苏 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002521) |
+| 北京卫视 | 北京广播电视台 | 北京 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002309) |
+| 广东卫视 | 广东广播电视台 | 广东 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002485) |
+| 安徽卫视 | 安徽广播电视台 | 安徽 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002532) |
+| 山东卫视 | 山东广播电视台 | 山东 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002513) |
+| 深圳卫视 | 深圳广播电影电视集团 | 深圳 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002481) |
+| 河南卫视 | 河南广播电视台 | 河南 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002525) |
+| 湖北卫视 | 湖北广播电视台 | 湖北 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002508) |
+| 四川卫视 | 四川广播电视台 | 四川 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002516) |
+| 重庆卫视 | 重庆广播电视集团 | 重庆 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002531) |
+| 天津卫视 | 天津海河传媒中心 | 天津 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600152137) |
+| 河北卫视 | 河北广播电视台 | 河北 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002493) |
+| 福建东南卫视 | 福建省广播影视集团 | 福建 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002484) |
+| 黑龙江卫视 | 黑龙江广播电视台 | 黑龙江 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002498) |
+| 辽宁卫视 | 辽宁广播电视集团 | 辽宁 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002505) |
+| 江西卫视 | 江西广播电视台 | 江西 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002503) |
+| 广西卫视 | 广西广播电视台 | 广西 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002509) |
+| 云南卫视 | 云南广播电视台 | 云南 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600190402) |
+| 贵州卫视 | 贵州广播电视台 | 贵州 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002490) |
+| 吉林卫视 | 吉林广播电视台 | 吉林 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=610007058) |
+| 海南卫视 | 海南广播电视总台 | 海南 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600002506) |
+| 新疆卫视 | 新疆广播电视台 | 新疆 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600152138) |
+| 中国教育电视台1频道 | 中国教育电视台 | 全国 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home?pid=600171827) |
+| 山西卫视 | 山西广播电视台 | 山西 | 中文 | [打开官方直播](https://www.sxrtv.com/tv/index.shtml) |
+| 内蒙古卫视 | 内蒙古广播电视台 | 内蒙古 | 中文 | [打开官方直播](https://www.nmtv.cn/liveTv) |
+| 陕西卫视 | 陕西广电融媒体集团 | 陕西 | 中文 | [打开官方直播](http://live.snrtv.com/star) |
+| 青海卫视 | 青海广播电视台 | 青海 | 中文 | [打开官方直播](https://www.qhbtv.com.cn/new_index/kds/) |
+| 宁夏卫视 | 宁夏广播电视台 | 宁夏 | 中文 | [打开官方直播](https://www.nxtv.com.cn/19/19kds/dsp/) |
+| 甘肃卫视 | 甘肃省广播电视总台 | 甘肃 | 中文 | [打开官方直播](https://www.gstv.com.cn/#/tv) |
+| 西藏卫视 | 西藏广播电视台 | 西藏 | 中文 | [打开官方直播](https://www.vtibet.cn/) |
+
+### 📡 看电视（10 条）
+
+央视频、央视网直播大厅、芒果TV、咪咕、百视TV 与各省广电官方「看电视」入口，一个页面切遍全国频道。。
+
+| 频道 | 机构 | 地区 | 语言 | 官方入口 |
+| --- | --- | --- | --- | --- |
+| 央视频·看电视 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://www.yangshipin.cn/tv/home) |
 | 央视网直播大厅 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/) |
+| 芒果TV直播 | 湖南广播电视台 | 湖南 | 中文 | [打开官方直播](https://www.mgtv.com/live/) |
+| 咪咕视频 | 咪咕文化 | 中国大陆 | 中文 | [打开官方直播](https://www.miguvideo.com/) |
+| 百视TV | 上海广播电视台 | 上海 | 中文 | [打开官方直播](https://www.bestv.com.cn/) |
+| 看看新闻直播 | 上海广播电视台 | 上海 | 中文 | [打开官方直播](https://live.kankanews.com/) |
+| 荔枝网直播 | 江苏省广播电视总台 | 江苏 | 中文 | [打开官方直播](https://live.jstv.com/) |
+| 新蓝网直播 | 浙江广播电视集团 | 浙江 | 中文 | [打开官方直播](https://www.cztv.com/live) |
+| 北京时间直播 | 北京广播电视台 | 北京 | 中文 | [打开官方直播](https://www.btime.com/live) |
+| 长江云电视直播 | 湖北广播电视台 | 湖北 | 中文 | [打开官方直播](https://news.hbtv.com.cn/app/tv) |
+
+### 📰 新闻资讯（28 条）
+
+央视新闻以外的主流新闻与国际台多语种直播，跟踪国内外热点。；另有 5 条跨分类复用（央视主题频道同时归入体育/财经/文化/纪录/少儿/新闻等分类）。
+
+| 频道 | 机构 | 地区 | 语言 | 官方入口 |
+| --- | --- | --- | --- | --- |
 | CGTN 英语新闻 | 中央广播电视总台 | 全球 | English | [打开官方直播](https://www.cgtn.com/live) |
 | Al Jazeera English | Al Jazeera | 全球 | English | [打开官方直播](https://www.aljazeera.com/live) |
 | NHK WORLD-JAPAN | NHK | 全球 | English | [打开官方直播](https://www3.nhk.or.jp/nhkworld/en/live/) |
@@ -51,14 +131,12 @@
 | DW Español | Deutsche Welle | 德国 | Español | [打开官方直播](https://www.dw.com/es/) |
 | الجزيرة مباشر | Al Jazeera | 全球 | العربية | [打开官方直播](https://www.aljazeera.net/live) |
 
-### 🏅 体育（6 条）
+### ⚽ 体育（7 条）
 
-央视体育频道的官方直播入口，赛事直播以官方节目单为准。
+CCTV-5、CCTV-5+、CCTV-16 与 FIFA+、Red Bull TV、ESL 等体育和电竞赛事直播入口，赛程以官方节目单为准。；另有 3 条跨分类复用（央视主题频道同时归入体育/财经/文化/纪录/少儿/新闻等分类）。
 
 | 频道 | 机构 | 地区 | 语言 | 官方入口 |
 | --- | --- | --- | --- | --- |
-| CCTV-5 体育 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv5/) |
-| CCTV-5+ 体育赛事 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv5plus/) |
 | FIFA+ | FIFA | 国际 | 多语言 | [打开官方直播](https://www.fifa.com/en/fifa-plus) |
 | Red Bull TV | Red Bull | 国际 | English | [打开官方直播](https://www.redbull.com/int-en/tv/) |
 | ESL on Twitch | ESL | 国际 | English | [打开官方直播](https://www.twitch.tv/esl_csgo) |
@@ -66,20 +144,19 @@
 
 ### 📈 财经（6 条）
 
-财经资讯与市场直播，关注宏观经济与全球市场。
+CCTV-2、CNBC、Bloomberg、第一财经与东方财富等财经直播，覆盖 A 股、美股与全球市场。；另有 1 条跨分类复用（央视主题频道同时归入体育/财经/文化/纪录/少儿/新闻等分类）。
 
 | 频道 | 机构 | 地区 | 语言 | 官方入口 |
 | --- | --- | --- | --- | --- |
-| CCTV-2 财经 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv2/) |
 | CNBC Live | CNBC | 美国/全球 | English | [打开官方直播](https://www.cnbc.com/live-tv/) |
 | Bloomberg Television Live | Bloomberg | 美国 | English | [打开官方直播](https://www.bloomberg.com/live) |
 | Yahoo Finance Live | Yahoo Finance | 美国 | English | [打开官方直播](https://finance.yahoo.com/live/) |
 | 第一财经直播 | 第一财经 | 中国大陆 | 中文 | [打开官方直播](https://www.yicai.com/live/) |
 | 东方财富直播 | 东方财富 | 中国大陆 | 中文 | [打开官方直播](https://live.eastmoney.com/) |
 
-### 🚀 科技太空（9 条）
+### 🚀 科技太空（11 条）
 
-航天机构官方直播与发布会入口，适合看发射与太空行走。
+NASA、ESA、SpaceX、中国载人航天等官方直播与任务页面，发射窗口以官方通知为准。。
 
 | 频道 | 机构 | 地区 | 语言 | 官方入口 |
 | --- | --- | --- | --- | --- |
@@ -92,10 +169,12 @@
 | JAXA Live | JAXA | 日本 | 日本語 | [打开官方直播](https://global.jaxa.jp/) |
 | ISRO Live | ISRO | 印度 | English | [打开官方直播](https://www.isro.gov.in/) |
 | Arianespace Live | Arianespace | 欧洲 | English | [打开官方直播](https://www.youtube.com/@arianespace/streams) |
+| 中国载人航天工程网 | 中国载人航天工程办公室 | 中国大陆 | 中文 | [打开官方直播](https://www.cmse.gov.cn/) |
+| 国家航天局 | 国家航天局 | 中国大陆 | 中文 | [打开官方直播](https://www.cnsa.gov.cn/) |
 
-### 🌿 自然探索（7 条）
+### 🌿 自然探索（11 条）
 
-动物与自然慢直播，官方摄像头页面，适合当作桌面氛围。
+iPanda、explore.org、Monterey Bay、San Diego Zoo 等官方慢直播，适合当桌面背景。。
 
 | 频道 | 机构 | 地区 | 语言 | 官方入口 |
 | --- | --- | --- | --- | --- |
@@ -106,36 +185,50 @@
 | Houston Zoo Webcams | Houston Zoo | 美国 | English | [打开官方直播](https://www.houstonzoo.org/explore/webcams/) |
 | Katmai Brown Bear Cams | explore.org | 美国 | English | [打开官方直播](https://explore.org/livecams/brown-bears/brown-bear-salmon-cams) |
 | Yellowstone National Park Webcams | US National Park Service | 美国 | English | [打开官方直播](https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm) |
+| 熊猫频道 iPanda | 央视网 | 中国大陆 | 中文 | [打开官方直播](https://www.ipanda.com/) |
+| 国宝面对面（熊猫直播） | 央视网 | 中国大陆 | 中文 | [打开官方直播](https://live.ipanda.com/) |
+| Africam 野生动物直播 | Africam | 国际 | English | [打开官方直播](https://www.africam.com/) |
+| 佐治亚水族馆直播 | Georgia Aquarium | 美国 | English | [打开官方直播](https://www.georgiaaquarium.org/webcam/) |
 
-### 🎭 文化演出（5 条）
+### 🎭 文化演出（12 条）
 
-戏曲与音乐频道的官方直播入口，日常也能随时打开看看。
+CCTV-3/6/8/11/15、国家大剧院、medici.tv、OperaVision 与 ARTE Concert 等戏曲、影视、音乐与演出入口。；另有 5 条跨分类复用（央视主题频道同时归入体育/财经/文化/纪录/少儿/新闻等分类）。
 
 | 频道 | 机构 | 地区 | 语言 | 官方入口 |
 | --- | --- | --- | --- | --- |
-| CCTV-11 戏曲 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv11/) |
-| CCTV-15 音乐 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv15/) |
 | Boiler Room | Boiler Room | 英国 | English | [打开官方直播](https://boilerroom.tv/) |
 | Radio France Live | Radio France | 法国 | Français | [打开官方直播](https://www.radiofrance.fr/) |
 | ARTE Concert | ARTE | 欧洲/全球 | Français | [打开官方直播](https://www.arte.tv/en/arte-concert/) |
+| 国家大剧院古典音乐频道 | 国家大剧院 | 中国大陆 | 中文 | [打开官方直播](https://www.ncpa-classic.com/) |
+| medici.tv | medici.tv | 国际 | 多语言 | [打开官方直播](https://www.medici.tv/) |
+| OperaVision | Opera Europa | 欧洲 | 多语言 | [打开官方直播](https://operavision.eu/) |
+| 柏林爱乐数字音乐厅 | Berlin Phil Media | 德国 | 多语言 | [打开官方直播](https://www.digitalconcerthall.com/) |
 
-### 🎞️ 纪录与科教（2 条）
+### 🎬 纪录科教（8 条）
 
-官方纪录片、科教与文化专题频道，适合系统了解一个主题或当作学习背景。
-
-| 频道 | 机构 | 地区 | 语言 | 官方入口 |
-| --- | --- | --- | --- | --- |
-| CCTV-9 纪录 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv9/) |
-| CCTV-10 科教 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctv10/) |
-
-### 🧸 少儿与亲子（2 条）
-
-官方少儿频道与亲子节目入口，内容按官方节目单播出，家长可按年龄选择。
+CCTV-9、CCTV-10、中国纪录片网、哔哩哔哩纪录片与 Curiosity Stream、国家地理等纪录与科教内容。；另有 2 条跨分类复用（央视主题频道同时归入体育/财经/文化/纪录/少儿/新闻等分类）。
 
 | 频道 | 机构 | 地区 | 语言 | 官方入口 |
 | --- | --- | --- | --- | --- |
-| CCTV-14 少儿 | 中央广播电视总台 | 中国大陆 | 中文 | [打开官方直播](https://tv.cctv.com/live/cctvchild/) |
+| CGTN TV（综合与纪录） | CGTN | 国际 | English | [打开官方直播](https://www.cgtn.com/tv) |
+| 哔哩哔哩纪录片频道 | 哔哩哔哩 | 中国大陆 | 中文 | [打开官方直播](https://www.bilibili.com/documentary/) |
+| 中国纪录片网 | 中国纪录片网 | 中国大陆 | 中文 | [打开官方直播](https://www.docuchina.cn/) |
+| Curiosity Stream | Curiosity Stream | 国际 | English | [打开官方直播](https://curiositystream.com/) |
+| 国家地理频道 | National Geographic | 国际 | English | [打开官方直播](https://www.natgeotv.com/) |
+| 史密森尼频道 | Smithsonian Networks | 国际 | English | [打开官方直播](https://www.smithsonianchannel.com/) |
+
+### 🧸 少儿亲子（7 条）
+
+CCTV-14、CBeebies、Disney Junior、Nickelodeon、芝麻街与 YouTube Kids 等少儿频道与亲子专区。；另有 1 条跨分类复用（央视主题频道同时归入体育/财经/文化/纪录/少儿/新闻等分类）。
+
+| 频道 | 机构 | 地区 | 语言 | 官方入口 |
+| --- | --- | --- | --- | --- |
 | CBeebies Live | BBC | 英国 | English | [打开官方直播](https://www.bbc.co.uk/iplayer/live/cbeebies) |
+| YouTube Kids | YouTube | 国际 | 多语言 | [打开官方直播](https://www.youtubekids.com/) |
+| Disney Junior | Disney | 美国 | English | [打开官方直播](https://www.disneyjunior.com/) |
+| Nickelodeon | Nickelodeon | 美国/全球 | English | [打开官方直播](https://www.nick.com/) |
+| 芝麻街 Sesame Street | Sesame Workshop | 国际 | English | [打开官方直播](https://www.sesamestreet.org/) |
+| 国家地理儿童版 | National Geographic | 国际 | English | [打开官方直播](https://kids.nationalgeographic.com/) |
 
 ## 热播短剧推荐
 
@@ -306,98 +399,161 @@
 
 ## 英语官方直播
 
-> English-language official live streams only. Every card points to the broadcaster or organisation’s official page; we do not host, mirror or rebroadcast any stream. Schedules, regional rights and sign-in requirements follow the official page.
+> English-language edition for viewers in the US and worldwide: 24/7 news and weather, free and paid live TV services, sports, science, nature and learning. Every link opens the broadcaster or service’s official page; regional restrictions, sign-in and subscription rules apply. We do not host, mirror or rebroadcast any stream.
 
-### 📰 News & Current Affairs（17 条）
+### 📰 US & World News（21 条）
 
-English-language rolling news from public broadcasters and international newsrooms — compare how stories are framed across regions.
-
-| Channel | Organisation | Region | Language | Official link | Last check |
-| --- | --- | --- | --- | --- | --- |
-| CGTN English News | China Media Group | International | English | [Open official page](https://www.cgtn.com/live) | ok (2026-12-27) |
-| Al Jazeera English | Al Jazeera | Global | English | [Open official page](https://www.aljazeera.com/live) | ok (2026-12-27) |
-| NHK WORLD-JAPAN | NHK | Asia / Global | English | [Open official page](https://www3.nhk.or.jp/nhkworld/en/live/) | ok (2026-12-27) |
-| Sky News | Sky | United Kingdom | English | [Open official page](https://news.sky.com/watch-live) | ok (2026-12-27) |
-| Euronews Live | Euronews | Europe / Global | English | [Open official page](https://www.euronews.com/live) | ok (2026-12-27) |
-| CBS News Live | CBS News | United States | English | [Open official page](https://www.cbsnews.com/live/) | ok (2026-12-27) |
-| NBC News NOW | NBC News | United States | English | [Open official page](https://www.nbcnews.com/now) | ok (2026-12-27) |
-| CNA Live | Mediacorp | Asia / Global | English | [Open official page](https://www.channelnewsasia.com/watch) | ok (2026-12-27) |
-| CBC News Live | CBC | Canada / Global | English | [Open official page](https://www.cbc.ca/player/live) | ok (2026-12-27) |
-| Global News Live | Global News | Canada / Global | English | [Open official page](https://globalnews.ca/live/) | ok (2026-12-27) |
-| ABC News Australia | ABC Australia | Australia / Global | English | [Open official page](https://www.abc.net.au/news/newschannel/) | ok (2026-12-27) |
-| France 24 English | France Médias Monde | Global | English | [Open official page](https://www.france24.com/en/live) | blocked (2026-12-27) |
-| DW News | Deutsche Welle | Europe / Global | English | [Open official page](https://www.dw.com/en/live-tv/channel-english) | ok (2026-12-27) |
-| ABC News Live | ABC News | United States | English | [Open official page](https://abcnews.go.com/Live) | ok (2026-12-27) |
-| WION Live | WION | India | English | [Open official page](https://www.wionews.com/live-tv) | blocked (2026-12-27) |
-| TRT World Live | TRT | Türkiye | English | [Open official page](https://www.trtworld.com/live) | ok (2026-12-27) |
-| Arirang TV | Arirang | South Korea | English | [Open official page](https://www.arirang.com/live) | ok (2026-12-27) |
-
-### 🏅 Sports & Esports（4 条）
-
-Official leagues, free sports channels and esports streams; schedules, regional rights and blackout rules vary by event.
+Free 24/7 US news and weather streams plus world newsrooms in English — CBS, NBC, ABC, CNN, LiveNOW from FOX, FOX Weather, Sky News, Al Jazeera, DW, NHK and more.
 
 | Channel | Organisation | Region | Language | Official link | Last check |
 | --- | --- | --- | --- | --- | --- |
-| FIFA+ | FIFA | Global | English | [Open official page](https://www.fifa.com/en/fifa-plus) | ok (2026-12-27) |
-| Red Bull TV | Red Bull | Global | English | [Open official page](https://www.redbull.com/int-en/tv/) | blocked (2026-12-27) |
-| ESL on Twitch | ESL | Global | English | [Open official page](https://www.twitch.tv/esl_csgo) | ok (2026-12-27) |
-| BLAST on Twitch | BLAST | Global | English | [Open official page](https://www.twitch.tv/blast) | ok (2026-12-27) |
+| ABC News Live | ABC News | United States | English | [Open official page](https://abcnews.go.com/Live) | ok (2026-12-31) |
+| CBS News 24/7 | CBS News | United States | English | [Open official page](https://www.cbsnews.com/live/) | ok (2026-12-31) |
+| NBC News NOW | NBC News | United States | English | [Open official page](https://www.nbcnews.com/now) | ok (2026-12-31) |
+| LiveNOW from FOX | FOX Television Stations | United States | English | [Open official page](https://www.livenowfox.com/) | ok (2026-12-31) |
+| CNN Live | CNN | United States | English | [Open official page](https://edition.cnn.com/videos/live) | ok (2026-12-31) |
+| FOX Weather | FOX Weather | United States | English | [Open official page](https://www.foxweather.com/live) | ok (2026-12-31) |
+| WeatherNation | WeatherNation | United States | English | [Open official page](https://www.weathernationtv.com/) | ok (2026-12-31) |
+| Sky News | Sky | United Kingdom | English | [Open official page](https://news.sky.com/watch-live) | ok (2026-12-31) |
+| Al Jazeera English | Al Jazeera | Global | English | [Open official page](https://www.aljazeera.com/live) | ok (2026-12-31) |
+| France 24 English | France Médias Monde | Global | English | [Open official page](https://www.france24.com/en/live) | blocked (2026-12-31) |
+| DW News | Deutsche Welle | Europe / Global | English | [Open official page](https://www.dw.com/en/live-tv/channel-english) | ok (2026-12-31) |
+| NHK WORLD-JAPAN | NHK | Asia / Global | English | [Open official page](https://www3.nhk.or.jp/nhkworld/en/live/) | ok (2026-12-31) |
+| CBC News Live | CBC | Canada / Global | English | [Open official page](https://www.cbc.ca/player/live) | ok (2026-12-31) |
+| Global News Live | Global News | Canada / Global | English | [Open official page](https://globalnews.ca/live/) | ok (2026-12-31) |
+| ABC News Australia | ABC Australia | Australia / Global | English | [Open official page](https://www.abc.net.au/news/newschannel/) | ok (2026-12-31) |
+| CNA Live | Mediacorp | Asia / Global | English | [Open official page](https://www.channelnewsasia.com/watch) | ok (2026-12-31) |
+| Euronews Live | Euronews | Europe / Global | English | [Open official page](https://www.euronews.com/live) | ok (2026-12-31) |
+| WION Live | WION | India | English | [Open official page](https://www.wionews.com/live-tv) | blocked (2026-12-31) |
+| TRT World Live | TRT | Türkiye | English | [Open official page](https://www.trtworld.com/live) | ok (2026-12-31) |
+| Arirang TV | Arirang | South Korea | English | [Open official page](https://www.arirang.com/live) | ok (2026-12-31) |
+| CGTN English News | China Media Group | International | English | [Open official page](https://www.cgtn.com/live) | ok (2026-12-31) |
+
+### 📺 Live TV & Streaming（24 条）
+
+Free services and paid live-TV plans: Pluto TV, Tubi, Plex, Samsung TV Plus, Roku Channel, Sling Freestream, Xumo, BBC iPlayer, ITVX, CBC Gem, ABC iview — plus YouTube TV, Hulu + Live TV, Fubo and Sling. Free entries are marked; paid plans carry a Subscription badge; regional rules apply.
+
+| Channel | Organisation | Region | Language | Official link | Last check |
+| --- | --- | --- | --- | --- | --- |
+| Pluto TV | Paramount | United States | English | [Open official page](https://pluto.tv/) | ok (2026-12-31) |
+| Tubi | Tubi / FOX | United States | English | [Open official page](https://tubitv.com/) | unreachable (2026-12-31) |
+| Plex Live TV | Plex | Global | English | [Open official page](https://watch.plex.tv/live-tv) | ok (2026-12-31) |
+| Samsung TV Plus | Samsung | United States / Global | English | [Open official page](https://www.samsung.com/us/tv-plus/) | ok (2026-12-31) |
+| The Roku Channel | Roku | United States | English | [Open official page](https://therokuchannel.roku.com/) | ok (2026-12-31) |
+| Sling Freestream | Sling TV | United States | English | [Open official page](https://www.sling.com/freestream) | blocked (2026-12-31) |
+| Xumo Play | Xumo / Charter | United States | English | [Open official page](https://play.xumo.com/) | limited (2026-12-31) |
+| LG Channels | LG | Global | English | [Open official page](https://www.lg.com/us/lg-channels) | blocked (2026-12-31) |
+| Twitch | Twitch | Global | English | [Open official page](https://www.twitch.tv/) | ok (2026-12-31) |
+| ITVX Live | ITV | United Kingdom | English | [Open official page](https://www.itv.com/) | unreachable (2026-12-31) |
+| Channel 4 Live | Channel 4 | United Kingdom | English | [Open official page](https://www.channel4.com/) | ok (2026-12-31) |
+| Channel 5 / My5 | Channel 5 | United Kingdom | English | [Open official page](https://www.channel5.com/) | ok (2026-12-31) |
+| BBC One Live | BBC | United Kingdom | English | [Open official page](https://www.bbc.co.uk/iplayer/live/bbcone) | ok (2026-12-31) |
+| CBC Gem Live | CBC | Canada | English | [Open official page](https://gem.cbc.ca/live) | ok (2026-12-31) |
+| 10 Play Live | Network 10 | Australia | English | [Open official page](https://10play.com.au/live) | ok (2026-12-31) |
+| ABC iview | ABC Australia | Australia | English | [Open official page](https://iview.abc.net.au/) | ok (2026-12-31) |
+| SBS On Demand Live | SBS | Australia | English | [Open official page](https://www.sbs.com.au/ondemand/live) | ok (2026-12-31) |
+| YouTube TV | YouTube | United States | English | [Open official page](https://tv.youtube.com/) | ok (2026-12-31) |
+| Hulu + Live TV | Hulu / Disney | United States | English | [Open official page](https://www.hulu.com/live-tv) | ok (2026-12-31) |
+| Fubo | Fubo | United States | English | [Open official page](https://www.fubo.tv/) | unreachable (2026-12-31) |
+| Sling TV | Sling | United States | English | [Open official page](https://www.sling.com/) | blocked (2026-12-31) |
+| DIRECTV STREAM | DIRECTV | United States | English | [Open official page](https://www.directv.com/stream/) | blocked (2026-12-31) |
+| Peacock | NBCUniversal | United States | English | [Open official page](https://www.peacocktv.com/) | unreachable (2026-12-31) |
+| Crave | Bell Media | Canada | English | [Open official page](https://www.crave.ca/en/live) | ok (2026-12-31) |
+
+### ⚽ Sports & Esports（9 条）
+
+Free football and action sports (FIFA+, Red Bull TV), esports on Twitch, and US leagues’ streaming subscriptions (ESPN+, NFL+, NBA League Pass, MLB.TV).
+
+| Channel | Organisation | Region | Language | Official link | Last check |
+| --- | --- | --- | --- | --- | --- |
+| FIFA+ | FIFA | Global | English | [Open official page](https://www.fifa.com/en/fifa-plus) | ok (2026-12-31) |
+| Red Bull TV | Red Bull | Global | English | [Open official page](https://www.redbull.com/int-en/tv/) | blocked (2026-12-31) |
+| ESPN | ESPN | United States | English | [Open official page](https://www.espn.com/watch/) | unreachable (2026-12-31) |
+| ESPN+ | ESPN | United States | English | [Open official page](https://plus.espn.com/) | unreachable (2026-12-31) |
+| NFL+ | NFL | United States | English | [Open official page](https://www.nfl.com/plus/) | unreachable (2026-12-31) |
+| NBA League Pass | NBA | United States / Global | English | [Open official page](https://www.nba.com/watch/league-pass-stream) | ok (2026-12-31) |
+| MLB.TV | MLB | United States / Global | English | [Open official page](https://www.mlb.com/tv) | ok (2026-12-31) |
+| ESL on Twitch | ESL | Global | English | [Open official page](https://www.twitch.tv/esl_csgo) | ok (2026-12-31) |
+| BLAST on Twitch | BLAST | Global | English | [Open official page](https://www.twitch.tv/blast) | ok (2026-12-31) |
 
 ### 📈 Business & Markets（3 条）
 
-Live market coverage from CNBC, Bloomberg and Yahoo Finance — trading hours, sign-in rules and regional availability vary.
+US market and business live streams — CNBC, Bloomberg TV and Yahoo Finance.
 
 | Channel | Organisation | Region | Language | Official link | Last check |
 | --- | --- | --- | --- | --- | --- |
-| CNBC Live | CNBC | United States / Global | English | [Open official page](https://www.cnbc.com/live-tv/) | ok (2026-12-27) |
-| Bloomberg Television Live | Bloomberg | United States / Global | English | [Open official page](https://www.bloomberg.com/live) | blocked (2026-12-27) |
-| Yahoo Finance Live | Yahoo Finance | United States / Global | English | [Open official page](https://finance.yahoo.com/live/) | ok (2026-12-27) |
+| CNBC Live | CNBC | United States / Global | English | [Open official page](https://www.cnbc.com/live-tv/) | ok (2026-12-31) |
+| Bloomberg Television Live | Bloomberg | United States / Global | English | [Open official page](https://www.bloomberg.com/live) | blocked (2026-12-31) |
+| Yahoo Finance Live | Yahoo Finance | United States / Global | English | [Open official page](https://finance.yahoo.com/live/) | unreachable (2026-12-31) |
 
-### 🚀 Science & Space（8 条）
+### 🚀 Science & Space（9 条）
 
-Space agencies and launch providers — launches, spacewalks, mission briefings and science events, usually with official countdowns.
-
-| Channel | Organisation | Region | Language | Official link | Last check |
-| --- | --- | --- | --- | --- | --- |
-| NASA Live | NASA | United States / Global | English | [Open official page](https://www.nasa.gov/live/) | ok (2026-12-27) |
-| NASA+ | NASA | United States / Global | English | [Open official page](https://plus.nasa.gov/) | ok (2026-12-27) |
-| ESA Web TV | European Space Agency | Europe / Global | English | [Open official page](https://www.esa.int/ESA_Multimedia/ESA_Web_TV) | ok (2026-12-27) |
-| SpaceX Launch Webcast | SpaceX | United States / Global | English | [Open official page](https://www.spacex.com/launches/) | blocked (2026-12-27) |
-| Blue Origin Live | Blue Origin | United States / Global | English | [Open official page](https://www.blueorigin.com/) | blocked (2026-12-27) |
-| Rocket Lab Live | Rocket Lab | United States / Global | English | [Open official page](https://www.rocketlabusa.com/live-stream/) | ok (2026-12-27) |
-| ISRO Live | ISRO | India | English | [Open official page](https://www.isro.gov.in/) | ok (2026-12-27) |
-| Arianespace Live | Arianespace | Europe / Global | English | [Open official page](https://www.youtube.com/@arianespace/streams) | ok (2026-12-27) |
-
-### 🌿 Nature & Wildlife（7 条）
-
-Official animal cams and park webcams — calm, always-on viewing for a desk backdrop or a quiet break. Wildlife is never guaranteed.
+NASA, ESA, JAXA, ISRO, SpaceX, Blue Origin, Rocket Lab and Arianespace — launches, mission broadcasts and space science.
 
 | Channel | Organisation | Region | Language | Official link | Last check |
 | --- | --- | --- | --- | --- | --- |
-| explore.org Live Cams | Explore.org | Global | English | [Open official page](https://explore.org/livecams) | ok (2026-12-27) |
-| Monterey Bay Aquarium Live Cams | Monterey Bay Aquarium | United States | English | [Open official page](https://www.montereybayaquarium.org/animals/live-cams) | ok (2026-12-27) |
-| Smithsonian National Zoo Webcams | Smithsonian’s National Zoo | United States | English | [Open official page](https://nationalzoo.si.edu/webcams) | ok (2026-12-27) |
-| San Diego Zoo Live Cams | San Diego Zoo | United States | English | [Open official page](https://zoo.sandiegozoo.org/live-cams) | ok (2026-12-27) |
-| Houston Zoo Webcams | Houston Zoo | United States | English | [Open official page](https://www.houstonzoo.org/explore/webcams/) | ok (2026-12-27) |
-| Katmai Brown Bear Cams | Explore.org | United States | English | [Open official page](https://explore.org/livecams/brown-bears/brown-bear-salmon-cams) | ok (2026-12-27) |
-| Yellowstone National Park Webcams | US National Park Service | United States | English | [Open official page](https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm) | ok (2026-12-27) |
+| NASA Live | NASA | United States / Global | English | [Open official page](https://www.nasa.gov/live/) | ok (2026-12-31) |
+| NASA+ | NASA | United States / Global | English | [Open official page](https://plus.nasa.gov/) | ok (2026-12-31) |
+| ESA Web TV | European Space Agency | Europe / Global | English | [Open official page](https://www.esa.int/ESA_Multimedia/ESA_Web_TV) | ok (2026-12-31) |
+| SpaceX Launch Webcast | SpaceX | United States / Global | English | [Open official page](https://www.spacex.com/launches/) | blocked (2026-12-31) |
+| Blue Origin Live | Blue Origin | United States / Global | English | [Open official page](https://www.blueorigin.com/) | blocked (2026-12-31) |
+| Rocket Lab Live | Rocket Lab | United States / Global | English | [Open official page](https://www.rocketlabusa.com/live-stream/) | ok (2026-12-31) |
+| JAXA Live | JAXA | Japan | English | [Open official page](https://global.jaxa.jp/) | ok (2026-12-31) |
+| ISRO Live | ISRO | India | English | [Open official page](https://www.isro.gov.in/) | ok (2026-12-31) |
+| Arianespace Live | Arianespace | Europe / Global | English | [Open official page](https://www.youtube.com/@arianespace/streams) | ok (2026-12-31) |
 
-### 🎭 Music & Performance（2 条）
+### 🌿 Nature & Wildlife（9 条）
 
-Live music, DJ sets and concert streams from official culture platforms; schedules and regional availability follow the official page.
-
-| Channel | Organisation | Region | Language | Official link | Last check |
-| --- | --- | --- | --- | --- | --- |
-| Boiler Room | Boiler Room | Global | English | [Open official page](https://boilerroom.tv/) | ok (2026-12-27) |
-| ARTE Concert | ARTE | Europe | English | [Open official page](https://www.arte.tv/en/arte-concert/) | ok (2026-12-27) |
-
-### 🧸 Kids & Family（1 条）
-
-Official children’s programming — check region, parental controls and account requirements before watching with children.
+Official live cams from explore.org, Monterey Bay Aquarium, San Diego Zoo, Smithsonian’s National Zoo, Yellowstone, Africam and Georgia Aquarium.
 
 | Channel | Organisation | Region | Language | Official link | Last check |
 | --- | --- | --- | --- | --- | --- |
-| CBeebies Live | BBC | United Kingdom | English | [Open official page](https://www.bbc.co.uk/iplayer/live/cbeebies) | ok (2026-12-27) |
+| explore.org Live Cams | Explore.org | Global | English | [Open official page](https://explore.org/livecams) | ok (2026-12-31) |
+| Monterey Bay Aquarium Live Cams | Monterey Bay Aquarium | United States | English | [Open official page](https://www.montereybayaquarium.org/animals/live-cams) | ok (2026-12-31) |
+| Smithsonian National Zoo Webcams | Smithsonian’s National Zoo | United States | English | [Open official page](https://nationalzoo.si.edu/webcams) | ok (2026-12-31) |
+| San Diego Zoo Live Cams | San Diego Zoo | United States | English | [Open official page](https://zoo.sandiegozoo.org/live-cams) | ok (2026-12-31) |
+| Houston Zoo Webcams | Houston Zoo | United States | English | [Open official page](https://www.houstonzoo.org/explore/webcams/) | ok (2026-12-31) |
+| Katmai Brown Bear Cams | Explore.org | United States | English | [Open official page](https://explore.org/livecams/brown-bears/brown-bear-salmon-cams) | ok (2026-12-31) |
+| Yellowstone National Park Webcams | US National Park Service | United States | English | [Open official page](https://www.nps.gov/yell/learn/photosmultimedia/webcams.htm) | ok (2026-12-31) |
+| Africam Safari Cams | Africam | International | English | [Open official page](https://www.africam.com/) | ok (2026-12-31) |
+| Georgia Aquarium Webcams | Georgia Aquarium | United States | English | [Open official page](https://www.georgiaaquarium.org/webcam/) | ok (2026-12-31) |
+
+### 🎭 Music & Performance（4 条）
+
+Free live music and performance: Boiler Room, ARTE Concert, KEXP and NTS.
+
+| Channel | Organisation | Region | Language | Official link | Last check |
+| --- | --- | --- | --- | --- | --- |
+| Boiler Room | Boiler Room | Global | English | [Open official page](https://boilerroom.tv/) | ok (2026-12-31) |
+| ARTE Concert | ARTE | Europe | English | [Open official page](https://www.arte.tv/en/arte-concert/) | ok (2026-12-31) |
+| KEXP Live | KEXP | United States | English | [Open official page](https://www.kexp.org/watch/) | ok (2026-12-31) |
+| NTS Live | NTS | United Kingdom / Global | English | [Open official page](https://www.nts.live/) | ok (2026-12-31) |
+
+### 🎬 Documentary & Learning（5 条）
+
+Documentary and learning services — Curiosity Stream, National Geographic TV, Smithsonian Channel, PBS and CGTN Documentary.
+
+| Channel | Organisation | Region | Language | Official link | Last check |
+| --- | --- | --- | --- | --- | --- |
+| Curiosity Stream | Curiosity Stream | International | English | [Open official page](https://curiositystream.com/) | ok (2026-12-31) |
+| National Geographic TV | National Geographic | International | English | [Open official page](https://www.natgeotv.com/) | ok (2026-12-31) |
+| Smithsonian Channel | Smithsonian Networks | International | English | [Open official page](https://www.smithsonianchannel.com/) | ok (2026-12-31) |
+| PBS | PBS | United States | English | [Open official page](https://www.pbs.org/) | ok (2026-12-31) |
+| CGTN Documentary | China Media Group | International | English | [Open official page](https://www.cgtn.com/channel/documentary) | ok (2026-12-31) |
+
+### 🧸 Kids & Family（7 条）
+
+English kids’ channels and safe video hubs — PBS KIDS, CBeebies live, Sesame Street, National Geographic Kids, Disney Junior, Nickelodeon and YouTube Kids.
+
+| Channel | Organisation | Region | Language | Official link | Last check |
+| --- | --- | --- | --- | --- | --- |
+| PBS KIDS | PBS | United States | English | [Open official page](https://pbskids.org/) | ok (2026-12-31) |
+| CBeebies Live | BBC | United Kingdom | English | [Open official page](https://www.bbc.co.uk/iplayer/live/cbeebies) | ok (2026-12-31) |
+| Sesame Street | Sesame Workshop | International | English | [Open official page](https://www.sesamestreet.org/) | ok (2026-12-31) |
+| National Geographic Kids | National Geographic | International | English | [Open official page](https://kids.nationalgeographic.com/) | ok (2026-12-31) |
+| Disney Junior | Disney | United States | English | [Open official page](https://www.disneyjunior.com/) | unreachable (2026-12-31) |
+| Nickelodeon | Nickelodeon | United States / Global | English | [Open official page](https://www.nick.com/) | ok (2026-12-31) |
+| YouTube Kids | YouTube | International | English | [Open official page](https://www.youtubekids.com/) | ok (2026-12-31) |
 
 ## 国际英文短剧官方平台
 
@@ -405,14 +561,14 @@ Official children’s programming — check region, parental controls and accoun
 
 | Platform | Organisation | Access | Interface | Official site | Website check |
 | --- | --- | --- | --- | --- | --- |
-| DramaBox | STORYMATRIX | Official website + iOS and Android apps | English | [Official website](https://www.dramabox.com/) | ok · HTTP 200 · 2026-12-27 |
-| DramaWave | DramaWave | Official website + mobile apps | English | [Official website](https://mydramawave.com/) | ok · HTTP 200 · 2026-12-27 |
-| FlareFlow | FlareFlow Pte. Ltd. | Official website + iOS and Android apps | English | [Official website](https://flareflow.tv/) | ok · HTTP 200 · 2026-12-27 |
-| GoodShort | GoodNovel / Singapore New Reading Technology | Official website + iOS and Android apps | English | [Official website](https://www.goodshort.com/) | ok · HTTP 200 · 2026-12-27 |
-| Kalos TV | Storyverse Co., Limited | Official website + iOS and Android apps | English | [Official website](https://www.kalostv.com/) | ok · HTTP 200 · 2026-12-27 |
-| NetShort | NetShort | Official website + iOS and Android apps | English | [Official website](https://netshort.com/) | ok · HTTP 200 · 2026-12-27 |
-| ReelShort | NewLeaf Publishing | Official website + iOS and Android apps | English | [Official website](https://www.reelshort.com/) | ok · HTTP 200 · 2026-12-27 |
-| ShortMax | SHORTTV LIMITED | Official website + Google Play app | English | [Official website](https://www.shorttv.live/) | ok · HTTP 200 · 2026-12-27 |
+| DramaBox | STORYMATRIX | Official website + iOS and Android apps | English | [Official website](https://www.dramabox.com/) | blocked · HTTP 403 · 2026-12-28 |
+| DramaWave | DramaWave | Official website + mobile apps | English | [Official website](https://mydramawave.com/) | ok · HTTP 200 · 2026-12-28 |
+| FlareFlow | FlareFlow Pte. Ltd. | Official website + iOS and Android apps | English | [Official website](https://flareflow.tv/) | unreachable · HTTP 0 · 2026-12-28 |
+| GoodShort | GoodNovel / Singapore New Reading Technology | Official website + iOS and Android apps | English | [Official website](https://www.goodshort.com/) | blocked · HTTP 403 · 2026-12-28 |
+| Kalos TV | Storyverse Co., Limited | Official website + iOS and Android apps | English | [Official website](https://www.kalostv.com/) | ok · HTTP 200 · 2026-12-28 |
+| NetShort | NetShort | Official website + iOS and Android apps | English | [Official website](https://netshort.com/) | blocked · HTTP 403 · 2026-12-28 |
+| ReelShort | NewLeaf Publishing | Official website + iOS and Android apps | English | [Official website](https://www.reelshort.com/) | blocked · HTTP 403 · 2026-12-28 |
+| ShortMax | SHORTTV LIMITED | Official website + Google Play app | English | [Official website](https://www.shorttv.live/) | unreachable · HTTP 0 · 2026-12-28 |
 
 ### DramaBox
 
@@ -533,4 +689,4 @@ Official sources: [ShortMax official website](https://www.shorttv.live/) · [Sho
 
 ---
 
-许可与免责声明：数据整理部分 CC BY-SA 4.0；第三方内容归权利人。本目录为编辑整理，不构成法律意见。更新 2026-12-27。
+许可与免责声明：数据整理部分 CC BY-SA 4.0；第三方内容归权利人。本目录为编辑整理，不构成法律意见。更新 2026-12-31。

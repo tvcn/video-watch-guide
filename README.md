@@ -1,6 +1,6 @@
 # 看视频指南：全球直播与热播短剧导航 / Video Watch Guide
 
-> 不用打开网站，在 GitHub 上也能查：中文版 **64 个全球官方直播入口**、**80 部热播短剧分类导航**与 **8 篇观看指南**；英文版为独立内容体系，收录 **42 个英语官方直播入口**、**8 个国际英文短剧官方平台**与 **8 篇英文观看指南**。
+> 不用打开网站，在 GitHub 上也能查：中文版 **136 个全球官方直播入口**、**80 部热播短剧分类导航**与 **8 篇观看指南**；英文版为独立内容体系，收录 **91 个英语官方直播入口**、**8 个国际英文短剧官方平台**与 **8 篇英文观看指南**。
 
 本仓是 [TVCN](https://tvcn.org/) 的开源内容/数据仓之一，只对应看视频站：
 
@@ -12,30 +12,30 @@
   - 素材：[free-video-resources](https://github.com/tvcn/free-video-resources)
 - 完整机读目录：[CATALOG.md](CATALOG.md)
 - 数据文件：`live.json`、`shorts.json`、`guides.json`、`live.en.json`、`shorts.en.json`、`guides.en.json`
-- 更新日期：2026-12-27
+- 更新日期：2026-12-31
 
 ## 这里有什么
 
 | 数据 | 条目 | 说明 |
 | --- | ---: | --- |
-| 全球直播 `live.json` | 64 | 8 类中文版官方直播入口：新闻综合、体育、财经、科技太空、自然探索、文化演出、纪录与科教、少儿与亲子 |
+| 全球直播 `live.json` | 136 | 11 类中文版官方直播入口：央视直播、地方卫视、看电视、新闻资讯、体育、财经、科技太空、自然探索、文化演出、纪录科教、少儿亲子 |
 | 热播短剧 `shorts.json` | 80 | 10 类：奇幻脑洞 19、玄幻仙侠 8、古装权谋 8、情感恋爱 10、女性成长 7、家庭温情 10、年代奋斗 4、职场逆袭 5、悬疑动作 4、甜宠萌宝 5 |
 | 中文观看指南 `guides.json` | 8 | 全球直播怎么看：入口、时区与排期指南；热播短剧怎么看：榜单口径、十类题材与选剧方法；体育直播怎么找官方入口：时区、排期与版权边界；全球新闻直播怎么按地区与语言找；演出与博物馆直播怎么看：官方排期、票务与免费边界；短剧十类题材怎么看：套路、看点与避雷；竖屏短剧术语表：钩子、反转、投流、HE/BE；短剧官方平台怎么选：应用、网页与观看边界 |
-| 英文版直播 `live.en.json` | 42 | 7 类英语官方入口：News & Current Affairs、Sports & Esports、Business & Markets、Science & Space、Nature & Wildlife、Music & Performance、Kids & Family |
+| 英文版直播 `live.en.json` | 91 | 9 类英语官方入口：US & World News、Live TV & Streaming、Sports & Esports、Business & Markets、Science & Space、Nature & Wildlife、Music & Performance、Documentary & Learning、Kids & Family |
 | 国际短剧平台 `shorts.en.json` | 8 | 英语官网的国际短剧官方平台（字母序，非排名）：DramaBox、DramaWave、FlareFlow、GoodShort、Kalos TV、NetShort、ReelShort、ShortMax |
 | 英文观看指南 `guides.en.json` | 8 | 英语直播、国际新闻/体育/演出、竖屏短剧入门/题材/术语/平台对比 |
 
 ## 中文版
 
-- **全球官方直播入口**：只收录官方公开直播页面，不托管、不转播任何直播流；观看请前往官方来源。分类：📰 新闻综合（27）、🏅 体育（6）、📈 财经（6）、🚀 科技太空（9）、🌿 自然探索（7）、🎭 文化演出（5）、🎞️ 纪录与科教（2）、🧸 少儿与亲子（2）。完整列表见 [CATALOG.md](CATALOG.md#全球直播入口)。
-- **热播短剧推荐**：整理自红果短剧官网公开榜单与分类页（2026-12-27 当日展示值），本站不播放、不托管任何短剧，全部跳转官方来源；封面与剧集版权归原平台及权利人。分类：奇幻脑洞（19）、玄幻仙侠（8）、古装权谋（8）、情感恋爱（10）、女性成长（7）、家庭温情（10）、年代奋斗（4）、职场逆袭（5）、悬疑动作（4）、甜宠萌宝（5）。完整列表见 [CATALOG.md](CATALOG.md#热播短剧推荐)。
+- **全球官方直播入口**：只收录官方公开直播页面，不托管、不转播任何直播流；观看请前往官方来源。分类：📺 央视直播（20）、🛰️ 地方卫视（33）、📡 看电视（10）、📰 新闻资讯（28）、⚽ 体育（7）、📈 财经（6）、🚀 科技太空（11）、🌿 自然探索（11）、🎭 文化演出（12）、🎬 纪录科教（8）、🧸 少儿亲子（7）。完整列表见 [CATALOG.md](CATALOG.md#全球直播入口)。
+- **热播短剧推荐**：整理自红果短剧官网公开榜单与分类页（2026-12-31 当日展示值），本站不播放、不托管任何短剧，全部跳转官方来源；封面与剧集版权归原平台及权利人。分类：奇幻脑洞（19）、玄幻仙侠（8）、古装权谋（8）、情感恋爱（10）、女性成长（7）、家庭温情（10）、年代奋斗（4）、职场逆袭（5）、悬疑动作（4）、甜宠萌宝（5）。完整列表见 [CATALOG.md](CATALOG.md#热播短剧推荐)。
 - **中文观看指南**：[全球直播怎么看：入口、时区与排期指南](https://watch.tvcn.org/guides/live-guide/)、[热播短剧怎么看：榜单口径、十类题材与选剧方法](https://watch.tvcn.org/guides/short-drama-guide/)、[体育直播怎么找官方入口：时区、排期与版权边界](https://watch.tvcn.org/guides/sports-live-guide/)、[全球新闻直播怎么按地区与语言找](https://watch.tvcn.org/guides/world-news-live-guide/)、[演出与博物馆直播怎么看：官方排期、票务与免费边界](https://watch.tvcn.org/guides/culture-live-guide/)、[短剧十类题材怎么看：套路、看点与避雷](https://watch.tvcn.org/guides/short-drama-genres-guide/)、[竖屏短剧术语表：钩子、反转、投流、HE/BE](https://watch.tvcn.org/guides/short-drama-glossary/)、[短剧官方平台怎么选：应用、网页与观看边界](https://watch.tvcn.org/guides/short-drama-platform-guide/)。
 
 ## 英文版（English edition）
 
 英文版为独立内容体系，不是中文版的翻译镜像：
 
-- **英语官方直播**（42 条，7 类）：仅收录英语官方直播或官方网台，入口见 [CATALOG.md](CATALOG.md#英语官方直播)；包含新闻、体育与电竞、财经、科技太空、自然、音乐演出、少儿。
+- **英语官方直播**（91 条，9 类）：仅收录英语官方直播或官方网台，入口见 [CATALOG.md](CATALOG.md#英语官方直播)；包含US & World News、Live TV & Streaming、Sports & Esports、Business & Markets、Science & Space、Nature & Wildlife、Music & Performance、Documentary & Learning、Kids & Family。
 - **国际英文短剧官方平台**（8 个，字母序、非排名）：[DramaBox](https://www.dramabox.com/)、[DramaWave](https://mydramawave.com/)、[FlareFlow](https://flareflow.tv/)、[GoodShort](https://www.goodshort.com/)、[Kalos TV](https://www.kalostv.com/)、[NetShort](https://netshort.com/)、[ReelShort](https://www.reelshort.com/)、[ShortMax](https://www.shorttv.live/)。每个平台均附官网核对、语言/字幕提示、地区与付费提醒，列表见 [CATALOG.md](CATALOG.md#国际英文短剧官方平台)。
 - **英文观看指南**（8 篇）：How to watch English live TV: official entries, time zones and geo-blocks；How to follow world news live across regions and time zones；How to watch sports live legally: official rights, blackouts and schedules；How to watch concerts and performances online: official streams and schedules；What are vertical short dramas? A spoiler-free guide for English viewers；Vertical short-drama genres explained: romance, revenge, werewolf and more；Short-drama glossary: 26 terms English viewers actually see；Where to watch English short dramas: 8 official platforms compared。
 
@@ -45,10 +45,10 @@
 
 ```text
 video-watch-guide/
-├─ live.json                64 个全球官方直播入口（8 类，中文版）
+├─ live.json                136 个全球官方直播入口（11 类，中文版）
 ├─ shorts.json              80 部热播短剧导航（10 类，中文版）
 ├─ guides.json              8 篇中文观看指南
-├─ live.en.json             42 个英语官方直播入口（7 类）
+├─ live.en.json             91 个英语官方直播入口（9 类）
 ├─ shorts.en.json           8 个国际英文短剧官方平台（字母序）
 ├─ guides.en.json           8 篇英文观看指南
 ├─ README.md                本文件（自动生成）
