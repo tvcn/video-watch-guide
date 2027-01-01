@@ -21,7 +21,11 @@ Scope and disclaimers
 
 1. This repository only indexes publicly available official live-stream pages
    and publicly listed short-drama pages. It does not host, relay, embed or
-   redistribute any live stream, video, cover image or drama content.
+   redistribute any live stream, video or drama episodes. Cover images cached
+   under covers/ (640px-wide copies) are used for identification and referral
+   only; copyright remains with the original platforms and rights holders and
+   they are not licensed under CC BY-SA 4.0. Rights holders may request removal
+   through the repository's GitHub Issues.
 2. Each listed platform, channel and program remains governed by its own
    official terms. Language, schedule, availability, region and payment notes
    are editorial summaries for convenience only and may become outdated; always
